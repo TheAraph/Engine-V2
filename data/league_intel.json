@@ -30,14 +30,14 @@
           "pos": "MID",
           "cost": 7.4,
           "league_own": 3.6,
-          "global_own": 12.1
+          "global_own": 12.0
         },
         {
           "name": "Barry",
           "pos": "FWD",
           "cost": 5.7,
           "league_own": 3.6,
-          "global_own": 10.6
+          "global_own": 10.7
         },
         {
           "name": "Davis",
@@ -53,21 +53,21 @@
           "pos": "MID",
           "cost": 6.9,
           "league_own": 64.3,
-          "global_own": 37.0
+          "global_own": 37.3
         },
         {
           "name": "N.Jackson",
           "pos": "FWD",
           "cost": 7.2,
           "league_own": 64.3,
-          "global_own": 35.7
+          "global_own": 35.5
         },
         {
           "name": "Konsa",
           "pos": "DEF",
-          "cost": 4.9,
+          "cost": 4.8,
           "league_own": 53.6,
-          "global_own": 24.2
+          "global_own": 23.4
         }
       ],
       "captains": [
@@ -119,14 +119,14 @@
           "pos": "FWD",
           "cost": 6.7,
           "league_own": 0.0,
-          "global_own": 30.9
+          "global_own": 31.2
         },
         {
           "name": "Rice",
           "pos": "MID",
           "cost": 7.4,
           "league_own": 12.5,
-          "global_own": 12.1
+          "global_own": 12.0
         },
         {
           "name": "Davis",
@@ -140,7 +140,7 @@
           "pos": "FWD",
           "cost": 5.7,
           "league_own": 12.5,
-          "global_own": 10.6
+          "global_own": 10.7
         }
       ],
       "exposure": [
@@ -149,28 +149,28 @@
           "pos": "FWD",
           "cost": 7.2,
           "league_own": 87.5,
-          "global_own": 35.7
+          "global_own": 35.5
         },
         {
           "name": "Calvert-Lewin",
           "pos": "FWD",
           "cost": 6.1,
           "league_own": 50.0,
-          "global_own": 20.2
+          "global_own": 20.7
         },
         {
           "name": "Muharemovi\u0107",
           "pos": "DEF",
-          "cost": 5.2,
+          "cost": 5.3,
           "league_own": 50.0,
-          "global_own": 10.2
+          "global_own": 10.6
         },
         {
           "name": "Verbruggen",
           "pos": "GKP",
           "cost": 4.8,
           "league_own": 50.0,
-          "global_own": 25.7
+          "global_own": 25.8
         }
       ],
       "captains": [
