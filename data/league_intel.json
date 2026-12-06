@@ -7,7 +7,7 @@
     {
       "league": "Classics League",
       "id": 37785,
-      "my_rank": 22,
+      "my_rank": 21,
       "rivals_sampled": 28,
       "gw": 13,
       "edges": [
@@ -37,7 +37,7 @@
           "pos": "FWD",
           "cost": 5.7,
           "league_own": 3.6,
-          "global_own": 10.8
+          "global_own": 10.9
         },
         {
           "name": "Davis",
@@ -60,28 +60,28 @@
           "pos": "FWD",
           "cost": 7.2,
           "league_own": 67.9,
-          "global_own": 34.1
+          "global_own": 33.9
         },
         {
           "name": "Tavernier",
           "pos": "MID",
           "cost": 7.0,
           "league_own": 64.3,
-          "global_own": 38.4
+          "global_own": 38.3
         },
         {
           "name": "Wirtz",
           "pos": "MID",
           "cost": 7.9,
           "league_own": 64.3,
-          "global_own": 32.5
+          "global_own": 32.7
         },
         {
           "name": "Konsa",
           "pos": "DEF",
           "cost": 4.8,
           "league_own": 53.6,
-          "global_own": 22.0
+          "global_own": 21.9
         }
       ],
       "captains": [
@@ -140,7 +140,7 @@
           "pos": "FWD",
           "cost": 5.7,
           "league_own": 0.0,
-          "global_own": 10.8
+          "global_own": 10.9
         },
         {
           "name": "Davis",
@@ -161,7 +161,7 @@
           "pos": "MID",
           "cost": 9.5,
           "league_own": 25.0,
-          "global_own": 18.2
+          "global_own": 18.1
         }
       ],
       "exposure": [
@@ -170,21 +170,21 @@
           "pos": "FWD",
           "cost": 7.2,
           "league_own": 87.5,
-          "global_own": 34.1
+          "global_own": 33.9
         },
         {
           "name": "Wirtz",
           "pos": "MID",
           "cost": 7.9,
           "league_own": 62.5,
-          "global_own": 32.5
+          "global_own": 32.7
         },
         {
           "name": "Calvert-Lewin",
           "pos": "FWD",
           "cost": 6.2,
           "league_own": 50.0,
-          "global_own": 23.5
+          "global_own": 23.6
         },
         {
           "name": "Muharemovi\u0107",
