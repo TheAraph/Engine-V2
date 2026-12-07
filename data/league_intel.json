@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "gw": 13,
+  "gw": 14,
   "entry": "6050572",
   "manager": "Adam Ryan",
   "leagues": [
@@ -9,21 +9,21 @@
       "id": 37785,
       "my_rank": 18,
       "rivals_sampled": 28,
-      "gw": 13,
+      "gw": 14,
       "edges": [
-        {
-          "name": "Bassey",
-          "pos": "DEF",
-          "cost": 4.5,
-          "league_own": 0.0,
-          "global_own": 1.1
-        },
         {
           "name": "Ayari",
           "pos": "MID",
           "cost": 5.4,
           "league_own": 0.0,
           "global_own": 1.9
+        },
+        {
+          "name": "Bassey",
+          "pos": "DEF",
+          "cost": 4.5,
+          "league_own": 0.0,
+          "global_own": 1.1
         },
         {
           "name": "Rice",
@@ -36,8 +36,8 @@
           "name": "Barry",
           "pos": "FWD",
           "cost": 5.7,
-          "league_own": 3.6,
-          "global_own": 11.0
+          "league_own": 7.1,
+          "global_own": 11.1
         },
         {
           "name": "Davis",
@@ -47,62 +47,76 @@
           "global_own": 5.6
         },
         {
+          "name": "Palmer",
+          "pos": "MID",
+          "cost": 9.5,
+          "league_own": 14.3,
+          "global_own": 17.9
+        },
+        {
           "name": "Kinsky",
           "pos": "GKP",
           "cost": 4.5,
-          "league_own": 28.6,
+          "league_own": 21.4,
           "global_own": 17.4
         }
       ],
       "exposure": [
         {
-          "name": "N.Jackson",
-          "pos": "FWD",
-          "cost": 7.1,
-          "league_own": 67.9,
-          "global_own": 33.5
-        },
-        {
           "name": "Tavernier",
           "pos": "MID",
           "cost": 7.0,
-          "league_own": 64.3,
-          "global_own": 38.1
+          "league_own": 75.0,
+          "global_own": 38.0
         },
         {
           "name": "Wirtz",
           "pos": "MID",
           "cost": 8.0,
-          "league_own": 64.3,
-          "global_own": 33.1
+          "league_own": 67.9,
+          "global_own": 33.3
         },
         {
-          "name": "Konsa",
+          "name": "N.Jackson",
+          "pos": "FWD",
+          "cost": 7.1,
+          "league_own": 60.7,
+          "global_own": 33.3
+        },
+        {
+          "name": "Barnes",
+          "pos": "MID",
+          "cost": 6.4,
+          "league_own": 57.1,
+          "global_own": 21.3
+        },
+        {
+          "name": "Muharemovi\u0107",
           "pos": "DEF",
-          "cost": 4.8,
+          "cost": 5.3,
           "league_own": 53.6,
-          "global_own": 21.8
+          "global_own": 11.7
         }
       ],
       "captains": [
         {
           "name": "Haaland",
-          "share": 57.1
+          "share": 46.4
         },
         {
-          "name": "Isak",
-          "share": 21.4
-        },
-        {
-          "name": "Wirtz",
-          "share": 10.7
+          "name": "B.Fernandes",
+          "share": 17.9
         },
         {
           "name": "Evanilson",
-          "share": 3.6
+          "share": 10.7
         },
         {
-          "name": "Rogers",
+          "name": "Isak",
+          "share": 10.7
+        },
+        {
+          "name": "Calvert-Lewin",
           "share": 3.6
         }
       ]
@@ -112,21 +126,21 @@
       "id": 978874,
       "my_rank": 5,
       "rivals_sampled": 8,
-      "gw": 13,
+      "gw": 14,
       "edges": [
-        {
-          "name": "Bassey",
-          "pos": "DEF",
-          "cost": 4.5,
-          "league_own": 0.0,
-          "global_own": 1.1
-        },
         {
           "name": "Ayari",
           "pos": "MID",
           "cost": 5.4,
           "league_own": 0.0,
           "global_own": 1.9
+        },
+        {
+          "name": "Bassey",
+          "pos": "DEF",
+          "cost": 4.5,
+          "league_own": 0.0,
+          "global_own": 1.1
         },
         {
           "name": "Rice",
@@ -140,7 +154,7 @@
           "pos": "FWD",
           "cost": 5.7,
           "league_own": 0.0,
-          "global_own": 11.0
+          "global_own": 11.1
         },
         {
           "name": "Davis",
@@ -154,14 +168,14 @@
           "pos": "FWD",
           "cost": 6.8,
           "league_own": 25.0,
-          "global_own": 31.9
+          "global_own": 31.8
         },
         {
           "name": "Palmer",
           "pos": "MID",
           "cost": 9.5,
           "league_own": 25.0,
-          "global_own": 18.0
+          "global_own": 17.9
         }
       ],
       "exposure": [
@@ -170,21 +184,28 @@
           "pos": "FWD",
           "cost": 7.1,
           "league_own": 87.5,
-          "global_own": 33.5
+          "global_own": 33.3
         },
         {
-          "name": "Wirtz",
-          "pos": "MID",
-          "cost": 8.0,
-          "league_own": 62.5,
-          "global_own": 33.1
+          "name": "Silva",
+          "pos": "DEF",
+          "cost": 5.2,
+          "league_own": 50.0,
+          "global_own": 6.3
         },
         {
           "name": "Calvert-Lewin",
           "pos": "FWD",
           "cost": 6.3,
           "league_own": 50.0,
-          "global_own": 24.0
+          "global_own": 24.1
+        },
+        {
+          "name": "Wirtz",
+          "pos": "MID",
+          "cost": 8.0,
+          "league_own": 50.0,
+          "global_own": 33.3
         },
         {
           "name": "Muharemovi\u0107",
@@ -197,7 +218,15 @@
       "captains": [
         {
           "name": "Haaland",
-          "share": 100.0
+          "share": 75.0
+        },
+        {
+          "name": "B.Fernandes",
+          "share": 12.5
+        },
+        {
+          "name": "N.Jackson",
+          "share": 12.5
         }
       ]
     }
