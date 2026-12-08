@@ -1,110 +1,76 @@
 {
-  "generated_at": "2026-12-08T11:27:13.417238+00:00",
+  "generated_at": "2026-12-08T18:55:20.948628+00:00",
   "next_gw": 15,
   "deadline": "2026-12-12T13:30:00Z",
   "is_first_run": false,
   "totals": {
     "players": 679,
     "flagged": 203,
-    "managers": 11394835
+    "managers": 11396140
   },
   "changes": {
     "new_injuries": [],
     "worsened": [],
     "recovered": [],
-    "price_rises": [
+    "price_rises": [],
+    "price_falls": [],
+    "form_risers": [
       {
-        "name": "Gibbs-White",
-        "team": "NFO",
+        "name": "O.Dango",
+        "team": "BRE",
         "pos": "MID",
-        "cost": 8.0,
-        "sel": 14.2,
-        "news": "",
-        "chance": 100,
-        "from": 7.9,
-        "to": 8.0
-      }
-    ],
-    "price_falls": [
-      {
-        "name": "White",
-        "team": "ARS",
-        "pos": "DEF",
-        "cost": 5.2,
-        "sel": 3.3,
-        "news": "",
-        "chance": 100,
-        "from": 5.3,
-        "to": 5.2
-      },
-      {
-        "name": "Gonzalo",
-        "team": "FUL",
-        "pos": "FWD",
-        "cost": 5.6,
-        "sel": 2.3,
-        "news": "",
-        "chance": null,
-        "from": 5.7,
-        "to": 5.6
-      },
-      {
-        "name": "Robinson",
-        "team": "FUL",
-        "pos": "DEF",
-        "cost": 4.3,
+        "cost": 6.2,
         "sel": 1.1,
         "news": "",
-        "chance": 100,
-        "from": 4.4,
-        "to": 4.3
+        "chance": null,
+        "form_from": 6.0,
+        "form_to": 7.2
       },
       {
-        "name": "Hinshelwood",
-        "team": "BHA",
+        "name": "Yeremy",
+        "team": "CRY",
         "pos": "MID",
-        "cost": 5.8,
-        "sel": 0.5,
+        "cost": 5.5,
+        "sel": 0.3,
         "news": "",
         "chance": 100,
-        "from": 5.9,
-        "to": 5.8
+        "form_from": 5.6,
+        "form_to": 6.8
       },
       {
-        "name": "Amenda",
-        "team": "COV",
-        "pos": "DEF",
-        "cost": 3.8,
-        "sel": 0.4,
-        "news": "Calf injury - Unknown return date",
-        "chance": 0,
-        "from": 3.9,
-        "to": 3.8
-      },
-      {
-        "name": "Barkley",
-        "team": "AVL",
-        "pos": "MID",
-        "cost": 4.8,
-        "sel": 0.2,
+        "name": "Emegha",
+        "team": "CHE",
+        "pos": "FWD",
+        "cost": 4.9,
+        "sel": 1.2,
         "news": "",
         "chance": 100,
-        "from": 4.9,
-        "to": 4.8
+        "form_from": 5.4,
+        "form_to": 6.5
       },
       {
-        "name": "Torp",
-        "team": "COV",
+        "name": "Lewis-Potter",
+        "team": "BRE",
         "pos": "MID",
-        "cost": 5.2,
-        "sel": 0.1,
+        "cost": 5.5,
+        "sel": 2.4,
         "news": "",
         "chance": null,
-        "from": 5.3,
-        "to": 5.2
+        "form_from": 4.8,
+        "form_to": 5.8
+      },
+      {
+        "name": "Mateta",
+        "team": "CRY",
+        "pos": "FWD",
+        "cost": 6.3,
+        "sel": 1.7,
+        "news": "",
+        "chance": 100,
+        "form_from": 4.0,
+        "form_to": 5.0
       }
     ],
-    "form_risers": [],
     "ownership_surges": []
   },
   "flagged": [
@@ -124,9 +90,9 @@
       "pos": "MID",
       "cost": 7.0,
       "sel": 4.8,
-      "news": "Calf injury - Expected back 12 Dec",
-      "chance": 0,
-      "status": "injured"
+      "news": "Calf injury - 50% chance of playing",
+      "chance": 50,
+      "status": "doubtful"
     },
     {
       "name": "Saka",
@@ -699,16 +665,6 @@
       "status": "injured"
     },
     {
-      "name": "Alderete",
-      "team": "SUN",
-      "pos": "DEF",
-      "cost": 4.8,
-      "sel": 0.2,
-      "news": "Illness - 75% chance of playing",
-      "chance": 75,
-      "status": "doubtful"
-    },
-    {
       "name": "Meunier",
       "team": "SUN",
       "pos": "DEF",
@@ -1087,6 +1043,16 @@
       "news": "Has joined Wrexham permanently",
       "chance": 0,
       "status": "unavailable"
+    },
+    {
+      "name": "Alderete",
+      "team": "SUN",
+      "pos": "DEF",
+      "cost": 4.8,
+      "sel": 0.1,
+      "news": "Illness - 75% chance of playing",
+      "chance": 75,
+      "status": "doubtful"
     },
     {
       "name": "Masuaku",
@@ -2145,10 +2111,10 @@
       "team": "LIV",
       "pos": "MID",
       "cost": 8.0,
-      "form": 9.2,
-      "sel": 33.4,
+      "form": 8.2,
+      "sel": 33.5,
       "xgi90": 0.44,
-      "ep_next": 9.2
+      "ep_next": 8.2
     },
     {
       "name": "Barnes",
@@ -2156,7 +2122,7 @@
       "pos": "MID",
       "cost": 6.4,
       "form": 8.2,
-      "sel": 21.5,
+      "sel": 21.6,
       "xgi90": 0.45,
       "ep_next": 8.2
     },
@@ -2176,7 +2142,7 @@
       "pos": "FWD",
       "cost": 6.3,
       "form": 7.8,
-      "sel": 24.2,
+      "sel": 24.3,
       "xgi90": 0.57,
       "ep_next": 7.8
     },
@@ -2186,9 +2152,39 @@
       "pos": "MID",
       "cost": 5.1,
       "form": 7.5,
-      "sel": 3.8,
+      "sel": 3.9,
       "xgi90": 0.46,
       "ep_next": 7.5
+    },
+    {
+      "name": "O.Dango",
+      "team": "BRE",
+      "pos": "MID",
+      "cost": 6.2,
+      "form": 7.2,
+      "sel": 1.1,
+      "xgi90": 0.41,
+      "ep_next": 7.2
+    },
+    {
+      "name": "Hill",
+      "team": "BOU",
+      "pos": "DEF",
+      "cost": 5.8,
+      "form": 6.8,
+      "sel": 9.5,
+      "xgi90": 0.11,
+      "ep_next": 6.8
+    },
+    {
+      "name": "Yeremy",
+      "team": "CRY",
+      "pos": "MID",
+      "cost": 5.5,
+      "form": 6.8,
+      "sel": 0.3,
+      "xgi90": 0.41,
+      "ep_next": 6.8
     },
     {
       "name": "Muniz",
@@ -2201,24 +2197,14 @@
       "ep_next": 6.8
     },
     {
-      "name": "Alysson",
-      "team": "AVL",
-      "pos": "MID",
-      "cost": 5.0,
-      "form": 6.6,
-      "sel": 1.7,
-      "xgi90": 0.22,
-      "ep_next": 6.6
-    },
-    {
-      "name": "B.Fernandes",
-      "team": "MUN",
-      "pos": "MID",
-      "cost": 11.6,
-      "form": 6.6,
-      "sel": 20.6,
-      "xgi90": 0.64,
-      "ep_next": 6.6
+      "name": "Emegha",
+      "team": "CHE",
+      "pos": "FWD",
+      "cost": 4.9,
+      "form": 6.5,
+      "sel": 1.2,
+      "xgi90": 1.23,
+      "ep_next": 6.5
     },
     {
       "name": "Gibbs-White",
@@ -2229,26 +2215,6 @@
       "sel": 14.2,
       "xgi90": 0.61,
       "ep_next": 6.5
-    },
-    {
-      "name": "Roefs",
-      "team": "SUN",
-      "pos": "GKP",
-      "cost": 4.8,
-      "form": 6.4,
-      "sel": 2.2,
-      "xgi90": 0.0,
-      "ep_next": 6.4
-    },
-    {
-      "name": "Hill",
-      "team": "BOU",
-      "pos": "DEF",
-      "cost": 5.8,
-      "form": 6.2,
-      "sel": 9.5,
-      "xgi90": 0.11,
-      "ep_next": 6.2
     },
     {
       "name": "Tzolakis",
@@ -2281,13 +2247,23 @@
       "ep_next": 6.0
     },
     {
-      "name": "O.Dango",
+      "name": "Ajer",
       "team": "BRE",
+      "pos": "DEF",
+      "cost": 4.6,
+      "form": 6.0,
+      "sel": 5.2,
+      "xgi90": 0.12,
+      "ep_next": 6.0
+    },
+    {
+      "name": "Caicedo",
+      "team": "CHE",
       "pos": "MID",
-      "cost": 6.2,
+      "cost": 5.3,
       "form": 6.0,
       "sel": 1.1,
-      "xgi90": 0.41,
+      "xgi90": 0.1,
       "ep_next": 6.0
     },
     {
@@ -2301,24 +2277,14 @@
       "ep_next": 6.0
     },
     {
-      "name": "Szoboszlai",
-      "team": "LIV",
+      "name": "Lewis-Potter",
+      "team": "BRE",
       "pos": "MID",
-      "cost": 6.9,
-      "form": 6.0,
-      "sel": 17.7,
-      "xgi90": 0.46,
-      "ep_next": 6.0
-    },
-    {
-      "name": "Mukiele",
-      "team": "SUN",
-      "pos": "DEF",
-      "cost": 5.3,
-      "form": 6.0,
-      "sel": 1.4,
-      "xgi90": 0.13,
-      "ep_next": 6.0
+      "cost": 5.5,
+      "form": 5.8,
+      "sel": 2.4,
+      "xgi90": 0.36,
+      "ep_next": 5.8
     },
     {
       "name": "Verbruggen",
@@ -2328,6 +2294,36 @@
       "form": 5.8,
       "sel": 26.7,
       "xgi90": 0.02,
+      "ep_next": 5.8
+    },
+    {
+      "name": "Szoboszlai",
+      "team": "LIV",
+      "pos": "MID",
+      "cost": 6.9,
+      "form": 5.8,
+      "sel": 17.7,
+      "xgi90": 0.46,
+      "ep_next": 5.8
+    },
+    {
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "pos": "MID",
+      "cost": 11.6,
+      "form": 5.8,
+      "sel": 20.6,
+      "xgi90": 0.64,
+      "ep_next": 5.8
+    },
+    {
+      "name": "Roefs",
+      "team": "SUN",
+      "pos": "GKP",
+      "cost": 4.8,
+      "form": 5.8,
+      "sel": 2.2,
+      "xgi90": 0.0,
       "ep_next": 5.8
     },
     {
@@ -2341,14 +2337,14 @@
       "ep_next": 5.8
     },
     {
-      "name": "Yeremy",
-      "team": "CRY",
-      "pos": "MID",
-      "cost": 5.5,
-      "form": 5.6,
-      "sel": 0.3,
-      "xgi90": 0.41,
-      "ep_next": 5.6
+      "name": "Silva",
+      "team": "BOU",
+      "pos": "DEF",
+      "cost": 5.2,
+      "form": 5.5,
+      "sel": 6.3,
+      "xgi90": 0.18,
+      "ep_next": 5.5
     },
     {
       "name": "Thiaw",
@@ -2361,53 +2357,43 @@
       "ep_next": 5.5
     },
     {
-      "name": "Vuskovic",
-      "team": "BHA",
-      "pos": "DEF",
-      "cost": 5.4,
-      "form": 5.4,
-      "sel": 12.2,
-      "xgi90": 0.15,
-      "ep_next": 5.4
-    },
-    {
-      "name": "Caicedo",
-      "team": "CHE",
+      "name": "Gomes",
+      "team": "AVL",
       "pos": "MID",
-      "cost": 5.3,
-      "form": 5.4,
-      "sel": 1.1,
-      "xgi90": 0.1,
-      "ep_next": 5.4
-    },
-    {
-      "name": "Emegha",
-      "team": "CHE",
-      "pos": "FWD",
-      "cost": 4.9,
-      "form": 5.4,
-      "sel": 1.2,
-      "xgi90": 1.23,
-      "ep_next": 5.4
-    },
-    {
-      "name": "Evanilson",
-      "team": "BOU",
-      "pos": "FWD",
-      "cost": 6.8,
+      "cost": 5.5,
       "form": 5.2,
-      "sel": 31.7,
-      "xgi90": 0.55,
+      "sel": 0.1,
+      "xgi90": 0.14,
       "ep_next": 5.2
     },
     {
-      "name": "Ajer",
-      "team": "BRE",
-      "pos": "DEF",
-      "cost": 4.6,
+      "name": "Tavernier",
+      "team": "BOU",
+      "pos": "MID",
+      "cost": 7.0,
       "form": 5.2,
-      "sel": 5.2,
-      "xgi90": 0.12,
+      "sel": 37.9,
+      "xgi90": 0.62,
+      "ep_next": 5.2
+    },
+    {
+      "name": "Kelleher",
+      "team": "BRE",
+      "pos": "GKP",
+      "cost": 5.0,
+      "form": 5.2,
+      "sel": 5.9,
+      "xgi90": 0.0,
+      "ep_next": 5.2
+    },
+    {
+      "name": "Neto",
+      "team": "CHE",
+      "pos": "MID",
+      "cost": 6.5,
+      "form": 5.2,
+      "sel": 3.9,
+      "xgi90": 0.37,
       "ep_next": 5.2
     },
     {
@@ -2418,26 +2404,6 @@
       "form": 5.2,
       "sel": 11.8,
       "xgi90": 0.08,
-      "ep_next": 5.2
-    },
-    {
-      "name": "Slater",
-      "team": "HUL",
-      "pos": "MID",
-      "cost": 4.5,
-      "form": 5.2,
-      "sel": 3.9,
-      "xgi90": 0.12,
-      "ep_next": 5.2
-    },
-    {
-      "name": "Elvedi",
-      "team": "LEE",
-      "pos": "DEF",
-      "cost": 4.5,
-      "form": 5.2,
-      "sel": 0.3,
-      "xgi90": 0.14,
       "ep_next": 5.2
     }
   ],
@@ -3211,9 +3177,9 @@
         "status": "a",
         "news": "",
         "chance": null,
-        "form": 4.0,
-        "sel": 52.3,
-        "ep_next": 4.0,
+        "form": 3.5,
+        "sel": 52.4,
+        "ep_next": 3.5,
         "slot": 3,
         "captain": false,
         "vice": false,
@@ -3259,9 +3225,9 @@
         "status": "a",
         "news": "",
         "chance": null,
-        "form": 4.4,
-        "sel": 48.1,
-        "ep_next": 4.4,
+        "form": 3.0,
+        "sel": 48.0,
+        "ep_next": 3.0,
         "slot": 6,
         "captain": false,
         "vice": false,
@@ -3275,9 +3241,9 @@
         "status": "a",
         "news": "",
         "chance": null,
-        "form": 2.8,
-        "sel": 43.3,
-        "ep_next": 2.8,
+        "form": 3.0,
+        "sel": 43.2,
+        "ep_next": 3.0,
         "slot": 7,
         "captain": false,
         "vice": false,
@@ -3291,9 +3257,9 @@
         "status": "a",
         "news": "",
         "chance": 100,
-        "form": 2.6,
+        "form": 2.8,
         "sel": 17.8,
-        "ep_next": 2.6,
+        "ep_next": 2.8,
         "slot": 8,
         "captain": false,
         "vice": true,
@@ -3307,9 +3273,9 @@
         "status": "a",
         "news": "",
         "chance": null,
-        "form": 5.2,
+        "form": 4.2,
         "sel": 31.7,
-        "ep_next": 5.2,
+        "ep_next": 4.2,
         "slot": 9,
         "captain": false,
         "vice": false,
@@ -3371,9 +3337,9 @@
         "status": "a",
         "news": "",
         "chance": 100,
-        "form": 2.4,
+        "form": 2.2,
         "sel": 1.9,
-        "ep_next": 2.4,
+        "ep_next": 2.2,
         "slot": 13,
         "captain": false,
         "vice": false,
@@ -3403,9 +3369,9 @@
         "status": "a",
         "news": "",
         "chance": 100,
-        "form": 2.2,
+        "form": 3.0,
         "sel": 5.6,
-        "ep_next": 2.2,
+        "ep_next": 3.0,
         "slot": 15,
         "captain": false,
         "vice": false,
