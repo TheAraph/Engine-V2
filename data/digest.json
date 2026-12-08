@@ -1,109 +1,110 @@
 {
-  "generated_at": "2026-12-07T20:02:54.685520+00:00",
+  "generated_at": "2026-12-08T11:27:13.417238+00:00",
   "next_gw": 15,
   "deadline": "2026-12-12T13:30:00Z",
   "is_first_run": false,
   "totals": {
     "players": 679,
     "flagged": 203,
-    "managers": 11393044
+    "managers": 11394835
   },
   "changes": {
-    "new_injuries": [
-      {
-        "name": "Martinez",
-        "team": "MUN",
-        "pos": "DEF",
-        "cost": 4.8,
-        "sel": 0.9,
-        "news": "Unspecified injury - 75% chance of playing",
-        "chance": 75
-      }
-    ],
-    "worsened": [
-      {
-        "name": "Yoro",
-        "team": "MUN",
-        "pos": "DEF",
-        "cost": 4.8,
-        "sel": 0.4,
-        "news": "Hamstring injury - Unknown return date",
-        "chance": 0,
-        "from": 50,
-        "to": 0
-      }
-    ],
+    "new_injuries": [],
+    "worsened": [],
     "recovered": [],
-    "price_rises": [],
-    "price_falls": [],
-    "form_risers": [
+    "price_rises": [
       {
-        "name": "Barnes",
-        "team": "NEW",
+        "name": "Gibbs-White",
+        "team": "NFO",
         "pos": "MID",
-        "cost": 6.4,
-        "sel": 21.3,
+        "cost": 8.0,
+        "sel": 14.2,
         "news": "",
-        "chance": null,
-        "form_from": 7.0,
-        "form_to": 8.2
+        "chance": 100,
+        "from": 7.9,
+        "to": 8.0
+      }
+    ],
+    "price_falls": [
+      {
+        "name": "White",
+        "team": "ARS",
+        "pos": "DEF",
+        "cost": 5.2,
+        "sel": 3.3,
+        "news": "",
+        "chance": 100,
+        "from": 5.3,
+        "to": 5.2
       },
       {
-        "name": "McBurnie",
-        "team": "HUL",
+        "name": "Gonzalo",
+        "team": "FUL",
         "pos": "FWD",
         "cost": 5.6,
-        "sel": 3.2,
-        "news": "",
-        "chance": 100,
-        "form_from": 6.6,
-        "form_to": 7.8
-      },
-      {
-        "name": "Calvert-Lewin",
-        "team": "LEE",
-        "pos": "FWD",
-        "cost": 6.3,
-        "sel": 24.1,
-        "news": "",
-        "chance": 100,
-        "form_from": 6.6,
-        "form_to": 7.8
-      },
-      {
-        "name": "Eze",
-        "team": "ARS",
-        "pos": "MID",
-        "cost": 6.2,
-        "sel": 1.3,
+        "sel": 2.3,
         "news": "",
         "chance": null,
-        "form_from": 5.0,
-        "form_to": 6.0
+        "from": 5.7,
+        "to": 5.6
       },
       {
-        "name": "Maddison",
-        "team": "TOT",
-        "pos": "MID",
-        "cost": 6.2,
-        "sel": 1.4,
+        "name": "Robinson",
+        "team": "FUL",
+        "pos": "DEF",
+        "cost": 4.3,
+        "sel": 1.1,
         "news": "",
         "chance": 100,
-        "form_from": 4.0,
-        "form_to": 5.0
+        "from": 4.4,
+        "to": 4.3
       },
       {
-        "name": "Belloumi",
-        "team": "HUL",
+        "name": "Hinshelwood",
+        "team": "BHA",
         "pos": "MID",
-        "cost": 5.1,
-        "sel": 8.0,
+        "cost": 5.8,
+        "sel": 0.5,
         "news": "",
         "chance": 100,
-        "form_from": 3.8,
-        "form_to": 4.8
+        "from": 5.9,
+        "to": 5.8
+      },
+      {
+        "name": "Amenda",
+        "team": "COV",
+        "pos": "DEF",
+        "cost": 3.8,
+        "sel": 0.4,
+        "news": "Calf injury - Unknown return date",
+        "chance": 0,
+        "from": 3.9,
+        "to": 3.8
+      },
+      {
+        "name": "Barkley",
+        "team": "AVL",
+        "pos": "MID",
+        "cost": 4.8,
+        "sel": 0.2,
+        "news": "",
+        "chance": 100,
+        "from": 4.9,
+        "to": 4.8
+      },
+      {
+        "name": "Torp",
+        "team": "COV",
+        "pos": "MID",
+        "cost": 5.2,
+        "sel": 0.1,
+        "news": "",
+        "chance": null,
+        "from": 5.3,
+        "to": 5.2
       }
     ],
+    "form_risers": [],
     "ownership_surges": []
   },
   "flagged": [
@@ -158,16 +159,6 @@
       "status": "injured"
     },
     {
-      "name": "Barcola",
-      "team": "LIV",
-      "pos": "MID",
-      "cost": 8.1,
-      "sel": 3.5,
-      "news": "Suspended until 19 Dec",
-      "chance": 0,
-      "status": "suspended"
-    },
-    {
       "name": "Mitchell",
       "team": "CRY",
       "pos": "DEF",
@@ -176,6 +167,16 @@
       "news": "Unspecified injury - 75% chance of playing",
       "chance": 75,
       "status": "doubtful"
+    },
+    {
+      "name": "Barcola",
+      "team": "LIV",
+      "pos": "MID",
+      "cost": 8.1,
+      "sel": 3.4,
+      "news": "Suspended until 19 Dec",
+      "chance": 0,
+      "status": "suspended"
     },
     {
       "name": "Brobbey",
@@ -521,7 +522,7 @@
       "name": "Amenda",
       "team": "COV",
       "pos": "DEF",
-      "cost": 3.9,
+      "cost": 3.8,
       "sel": 0.4,
       "news": "Calf injury - Unknown return date",
       "chance": 0,
@@ -2145,7 +2146,7 @@
       "pos": "MID",
       "cost": 8.0,
       "form": 9.2,
-      "sel": 33.3,
+      "sel": 33.4,
       "xgi90": 0.44,
       "ep_next": 9.2
     },
@@ -2155,7 +2156,7 @@
       "pos": "MID",
       "cost": 6.4,
       "form": 8.2,
-      "sel": 21.3,
+      "sel": 21.5,
       "xgi90": 0.45,
       "ep_next": 8.2
     },
@@ -2175,7 +2176,7 @@
       "pos": "FWD",
       "cost": 6.3,
       "form": 7.8,
-      "sel": 24.1,
+      "sel": 24.2,
       "xgi90": 0.57,
       "ep_next": 7.8
     },
@@ -2215,7 +2216,7 @@
       "pos": "MID",
       "cost": 11.6,
       "form": 6.6,
-      "sel": 20.5,
+      "sel": 20.6,
       "xgi90": 0.64,
       "ep_next": 6.6
     },
@@ -2223,9 +2224,9 @@
       "name": "Gibbs-White",
       "team": "NFO",
       "pos": "MID",
-      "cost": 7.9,
+      "cost": 8.0,
       "form": 6.5,
-      "sel": 14.1,
+      "sel": 14.2,
       "xgi90": 0.61,
       "ep_next": 6.5
     },
@@ -2365,7 +2366,7 @@
       "pos": "DEF",
       "cost": 5.4,
       "form": 5.4,
-      "sel": 12.1,
+      "sel": 12.2,
       "xgi90": 0.15,
       "ep_next": 5.4
     },
@@ -2385,7 +2386,7 @@
       "pos": "FWD",
       "cost": 4.9,
       "form": 5.4,
-      "sel": 1.1,
+      "sel": 1.2,
       "xgi90": 1.23,
       "ep_next": 5.4
     },
@@ -2395,7 +2396,7 @@
       "pos": "FWD",
       "cost": 6.8,
       "form": 5.2,
-      "sel": 31.8,
+      "sel": 31.7,
       "xgi90": 0.55,
       "ep_next": 5.2
     },
@@ -3165,7 +3166,7 @@
   "squad": {
     "name": "Qahbaleba FC",
     "manager": "Adam Ryan",
-    "overall_rank": 2291585,
+    "overall_rank": 2291581,
     "total_points": 792,
     "bank": 0.6,
     "value": 101.5,
@@ -3195,7 +3196,7 @@
         "news": "",
         "chance": 100,
         "form": 0.8,
-        "sel": 41.9,
+        "sel": 41.8,
         "ep_next": 0.8,
         "slot": 2,
         "captain": false,
@@ -3275,7 +3276,7 @@
         "news": "",
         "chance": null,
         "form": 2.8,
-        "sel": 43.5,
+        "sel": 43.3,
         "ep_next": 2.8,
         "slot": 7,
         "captain": false,
@@ -3291,7 +3292,7 @@
         "news": "",
         "chance": 100,
         "form": 2.6,
-        "sel": 17.9,
+        "sel": 17.8,
         "ep_next": 2.6,
         "slot": 8,
         "captain": false,
@@ -3307,7 +3308,7 @@
         "news": "",
         "chance": null,
         "form": 5.2,
-        "sel": 31.8,
+        "sel": 31.7,
         "ep_next": 5.2,
         "slot": 9,
         "captain": false,
