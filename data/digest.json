@@ -1,93 +1,80 @@
 {
-  "generated_at": "2026-12-10T14:55:06.864108+00:00",
+  "generated_at": "2026-12-10T23:18:15.443568+00:00",
   "next_gw": 15,
   "deadline": "2026-12-12T13:30:00Z",
   "is_first_run": false,
   "totals": {
     "players": 679,
     "flagged": 199,
-    "managers": 11400917
+    "managers": 11402120
   },
   "changes": {
     "new_injuries": [
       {
-        "name": "Virgil",
-        "team": "LIV",
+        "name": "Chilwell",
+        "team": "CRY",
         "pos": "DEF",
-        "cost": 6.5,
-        "sel": 15.8,
-        "news": "Knee injury - 75% chance of playing",
+        "cost": 4.3,
+        "sel": 0.2,
+        "news": "Illness - 75% chance of playing",
+        "chance": 75
+      },
+      {
+        "name": "Sadiki",
+        "team": "SUN",
+        "pos": "MID",
+        "cost": 4.8,
+        "sel": 0.2,
+        "news": "Unspecified injury - 75% chance of playing",
         "chance": 75
       }
     ],
-    "worsened": [],
+    "worsened": [
+      {
+        "name": "Stroud",
+        "team": "HUL",
+        "pos": "MID",
+        "cost": 4.9,
+        "sel": 0.1,
+        "news": "Calf injury - Unknown return date",
+        "chance": 0,
+        "from": 25,
+        "to": 0
+      },
+      {
+        "name": "Livramento",
+        "team": "NEW",
+        "pos": "DEF",
+        "cost": 4.8,
+        "sel": 0.1,
+        "news": "Hamstring injury - Unknown return date",
+        "chance": 0,
+        "from": 75,
+        "to": 0
+      }
+    ],
     "recovered": [
       {
-        "name": "Gakpo",
-        "team": "LIV",
-        "pos": "MID",
-        "cost": 7.0,
-        "sel": 4.8,
+        "name": "Tomiyasu",
+        "team": "CRY",
+        "pos": "DEF",
+        "cost": 4.3,
+        "sel": 0.2,
         "news": "",
         "chance": 100
       },
       {
-        "name": "Frimpong",
-        "team": "LIV",
-        "pos": "DEF",
-        "cost": 5.1,
-        "sel": 1.1,
+        "name": "Tel",
+        "team": "TOT",
+        "pos": "MID",
+        "cost": 5.6,
+        "sel": 0.2,
         "news": "",
         "chance": 100
       }
     ],
     "price_rises": [],
-    "price_falls": [
-      {
-        "name": "Calafiori",
-        "team": "ARS",
-        "pos": "DEF",
-        "cost": 5.6,
-        "sel": 41.5,
-        "news": "",
-        "chance": 100,
-        "from": 5.7,
-        "to": 5.6
-      },
-      {
-        "name": "Keane",
-        "team": "EVE",
-        "pos": "DEF",
-        "cost": 4.6,
-        "sel": 0.6,
-        "news": "",
-        "chance": null,
-        "from": 4.7,
-        "to": 4.6
-      },
-      {
-        "name": "Benitez",
-        "team": "CRY",
-        "pos": "GKP",
-        "cost": 4.4,
-        "sel": 0.1,
-        "news": "",
-        "chance": null,
-        "from": 4.5,
-        "to": 4.4
-      },
-      {
-        "name": "Alcaraz",
-        "team": "EVE",
-        "pos": "MID",
-        "cost": 4.7,
-        "sel": 0.1,
-        "news": "",
-        "chance": null,
-        "from": 4.8,
-        "to": 4.7
-      }
-    ],
+    "price_falls": [],
     "form_risers": [],
     "ownership_surges": []
   },
@@ -107,7 +94,7 @@
       "team": "LIV",
       "pos": "DEF",
       "cost": 6.5,
-      "sel": 15.8,
+      "sel": 15.7,
       "news": "Knee injury - 75% chance of playing",
       "chance": 75,
       "status": "doubtful"
@@ -138,19 +125,9 @@
       "pos": "DEF",
       "cost": 4.3,
       "sel": 3.4,
-      "news": "Unspecified injury - 75% chance of playing",
+      "news": "Knee injury - 75% chance of playing",
       "chance": 75,
       "status": "doubtful"
-    },
-    {
-      "name": "Barcola",
-      "team": "LIV",
-      "pos": "MID",
-      "cost": 8.1,
-      "sel": 3.3,
-      "news": "Suspended until 19 Dec",
-      "chance": 0,
-      "status": "suspended"
     },
     {
       "name": "Brobbey",
@@ -161,6 +138,16 @@
       "news": "Muscular injury - 50% chance of playing",
       "chance": 50,
       "status": "doubtful"
+    },
+    {
+      "name": "Barcola",
+      "team": "LIV",
+      "pos": "MID",
+      "cost": 8.1,
+      "sel": 3.2,
+      "news": "Suspended until 19 Dec",
+      "chance": 0,
+      "status": "suspended"
     },
     {
       "name": "James",
@@ -177,7 +164,7 @@
       "team": "LEE",
       "pos": "MID",
       "cost": 5.8,
-      "sel": 2.4,
+      "sel": 2.3,
       "news": "Knock - 75% chance of playing",
       "chance": 75,
       "status": "doubtful"
@@ -583,13 +570,13 @@
       "status": "unavailable"
     },
     {
-      "name": "Tomiyasu",
+      "name": "Chilwell",
       "team": "CRY",
       "pos": "DEF",
       "cost": 4.3,
       "sel": 0.2,
-      "news": "Calf injury - 50% chance of playing",
-      "chance": 50,
+      "news": "Illness - 75% chance of playing",
+      "chance": 75,
       "status": "doubtful"
     },
     {
@@ -633,16 +620,6 @@
       "status": "unavailable"
     },
     {
-      "name": "Tel",
-      "team": "TOT",
-      "pos": "MID",
-      "cost": 5.6,
-      "sel": 0.2,
-      "news": "Ankle injury - Unknown return date",
-      "chance": 0,
-      "status": "injured"
-    },
-    {
       "name": "Meunier",
       "team": "SUN",
       "pos": "DEF",
@@ -651,6 +628,16 @@
       "news": "Suspended until 20 Dec",
       "chance": 0,
       "status": "suspended"
+    },
+    {
+      "name": "Sadiki",
+      "team": "SUN",
+      "pos": "MID",
+      "cost": 4.8,
+      "sel": 0.2,
+      "news": "Unspecified injury - 75% chance of playing",
+      "chance": 75,
+      "status": "doubtful"
     },
     {
       "name": "Martinelli",
@@ -838,9 +825,9 @@
       "pos": "MID",
       "cost": 4.9,
       "sel": 0.1,
-      "news": "Calf injury - 25% chance of playing",
-      "chance": 25,
-      "status": "doubtful"
+      "news": "Calf injury - Unknown return date",
+      "chance": 0,
+      "status": "injured"
     },
     {
       "name": "Palacios",
@@ -918,9 +905,9 @@
       "pos": "DEF",
       "cost": 4.8,
       "sel": 0.1,
-      "news": "Hamstring injury - 75% chance of playing",
-      "chance": 75,
-      "status": "doubtful"
+      "news": "Hamstring injury - Unknown return date",
+      "chance": 0,
+      "status": "injured"
     },
     {
       "name": "Shahar",
@@ -1588,9 +1575,9 @@
       "pos": "MID",
       "cost": 5.0,
       "sel": 0.0,
-      "news": "Thigh injury - Expected back 14 Dec",
-      "chance": 0,
-      "status": "injured"
+      "news": "Thigh injury - 50% chance of playing",
+      "chance": 50,
+      "status": "doubtful"
     },
     {
       "name": "Morita",
@@ -2090,7 +2077,7 @@
       "pos": "MID",
       "cost": 8.0,
       "form": 8.2,
-      "sel": 33.8,
+      "sel": 34.0,
       "xgi90": 0.44,
       "ep_next": 8.2
     },
@@ -2100,7 +2087,7 @@
       "pos": "MID",
       "cost": 6.4,
       "form": 8.2,
-      "sel": 22.1,
+      "sel": 22.3,
       "xgi90": 0.45,
       "ep_next": 8.2
     },
@@ -2120,7 +2107,7 @@
       "pos": "FWD",
       "cost": 6.3,
       "form": 7.8,
-      "sel": 24.4,
+      "sel": 24.5,
       "xgi90": 0.57,
       "ep_next": 7.8
     },
@@ -2130,7 +2117,7 @@
       "pos": "MID",
       "cost": 5.1,
       "form": 7.5,
-      "sel": 4.0,
+      "sel": 4.1,
       "xgi90": 0.46,
       "ep_next": 7.5
     },
@@ -2140,7 +2127,7 @@
       "pos": "MID",
       "cost": 6.2,
       "form": 7.2,
-      "sel": 1.2,
+      "sel": 1.3,
       "xgi90": 0.41,
       "ep_next": 7.2
     },
@@ -2190,7 +2177,7 @@
       "pos": "MID",
       "cost": 8.0,
       "form": 6.5,
-      "sel": 14.5,
+      "sel": 14.6,
       "xgi90": 0.61,
       "ep_next": 6.5
     },
@@ -2200,7 +2187,7 @@
       "pos": "GKP",
       "cost": 4.7,
       "form": 6.2,
-      "sel": 14.2,
+      "sel": 14.3,
       "xgi90": 0.0,
       "ep_next": 6.2
     },
@@ -2230,7 +2217,7 @@
       "pos": "DEF",
       "cost": 4.6,
       "form": 6.0,
-      "sel": 5.4,
+      "sel": 5.5,
       "xgi90": 0.12,
       "ep_next": 6.0
     },
@@ -2270,7 +2257,7 @@
       "pos": "GKP",
       "cost": 4.8,
       "form": 5.8,
-      "sel": 26.8,
+      "sel": 26.9,
       "xgi90": 0.02,
       "ep_next": 5.8
     },
@@ -2280,7 +2267,7 @@
       "pos": "MID",
       "cost": 6.9,
       "form": 5.8,
-      "sel": 17.7,
+      "sel": 17.8,
       "xgi90": 0.46,
       "ep_next": 5.8
     },
@@ -2290,7 +2277,7 @@
       "pos": "MID",
       "cost": 11.6,
       "form": 5.8,
-      "sel": 20.8,
+      "sel": 21.0,
       "xgi90": 0.64,
       "ep_next": 5.8
     },
@@ -2350,7 +2337,7 @@
       "pos": "MID",
       "cost": 7.0,
       "form": 5.2,
-      "sel": 37.6,
+      "sel": 37.5,
       "xgi90": 0.62,
       "ep_next": 5.2
     },
@@ -2360,7 +2347,7 @@
       "pos": "GKP",
       "cost": 5.0,
       "form": 5.2,
-      "sel": 5.9,
+      "sel": 6.0,
       "xgi90": 0.0,
       "ep_next": 5.2
     },
@@ -3110,7 +3097,7 @@
   "squad": {
     "name": "Qahbaleba FC",
     "manager": "Adam Ryan",
-    "overall_rank": 2291573,
+    "overall_rank": 2291571,
     "total_points": 792,
     "bank": 0.6,
     "value": 101.5,
@@ -3140,7 +3127,7 @@
         "news": "",
         "chance": 100,
         "form": 0.8,
-        "sel": 41.5,
+        "sel": 41.4,
         "ep_next": 0.8,
         "slot": 2,
         "captain": false,
@@ -3156,7 +3143,7 @@
         "news": "",
         "chance": null,
         "form": 3.5,
-        "sel": 52.4,
+        "sel": 52.5,
         "ep_next": 3.5,
         "slot": 3,
         "captain": false,
@@ -3204,7 +3191,7 @@
         "news": "",
         "chance": null,
         "form": 3.0,
-        "sel": 48.0,
+        "sel": 47.9,
         "ep_next": 3.0,
         "slot": 6,
         "captain": false,
@@ -3220,7 +3207,7 @@
         "news": "",
         "chance": null,
         "form": 3.0,
-        "sel": 42.8,
+        "sel": 42.6,
         "ep_next": 3.0,
         "slot": 7,
         "captain": false,
@@ -3252,7 +3239,7 @@
         "news": "",
         "chance": null,
         "form": 4.2,
-        "sel": 31.4,
+        "sel": 31.3,
         "ep_next": 4.2,
         "slot": 9,
         "captain": false,
