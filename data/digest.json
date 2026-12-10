@@ -1,69 +1,91 @@
 {
-  "generated_at": "2026-12-09T12:08:30.243100+00:00",
+  "generated_at": "2026-12-10T14:55:06.864108+00:00",
   "next_gw": 15,
   "deadline": "2026-12-12T13:30:00Z",
   "is_first_run": false,
   "totals": {
     "players": 679,
-    "flagged": 200,
-    "managers": 11397976
+    "flagged": 199,
+    "managers": 11400917
   },
   "changes": {
-    "new_injuries": [],
+    "new_injuries": [
+      {
+        "name": "Virgil",
+        "team": "LIV",
+        "pos": "DEF",
+        "cost": 6.5,
+        "sel": 15.8,
+        "news": "Knee injury - 75% chance of playing",
+        "chance": 75
+      }
+    ],
     "worsened": [],
     "recovered": [
       {
-        "name": "Maguire",
-        "team": "MUN",
-        "pos": "DEF",
-        "cost": 4.5,
-        "sel": 4.0,
-        "news": "",
-        "chance": 100
-      },
-      {
-        "name": "Shaw",
-        "team": "MUN",
-        "pos": "DEF",
-        "cost": 4.2,
-        "sel": 2.8,
-        "news": "",
-        "chance": 100
-      },
-      {
-        "name": "Mings",
-        "team": "AVL",
-        "pos": "DEF",
-        "cost": 4.4,
-        "sel": 0.3,
-        "news": "",
-        "chance": 100
-      }
-    ],
-    "price_rises": [
-      {
-        "name": "Lewis-Potter",
-        "team": "BRE",
+        "name": "Gakpo",
+        "team": "LIV",
         "pos": "MID",
-        "cost": 5.6,
-        "sel": 2.4,
+        "cost": 7.0,
+        "sel": 4.8,
         "news": "",
-        "chance": null,
-        "from": 5.5,
-        "to": 5.6
+        "chance": 100
+      },
+      {
+        "name": "Frimpong",
+        "team": "LIV",
+        "pos": "DEF",
+        "cost": 5.1,
+        "sel": 1.1,
+        "news": "",
+        "chance": 100
       }
     ],
+    "price_rises": [],
     "price_falls": [
       {
-        "name": "Mings",
-        "team": "AVL",
+        "name": "Calafiori",
+        "team": "ARS",
         "pos": "DEF",
-        "cost": 4.4,
-        "sel": 0.3,
+        "cost": 5.6,
+        "sel": 41.5,
         "news": "",
         "chance": 100,
+        "from": 5.7,
+        "to": 5.6
+      },
+      {
+        "name": "Keane",
+        "team": "EVE",
+        "pos": "DEF",
+        "cost": 4.6,
+        "sel": 0.6,
+        "news": "",
+        "chance": null,
+        "from": 4.7,
+        "to": 4.6
+      },
+      {
+        "name": "Benitez",
+        "team": "CRY",
+        "pos": "GKP",
+        "cost": 4.4,
+        "sel": 0.1,
+        "news": "",
+        "chance": null,
         "from": 4.5,
         "to": 4.4
+      },
+      {
+        "name": "Alcaraz",
+        "team": "EVE",
+        "pos": "MID",
+        "cost": 4.7,
+        "sel": 0.1,
+        "news": "",
+        "chance": null,
+        "from": 4.8,
+        "to": 4.7
       }
     ],
     "form_risers": [],
@@ -81,13 +103,13 @@
       "status": "injured"
     },
     {
-      "name": "Gakpo",
+      "name": "Virgil",
       "team": "LIV",
-      "pos": "MID",
-      "cost": 7.0,
-      "sel": 4.8,
-      "news": "Calf injury - 50% chance of playing",
-      "chance": 50,
+      "pos": "DEF",
+      "cost": 6.5,
+      "sel": 15.8,
+      "news": "Knee injury - 75% chance of playing",
+      "chance": 75,
       "status": "doubtful"
     },
     {
@@ -125,7 +147,7 @@
       "team": "LIV",
       "pos": "MID",
       "cost": 8.1,
-      "sel": 3.4,
+      "sel": 3.3,
       "news": "Suspended until 19 Dec",
       "chance": 0,
       "status": "suspended"
@@ -239,16 +261,6 @@
       "news": "Suspended until 19 Dec",
       "chance": 0,
       "status": "suspended"
-    },
-    {
-      "name": "Frimpong",
-      "team": "LIV",
-      "pos": "DEF",
-      "cost": 5.1,
-      "sel": 1.1,
-      "news": "Illness - 75% chance of playing",
-      "chance": 75,
-      "status": "doubtful"
     },
     {
       "name": "Targett",
@@ -2078,7 +2090,7 @@
       "pos": "MID",
       "cost": 8.0,
       "form": 8.2,
-      "sel": 33.6,
+      "sel": 33.8,
       "xgi90": 0.44,
       "ep_next": 8.2
     },
@@ -2088,7 +2100,7 @@
       "pos": "MID",
       "cost": 6.4,
       "form": 8.2,
-      "sel": 21.8,
+      "sel": 22.1,
       "xgi90": 0.45,
       "ep_next": 8.2
     },
@@ -2098,7 +2110,7 @@
       "pos": "FWD",
       "cost": 5.6,
       "form": 7.8,
-      "sel": 3.2,
+      "sel": 3.3,
       "xgi90": 0.36,
       "ep_next": 7.8
     },
@@ -2108,7 +2120,7 @@
       "pos": "FWD",
       "cost": 6.3,
       "form": 7.8,
-      "sel": 24.3,
+      "sel": 24.4,
       "xgi90": 0.57,
       "ep_next": 7.8
     },
@@ -2118,7 +2130,7 @@
       "pos": "MID",
       "cost": 5.1,
       "form": 7.5,
-      "sel": 3.9,
+      "sel": 4.0,
       "xgi90": 0.46,
       "ep_next": 7.5
     },
@@ -2148,7 +2160,7 @@
       "pos": "MID",
       "cost": 5.5,
       "form": 6.8,
-      "sel": 0.3,
+      "sel": 0.4,
       "xgi90": 0.41,
       "ep_next": 6.8
     },
@@ -2158,7 +2170,7 @@
       "pos": "FWD",
       "cost": 5.3,
       "form": 6.8,
-      "sel": 0.9,
+      "sel": 1.0,
       "xgi90": 0.58,
       "ep_next": 6.8
     },
@@ -2178,7 +2190,7 @@
       "pos": "MID",
       "cost": 8.0,
       "form": 6.5,
-      "sel": 14.3,
+      "sel": 14.5,
       "xgi90": 0.61,
       "ep_next": 6.5
     },
@@ -2198,7 +2210,7 @@
       "pos": "FWD",
       "cost": 15.8,
       "form": 6.2,
-      "sel": 77.0,
+      "sel": 77.1,
       "xgi90": 0.78,
       "ep_next": 6.2
     },
@@ -2218,7 +2230,7 @@
       "pos": "DEF",
       "cost": 4.6,
       "form": 6.0,
-      "sel": 5.3,
+      "sel": 5.4,
       "xgi90": 0.12,
       "ep_next": 6.0
     },
@@ -2278,7 +2290,7 @@
       "pos": "MID",
       "cost": 11.6,
       "form": 5.8,
-      "sel": 20.7,
+      "sel": 20.8,
       "xgi90": 0.64,
       "ep_next": 5.8
     },
@@ -2298,7 +2310,7 @@
       "pos": "DEF",
       "cost": 4.1,
       "form": 5.8,
-      "sel": 1.6,
+      "sel": 1.7,
       "xgi90": 0.17,
       "ep_next": 5.8
     },
@@ -2308,7 +2320,7 @@
       "pos": "DEF",
       "cost": 5.2,
       "form": 5.5,
-      "sel": 6.3,
+      "sel": 6.2,
       "xgi90": 0.18,
       "ep_next": 5.5
     },
@@ -2318,7 +2330,7 @@
       "pos": "DEF",
       "cost": 4.9,
       "form": 5.5,
-      "sel": 1.9,
+      "sel": 2.0,
       "xgi90": 0.13,
       "ep_next": 5.5
     },
@@ -2338,7 +2350,7 @@
       "pos": "MID",
       "cost": 7.0,
       "form": 5.2,
-      "sel": 37.8,
+      "sel": 37.6,
       "xgi90": 0.62,
       "ep_next": 5.2
     },
@@ -3098,7 +3110,7 @@
   "squad": {
     "name": "Qahbaleba FC",
     "manager": "Adam Ryan",
-    "overall_rank": 2291576,
+    "overall_rank": 2291573,
     "total_points": 792,
     "bank": 0.6,
     "value": 101.5,
@@ -3123,12 +3135,12 @@
         "name": "Calafiori",
         "team": "ARS",
         "pos": "DEF",
-        "cost": 5.7,
+        "cost": 5.6,
         "status": "a",
         "news": "",
         "chance": 100,
         "form": 0.8,
-        "sel": 41.7,
+        "sel": 41.5,
         "ep_next": 0.8,
         "slot": 2,
         "captain": false,
@@ -3160,7 +3172,7 @@
         "news": "",
         "chance": 100,
         "form": 3.8,
-        "sel": 24.2,
+        "sel": 24.3,
         "ep_next": 3.8,
         "slot": 4,
         "captain": false,
@@ -3208,7 +3220,7 @@
         "news": "",
         "chance": null,
         "form": 3.0,
-        "sel": 43.1,
+        "sel": 42.8,
         "ep_next": 3.0,
         "slot": 7,
         "captain": false,
@@ -3224,7 +3236,7 @@
         "news": "",
         "chance": 100,
         "form": 2.8,
-        "sel": 17.7,
+        "sel": 17.6,
         "ep_next": 2.8,
         "slot": 8,
         "captain": false,
@@ -3240,7 +3252,7 @@
         "news": "",
         "chance": null,
         "form": 4.2,
-        "sel": 31.6,
+        "sel": 31.4,
         "ep_next": 4.2,
         "slot": 9,
         "captain": false,
@@ -3256,7 +3268,7 @@
         "news": "",
         "chance": 100,
         "form": 6.2,
-        "sel": 77.0,
+        "sel": 77.1,
         "ep_next": 6.2,
         "slot": 10,
         "captain": true,
@@ -3272,7 +3284,7 @@
         "news": "",
         "chance": null,
         "form": 4.2,
-        "sel": 11.1,
+        "sel": 11.2,
         "ep_next": 4.2,
         "slot": 11,
         "captain": false,
