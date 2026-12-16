@@ -1,42 +1,19 @@
 {
-  "generated_at": "2026-12-16T02:30:55.514453+00:00",
+  "generated_at": "2026-12-16T11:58:09.004200+00:00",
   "next_gw": 16,
   "deadline": "2026-12-19T11:00:00Z",
   "is_first_run": false,
   "totals": {
     "players": 683,
     "flagged": 202,
-    "managers": 11427478
+    "managers": 11428828
   },
   "changes": {
     "new_injuries": [],
     "worsened": [],
     "recovered": [],
     "price_rises": [],
-    "price_falls": [
-      {
-        "name": "Cairns",
-        "team": "LEE",
-        "pos": "GKP",
-        "cost": 3.9,
-        "sel": 0.2,
-        "news": "",
-        "chance": null,
-        "from": 4.0,
-        "to": 3.9
-      },
-      {
-        "name": "Davies",
-        "team": "LIV",
-        "pos": "GKP",
-        "cost": 3.9,
-        "sel": 0.1,
-        "news": "",
-        "chance": null,
-        "from": 4.0,
-        "to": 3.9
-      }
-    ],
+    "price_falls": [],
     "form_risers": [],
     "ownership_surges": []
   },
@@ -46,7 +23,7 @@
       "team": "TOT",
       "pos": "DEF",
       "cost": 5.3,
-      "sel": 23.2,
+      "sel": 23.1,
       "news": "Illness - 75% chance of playing",
       "chance": 75,
       "status": "doubtful"
@@ -226,7 +203,7 @@
       "team": "LEE",
       "pos": "MID",
       "cost": 5.7,
-      "sel": 1.2,
+      "sel": 1.1,
       "news": "Thigh injury - Expected back 1 Jan",
       "chance": 0,
       "status": "injured"
@@ -2089,7 +2066,7 @@
       "pos": "DEF",
       "cost": 5.9,
       "form": 7.0,
-      "sel": 11.0,
+      "sel": 11.1,
       "xgi90": 0.14,
       "ep_next": 7.0
     },
@@ -2109,7 +2086,7 @@
       "pos": "GKP",
       "cost": 4.7,
       "form": 7.0,
-      "sel": 14.3,
+      "sel": 14.4,
       "xgi90": 0.0,
       "ep_next": 7.0
     },
@@ -2129,7 +2106,7 @@
       "pos": "FWD",
       "cost": 6.4,
       "form": 6.6,
-      "sel": 26.8,
+      "sel": 26.9,
       "xgi90": 0.57,
       "ep_next": 6.6
     },
@@ -2339,7 +2316,7 @@
       "pos": "MID",
       "cost": 11.7,
       "form": 5.2,
-      "sel": 20.8,
+      "sel": 20.7,
       "xgi90": 0.64,
       "ep_next": 5.2
     },
@@ -2359,7 +2336,7 @@
       "pos": "MID",
       "cost": 6.6,
       "form": 5.0,
-      "sel": 16.2,
+      "sel": 16.3,
       "xgi90": 0.55,
       "ep_next": 5.0
     }
@@ -3089,7 +3066,7 @@
   "squad": {
     "name": "Qahbaleba FC",
     "manager": "Adam Ryan",
-    "overall_rank": 2569334,
+    "overall_rank": 2569332,
     "total_points": 847,
     "bank": 0.6,
     "value": 101.3,
@@ -3103,7 +3080,7 @@
         "news": "",
         "chance": 100,
         "form": 2.0,
-        "sel": 42.6,
+        "sel": 42.5,
         "ep_next": 2.0,
         "slot": 1,
         "captain": false,
@@ -3151,7 +3128,7 @@
         "news": "",
         "chance": null,
         "form": 3.2,
-        "sel": 53.4,
+        "sel": 53.5,
         "ep_next": 3.2,
         "slot": 4,
         "captain": false,
@@ -3215,7 +3192,7 @@
         "news": "",
         "chance": null,
         "form": 4.4,
-        "sel": 41.1,
+        "sel": 41.2,
         "ep_next": 4.4,
         "slot": 8,
         "captain": false,
@@ -3327,7 +3304,7 @@
         "news": "Illness - 75% chance of playing",
         "chance": 75,
         "form": 3.0,
-        "sel": 23.2,
+        "sel": 23.1,
         "ep_next": 2.2,
         "slot": 15,
         "captain": false,
