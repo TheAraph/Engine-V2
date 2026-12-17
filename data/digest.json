@@ -1,108 +1,19 @@
 {
-  "generated_at": "2026-12-17T06:44:59.880354+00:00",
+  "generated_at": "2026-12-17T13:37:23.474931+00:00",
   "next_gw": 16,
   "deadline": "2026-12-19T11:00:00Z",
   "is_first_run": false,
   "totals": {
     "players": 683,
     "flagged": 202,
-    "managers": 11433109
+    "managers": 11434432
   },
   "changes": {
-    "new_injuries": [
-      {
-        "name": "Rigg",
-        "team": "SUN",
-        "pos": "MID",
-        "cost": 4.7,
-        "sel": 0.0,
-        "news": "Unspecified injury - 75% chance of playing",
-        "chance": 75
-      }
-    ],
-    "worsened": [
-      {
-        "name": "Isidor",
-        "team": "SUN",
-        "pos": "FWD",
-        "cost": 5.3,
-        "sel": 0.7,
-        "news": "Hamstring injury - 50% chance of playing",
-        "chance": 50,
-        "from": 75,
-        "to": 50
-      },
-      {
-        "name": "Talbi",
-        "team": "SUN",
-        "pos": "MID",
-        "cost": 5.2,
-        "sel": 0.1,
-        "news": "Hamstring injury - Expected back 16 Jan",
-        "chance": 0,
-        "from": 75,
-        "to": 0
-      }
-    ],
-    "recovered": [
-      {
-        "name": "Mingueza",
-        "team": "CRY",
-        "pos": "DEF",
-        "cost": 4.2,
-        "sel": 0.0,
-        "news": "",
-        "chance": 100
-      }
-    ],
-    "price_rises": [
-      {
-        "name": "\u00d8degaard",
-        "team": "ARS",
-        "pos": "MID",
-        "cost": 6.7,
-        "sel": 16.7,
-        "news": "",
-        "chance": null,
-        "from": 6.6,
-        "to": 6.7
-      }
-    ],
-    "price_falls": [
-      {
-        "name": "Maitland-Niles",
-        "team": "EVE",
-        "pos": "DEF",
-        "cost": 4.3,
-        "sel": 0.9,
-        "news": "",
-        "chance": null,
-        "from": 4.4,
-        "to": 4.3
-      },
-      {
-        "name": "Fatawu",
-        "team": "IPS",
-        "pos": "MID",
-        "cost": 5.3,
-        "sel": 0.1,
-        "news": "",
-        "chance": 100,
-        "from": 5.4,
-        "to": 5.3
-      },
-      {
-        "name": "Philogene",
-        "team": "IPS",
-        "pos": "MID",
-        "cost": 5.3,
-        "sel": 0.1,
-        "news": "",
-        "chance": 100,
-        "from": 5.4,
-        "to": 5.3
-      }
-    ],
+    "new_injuries": [],
+    "worsened": [],
+    "recovered": [],
+    "price_rises": [],
+    "price_falls": [],
     "form_risers": [],
     "ownership_surges": []
   },
@@ -112,7 +23,7 @@
       "team": "TOT",
       "pos": "DEF",
       "cost": 5.3,
-      "sel": 22.8,
+      "sel": 22.6,
       "news": "Illness - 75% chance of playing",
       "chance": 75,
       "status": "doubtful"
@@ -122,7 +33,7 @@
       "team": "CHE",
       "pos": "FWD",
       "cost": 7.5,
-      "sel": 22.5,
+      "sel": 22.4,
       "news": "Thigh injury - Unknown return date",
       "chance": 0,
       "status": "injured"
@@ -172,7 +83,7 @@
       "team": "HUL",
       "pos": "FWD",
       "cost": 5.6,
-      "sel": 3.4,
+      "sel": 3.3,
       "news": "Thigh injury - 75% chance of playing",
       "chance": 75,
       "status": "doubtful"
@@ -232,7 +143,7 @@
       "team": "SUN",
       "pos": "MID",
       "cost": 5.6,
-      "sel": 1.8,
+      "sel": 1.7,
       "news": "Knee injury - Unknown return date",
       "chance": 0,
       "status": "injured"
@@ -853,7 +764,7 @@
       "pos": "MID",
       "cost": 5.2,
       "sel": 0.1,
-      "news": "Hip injury - Unknown return date",
+      "news": "Hip injury - Expected back 26 Dec",
       "chance": 0,
       "status": "injured"
     },
@@ -2145,7 +2056,7 @@
       "pos": "MID",
       "cost": 6.5,
       "form": 7.2,
-      "sel": 24.1,
+      "sel": 24.0,
       "xgi90": 0.44,
       "ep_next": 7.2
     },
@@ -2155,7 +2066,7 @@
       "pos": "DEF",
       "cost": 5.9,
       "form": 7.0,
-      "sel": 11.4,
+      "sel": 11.5,
       "xgi90": 0.14,
       "ep_next": 7.0
     },
@@ -2195,7 +2106,7 @@
       "pos": "FWD",
       "cost": 6.4,
       "form": 6.6,
-      "sel": 27.0,
+      "sel": 27.1,
       "xgi90": 0.57,
       "ep_next": 6.6
     },
@@ -2225,7 +2136,7 @@
       "pos": "MID",
       "cost": 5.1,
       "form": 6.4,
-      "sel": 4.6,
+      "sel": 4.5,
       "xgi90": 0.44,
       "ep_next": 6.4
     },
@@ -2375,7 +2286,7 @@
       "pos": "DEF",
       "cost": 4.1,
       "form": 5.4,
-      "sel": 2.0,
+      "sel": 2.1,
       "xgi90": 0.22,
       "ep_next": 5.4
     },
@@ -2425,7 +2336,7 @@
       "pos": "MID",
       "cost": 6.7,
       "form": 5.0,
-      "sel": 16.7,
+      "sel": 16.8,
       "xgi90": 0.55,
       "ep_next": 5.0
     }
@@ -3155,7 +3066,7 @@
   "squad": {
     "name": "Qahbaleba FC",
     "manager": "Adam Ryan",
-    "overall_rank": 2569331,
+    "overall_rank": 2569333,
     "total_points": 847,
     "bank": 0.6,
     "value": 101.3,
@@ -3201,7 +3112,7 @@
         "news": "",
         "chance": 100,
         "form": 2.6,
-        "sel": 5.4,
+        "sel": 5.3,
         "ep_next": 2.6,
         "slot": 3,
         "captain": false,
@@ -3217,7 +3128,7 @@
         "news": "",
         "chance": null,
         "form": 3.2,
-        "sel": 53.5,
+        "sel": 53.6,
         "ep_next": 3.2,
         "slot": 4,
         "captain": false,
@@ -3265,7 +3176,7 @@
         "news": "",
         "chance": null,
         "form": 4.4,
-        "sel": 48.7,
+        "sel": 48.8,
         "ep_next": 4.4,
         "slot": 7,
         "captain": false,
@@ -3313,7 +3224,7 @@
         "news": "",
         "chance": null,
         "form": 3.8,
-        "sel": 11.3,
+        "sel": 11.2,
         "ep_next": 3.8,
         "slot": 10,
         "captain": false,
@@ -3393,7 +3304,7 @@
         "news": "Illness - 75% chance of playing",
         "chance": 75,
         "form": 3.0,
-        "sel": 22.8,
+        "sel": 22.6,
         "ep_next": 2.2,
         "slot": 15,
         "captain": false,
