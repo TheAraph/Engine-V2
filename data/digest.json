@@ -1,199 +1,40 @@
 {
-  "generated_at": "2026-12-23T06:43:42.957131+00:00",
+  "generated_at": "2026-12-23T14:11:23.417685+00:00",
   "next_gw": 17,
   "deadline": "2026-12-26T11:00:00Z",
   "is_first_run": false,
   "totals": {
     "players": 686,
     "flagged": 214,
-    "managers": 11468722
+    "managers": 11469788
   },
   "changes": {
-    "new_injuries": [],
+    "new_injuries": [
+      {
+        "name": "Coyle",
+        "team": "HUL",
+        "pos": "DEF",
+        "cost": 4.0,
+        "sel": 0.6,
+        "news": "Concussion - Expected back 29 Dec",
+        "chance": 0
+      }
+    ],
     "worsened": [],
-    "recovered": [],
-    "price_rises": [
+    "recovered": [
       {
-        "name": "Barnes",
-        "team": "NEW",
+        "name": "Williams-Barnett",
+        "team": "TOT",
         "pos": "MID",
-        "cost": 6.6,
-        "sel": 24.7,
-        "news": "",
-        "chance": null,
-        "from": 6.5,
-        "to": 6.6
-      },
-      {
-        "name": "Muharemovi\u0107",
-        "team": "LEE",
-        "pos": "DEF",
-        "cost": 5.5,
-        "sel": 15.3,
-        "news": "",
-        "chance": null,
-        "from": 5.4,
-        "to": 5.5
-      },
-      {
-        "name": "Hill",
-        "team": "BOU",
-        "pos": "DEF",
-        "cost": 6.0,
-        "sel": 13.3,
-        "news": "",
-        "chance": null,
-        "from": 5.9,
-        "to": 6.0
-      },
-      {
-        "name": "Thiago",
-        "team": "BRE",
-        "pos": "FWD",
-        "cost": 7.9,
-        "sel": 9.5,
-        "news": "",
-        "chance": 100,
-        "from": 7.8,
-        "to": 7.9
-      },
-      {
-        "name": "Havertz",
-        "team": "ARS",
-        "pos": "FWD",
-        "cost": 7.5,
-        "sel": 6.9,
-        "news": "",
-        "chance": 100,
-        "from": 7.4,
-        "to": 7.5
-      },
-      {
-        "name": "O.Dango",
-        "team": "BRE",
-        "pos": "MID",
-        "cost": 6.4,
-        "sel": 4.2,
-        "news": "",
-        "chance": null,
-        "from": 6.3,
-        "to": 6.4
-      },
-      {
-        "name": "Alysson",
-        "team": "AVL",
-        "pos": "MID",
-        "cost": 5.1,
-        "sel": 3.3,
-        "news": "",
-        "chance": 100,
-        "from": 5.0,
-        "to": 5.1
-      }
-    ],
-    "price_falls": [
-      {
-        "name": "N.Jackson",
-        "team": "AVL",
-        "pos": "FWD",
-        "cost": 7.0,
-        "sel": 30.5,
-        "news": "",
-        "chance": null,
-        "from": 7.1,
-        "to": 7.0
-      },
-      {
-        "name": "Evanilson",
-        "team": "BOU",
-        "pos": "FWD",
-        "cost": 6.7,
-        "sel": 30.0,
-        "news": "",
-        "chance": null,
-        "from": 6.8,
-        "to": 6.7
-      },
-      {
-        "name": "Donnarumma",
-        "team": "MCI",
-        "pos": "GKP",
-        "cost": 5.3,
-        "sel": 6.3,
-        "news": "",
-        "chance": null,
-        "from": 5.4,
-        "to": 5.3
-      },
-      {
-        "name": "Tielemans",
-        "team": "MUN",
-        "pos": "MID",
-        "cost": 5.5,
-        "sel": 1.0,
-        "news": "",
-        "chance": 100,
-        "from": 5.6,
-        "to": 5.5
-      },
-      {
-        "name": "Dunk",
-        "team": "BHA",
-        "pos": "DEF",
         "cost": 4.4,
-        "sel": 0.9,
-        "news": "Hip injury - Unknown return date",
-        "chance": 0,
-        "from": 4.5,
-        "to": 4.4
-      },
-      {
-        "name": "Georginio",
-        "team": "BHA",
-        "pos": "FWD",
-        "cost": 5.1,
-        "sel": 0.3,
+        "sel": 0.5,
         "news": "",
-        "chance": 100,
-        "from": 5.2,
-        "to": 5.1
-      },
-      {
-        "name": "Amad",
-        "team": "MUN",
-        "pos": "MID",
-        "cost": 5.6,
-        "sel": 0.3,
-        "news": "",
-        "chance": 100,
-        "from": 5.7,
-        "to": 5.6
-      },
-      {
-        "name": "Shepherd",
-        "team": "COV",
-        "pos": "MID",
-        "cost": 4.2,
-        "sel": 0.2,
-        "news": "",
-        "chance": null,
-        "from": 4.3,
-        "to": 4.2
+        "chance": 100
       }
     ],
-    "form_risers": [
-      {
-        "name": "B.Fernandes",
-        "team": "MUN",
-        "pos": "MID",
-        "cost": 11.7,
-        "sel": 20.3,
-        "news": "",
-        "chance": 100,
-        "form_from": 6.8,
-        "form_to": 7.8
-      }
-    ],
+    "price_rises": [],
+    "price_falls": [],
+    "form_risers": [],
     "ownership_surges": []
   },
   "flagged": [
@@ -322,7 +163,7 @@
       "team": "BOU",
       "pos": "MID",
       "cost": 5.9,
-      "sel": 2.1,
+      "sel": 2.0,
       "news": "Head injury - 75% chance of playing",
       "chance": 75,
       "status": "doubtful"
@@ -333,9 +174,9 @@
       "pos": "DEF",
       "cost": 4.0,
       "sel": 1.7,
-      "news": "Calf injury - Expected back 26 Dec",
-      "chance": 0,
-      "status": "injured"
+      "news": "Calf injury - 50% chance of playing",
+      "chance": 50,
+      "status": "doubtful"
     },
     {
       "name": "E.Le F\u00e9e",
@@ -578,6 +419,16 @@
       "status": "unavailable"
     },
     {
+      "name": "Coyle",
+      "team": "HUL",
+      "pos": "DEF",
+      "cost": 4.0,
+      "sel": 0.6,
+      "news": "Concussion - Expected back 29 Dec",
+      "chance": 0,
+      "status": "injured"
+    },
+    {
       "name": "Obi",
       "team": "MUN",
       "pos": "FWD",
@@ -646,16 +497,6 @@
       "news": "not included in squad.",
       "chance": 0,
       "status": "unavailable"
-    },
-    {
-      "name": "Williams-Barnett",
-      "team": "TOT",
-      "pos": "MID",
-      "cost": 4.4,
-      "sel": 0.5,
-      "news": "Fatigue - Expected back 26 Dec",
-      "chance": 0,
-      "status": "injured"
     },
     {
       "name": "Hato",
@@ -1108,16 +949,6 @@
       "status": "doubtful"
     },
     {
-      "name": "Livramento",
-      "team": "NEW",
-      "pos": "DEF",
-      "cost": 4.8,
-      "sel": 0.1,
-      "news": "Hamstring injury - Unknown return date",
-      "chance": 0,
-      "status": "injured"
-    },
-    {
       "name": "Shahar",
       "team": "NEW",
       "pos": "DEF",
@@ -1173,7 +1004,7 @@
       "pos": "DEF",
       "cost": 4.3,
       "sel": 0.1,
-      "news": "Calf injury - Unknown return date",
+      "news": "Calf injury - Expected back 6 Jan",
       "chance": 0,
       "status": "injured"
     },
@@ -2168,6 +1999,16 @@
       "status": "injured"
     },
     {
+      "name": "Livramento",
+      "team": "NEW",
+      "pos": "DEF",
+      "cost": 4.8,
+      "sel": 0.0,
+      "news": "Hamstring injury - Unknown return date",
+      "chance": 0,
+      "status": "injured"
+    },
+    {
       "name": "A.Murphy",
       "team": "NEW",
       "pos": "DEF",
@@ -2355,7 +2196,7 @@
       "pos": "MID",
       "cost": 5.1,
       "form": 8.4,
-      "sel": 3.3,
+      "sel": 3.4,
       "xgi90": 0.38,
       "ep_next": 8.4
     },
@@ -2375,7 +2216,7 @@
       "pos": "MID",
       "cost": 11.7,
       "form": 7.8,
-      "sel": 20.3,
+      "sel": 20.4,
       "xgi90": 0.71,
       "ep_next": 7.8
     },
@@ -2385,7 +2226,7 @@
       "pos": "MID",
       "cost": 6.4,
       "form": 7.0,
-      "sel": 4.2,
+      "sel": 4.3,
       "xgi90": 0.41,
       "ep_next": 7.0
     },
@@ -2405,7 +2246,7 @@
       "pos": "FWD",
       "cost": 6.5,
       "form": 7.0,
-      "sel": 28.9,
+      "sel": 29.0,
       "xgi90": 0.71,
       "ep_next": 7.0
     },
@@ -2545,7 +2386,7 @@
       "pos": "MID",
       "cost": 8.0,
       "form": 5.6,
-      "sel": 15.1,
+      "sel": 15.0,
       "xgi90": 0.58,
       "ep_next": 5.6
     },
@@ -2555,7 +2396,7 @@
       "pos": "FWD",
       "cost": 7.0,
       "form": 5.4,
-      "sel": 30.5,
+      "sel": 30.4,
       "xgi90": 0.61,
       "ep_next": 5.4
     },
@@ -2575,7 +2416,7 @@
       "pos": "DEF",
       "cost": 5.5,
       "form": 5.4,
-      "sel": 15.3,
+      "sel": 15.4,
       "xgi90": 0.1,
       "ep_next": 5.4
     },
@@ -3365,7 +3206,7 @@
   "squad": {
     "name": "Qahbaleba FC",
     "manager": "Adam Ryan",
-    "overall_rank": 2527661,
+    "overall_rank": 2527662,
     "total_points": 927,
     "bank": 0.6,
     "value": 101.1,
@@ -3395,7 +3236,7 @@
         "news": "",
         "chance": 100,
         "form": 2.4,
-        "sel": 20.1,
+        "sel": 20.0,
         "ep_next": 2.4,
         "slot": 2,
         "captain": false,
@@ -3539,7 +3380,7 @@
         "news": "",
         "chance": null,
         "form": 3.0,
-        "sel": 30.0,
+        "sel": 29.7,
         "ep_next": 3.0,
         "slot": 11,
         "captain": false,
@@ -3587,7 +3428,7 @@
         "news": "",
         "chance": 100,
         "form": 1.4,
-        "sel": 38.5,
+        "sel": 38.4,
         "ep_next": 1.4,
         "slot": 14,
         "captain": false,
