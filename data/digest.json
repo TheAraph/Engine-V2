@@ -1,53 +1,19 @@
 {
-  "generated_at": "2026-12-25T07:11:46.734405+00:00",
+  "generated_at": "2026-12-25T14:10:08.071132+00:00",
   "next_gw": 17,
   "deadline": "2026-12-26T11:00:00Z",
   "is_first_run": false,
   "totals": {
     "players": 686,
     "flagged": 211,
-    "managers": 11474855
+    "managers": 11476269
   },
   "changes": {
     "new_injuries": [],
     "worsened": [],
     "recovered": [],
     "price_rises": [],
-    "price_falls": [
-      {
-        "name": "Konsa",
-        "team": "ARS",
-        "pos": "DEF",
-        "cost": 4.5,
-        "sel": 16.3,
-        "news": "",
-        "chance": 100,
-        "from": 4.6,
-        "to": 4.5
-      },
-      {
-        "name": "Tonali",
-        "team": "TOT",
-        "pos": "MID",
-        "cost": 5.1,
-        "sel": 1.4,
-        "news": "",
-        "chance": 100,
-        "from": 5.2,
-        "to": 5.1
-      },
-      {
-        "name": "Dowell",
-        "team": "HUL",
-        "pos": "MID",
-        "cost": 4.2,
-        "sel": 0.2,
-        "news": "",
-        "chance": null,
-        "from": 4.3,
-        "to": 4.2
-      }
-    ],
+    "price_falls": [],
     "form_risers": [],
     "ownership_surges": []
   },
@@ -57,7 +23,7 @@
       "team": "LIV",
       "pos": "DEF",
       "cost": 6.4,
-      "sel": 11.8,
+      "sel": 11.7,
       "news": "Knee injury - 25% chance of playing",
       "chance": 25,
       "status": "doubtful"
@@ -107,7 +73,7 @@
       "team": "COV",
       "pos": "MID",
       "cost": 5.1,
-      "sel": 3.9,
+      "sel": 3.8,
       "news": "Shoulder injury - 75% chance of playing",
       "chance": 75,
       "status": "doubtful"
@@ -123,22 +89,22 @@
       "status": "injured"
     },
     {
-      "name": "Mateta",
-      "team": "CRY",
-      "pos": "FWD",
-      "cost": 6.4,
-      "sel": 2.9,
-      "news": "Hamstring injury - Unknown return date",
-      "chance": 0,
-      "status": "injured"
-    },
-    {
       "name": "James",
       "team": "CHE",
       "pos": "DEF",
       "cost": 5.2,
       "sel": 2.8,
       "news": "Knee injury - Unknown return date",
+      "chance": 0,
+      "status": "injured"
+    },
+    {
+      "name": "Mateta",
+      "team": "CRY",
+      "pos": "FWD",
+      "cost": 6.4,
+      "sel": 2.8,
+      "news": "Hamstring injury - Unknown return date",
       "chance": 0,
       "status": "injured"
     },
@@ -2180,7 +2146,7 @@
       "pos": "MID",
       "cost": 5.1,
       "form": 8.4,
-      "sel": 3.9,
+      "sel": 4.1,
       "xgi90": 0.38,
       "ep_next": 8.4
     },
@@ -2200,7 +2166,7 @@
       "pos": "MID",
       "cost": 6.4,
       "form": 7.8,
-      "sel": 4.9,
+      "sel": 5.1,
       "xgi90": 0.41,
       "ep_next": 7.8
     },
@@ -2210,7 +2176,7 @@
       "pos": "MID",
       "cost": 11.7,
       "form": 7.8,
-      "sel": 20.7,
+      "sel": 20.8,
       "xgi90": 0.71,
       "ep_next": 7.8
     },
@@ -2220,7 +2186,7 @@
       "pos": "MID",
       "cost": 5.1,
       "form": 7.0,
-      "sel": 6.2,
+      "sel": 6.3,
       "xgi90": 0.38,
       "ep_next": 7.0
     },
@@ -2230,7 +2196,7 @@
       "pos": "FWD",
       "cost": 6.5,
       "form": 7.0,
-      "sel": 29.4,
+      "sel": 29.5,
       "xgi90": 0.71,
       "ep_next": 7.0
     },
@@ -2240,7 +2206,7 @@
       "pos": "MID",
       "cost": 6.2,
       "form": 6.8,
-      "sel": 8.7,
+      "sel": 8.8,
       "xgi90": 0.5,
       "ep_next": 6.8
     },
@@ -2270,7 +2236,7 @@
       "pos": "MID",
       "cost": 6.6,
       "form": 6.2,
-      "sel": 5.5,
+      "sel": 5.6,
       "xgi90": 0.38,
       "ep_next": 6.2
     },
@@ -2310,7 +2276,7 @@
       "pos": "DEF",
       "cost": 5.8,
       "form": 5.8,
-      "sel": 55.3,
+      "sel": 55.4,
       "xgi90": 0.5,
       "ep_next": 5.8
     },
@@ -2360,7 +2326,7 @@
       "pos": "MID",
       "cost": 8.0,
       "form": 5.6,
-      "sel": 14.8,
+      "sel": 14.7,
       "xgi90": 0.58,
       "ep_next": 5.6
     },
@@ -2370,7 +2336,7 @@
       "pos": "FWD",
       "cost": 7.0,
       "form": 5.4,
-      "sel": 30.0,
+      "sel": 29.8,
       "xgi90": 0.61,
       "ep_next": 5.4
     },
@@ -2380,7 +2346,7 @@
       "pos": "DEF",
       "cost": 5.5,
       "form": 5.4,
-      "sel": 15.5,
+      "sel": 15.6,
       "xgi90": 0.1,
       "ep_next": 5.4
     },
@@ -2410,7 +2376,7 @@
       "pos": "DEF",
       "cost": 6.0,
       "form": 5.2,
-      "sel": 13.3,
+      "sel": 13.2,
       "xgi90": 0.14,
       "ep_next": 5.2
     },
@@ -3190,7 +3156,7 @@
   "squad": {
     "name": "Qahbaleba FC",
     "manager": "Adam Ryan",
-    "overall_rank": 2527660,
+    "overall_rank": 2527658,
     "total_points": 927,
     "bank": 0.6,
     "value": 101.1,
@@ -3220,7 +3186,7 @@
         "news": "",
         "chance": 100,
         "form": 2.4,
-        "sel": 19.8,
+        "sel": 19.7,
         "ep_next": 2.4,
         "slot": 2,
         "captain": false,
@@ -3252,7 +3218,7 @@
         "news": "",
         "chance": null,
         "form": 5.8,
-        "sel": 55.3,
+        "sel": 55.4,
         "ep_next": 5.8,
         "slot": 4,
         "captain": false,
@@ -3316,7 +3282,7 @@
         "news": "",
         "chance": null,
         "form": 3.8,
-        "sel": 42.3,
+        "sel": 42.4,
         "ep_next": 3.8,
         "slot": 8,
         "captain": false,
@@ -3364,7 +3330,7 @@
         "news": "",
         "chance": null,
         "form": 3.0,
-        "sel": 28.5,
+        "sel": 28.1,
         "ep_next": 3.0,
         "slot": 11,
         "captain": false,
@@ -3412,7 +3378,7 @@
         "news": "",
         "chance": 100,
         "form": 1.4,
-        "sel": 37.8,
+        "sel": 37.7,
         "ep_next": 1.4,
         "slot": 14,
         "captain": false,
