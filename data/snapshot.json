@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-25T14:10:08.071132+00:00",
+  "captured_at": "2026-12-26T06:51:50.992806+00:00",
   "players": {
     "1": {
       "name": "Raya",
@@ -13,7 +13,7 @@
       "pts": 72,
       "ppg": 4.5,
       "mins": 1419,
-      "sel": 42.7,
+      "sel": 42.8,
       "xgi": 0.01,
       "xgi90": 0.0,
       "ep_next": 2.2,
@@ -25,8 +25,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 60350,
-      "transfers_out_event": 48879
+      "transfers_in_event": 76275,
+      "transfers_out_event": 58936
     },
     "2": {
       "name": "Arrizabalaga",
@@ -52,8 +52,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 87,
-      "transfers_out_event": 349
+      "transfers_in_event": 98,
+      "transfers_out_event": 399
     },
     "3": {
       "name": "Meslier",
@@ -79,8 +79,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 43,
-      "transfers_out_event": 44
+      "transfers_in_event": 48,
+      "transfers_out_event": 50
     },
     "4": {
       "name": "Gabriel",
@@ -94,7 +94,7 @@
       "pts": 85,
       "ppg": 5.3,
       "mins": 1440,
-      "sel": 31.1,
+      "sel": 31.4,
       "xgi": 2.44,
       "xgi90": 0.15,
       "ep_next": 3.6,
@@ -106,8 +106,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 116079,
-      "transfers_out_event": 39968
+      "transfers_in_event": 142102,
+      "transfers_out_event": 48789
     },
     "5": {
       "name": "J.Timber",
@@ -121,7 +121,7 @@
       "pts": 25,
       "ppg": 2.3,
       "mins": 649,
-      "sel": 1.6,
+      "sel": 1.5,
       "xgi": 1.4,
       "xgi90": 0.19,
       "ep_next": 2.0,
@@ -133,8 +133,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 9115,
-      "transfers_out_event": 16398
+      "transfers_in_event": 10591,
+      "transfers_out_event": 19375
     },
     "6": {
       "name": "Saliba",
@@ -160,8 +160,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 16235,
-      "transfers_out_event": 14037
+      "transfers_in_event": 18996,
+      "transfers_out_event": 16187
     },
     "7": {
       "name": "Lewis-Skelly",
@@ -187,8 +187,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 231,
-      "transfers_out_event": 868
+      "transfers_in_event": 272,
+      "transfers_out_event": 993
     },
     "8": {
       "name": "Calafiori",
@@ -202,7 +202,7 @@
       "pts": 65,
       "ppg": 4.6,
       "mins": 1032,
-      "sel": 37.7,
+      "sel": 37.0,
       "xgi": 2.38,
       "xgi90": 0.21,
       "ep_next": 1.4,
@@ -214,8 +214,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 21844,
-      "transfers_out_event": 258827
+      "transfers_in_event": 26780,
+      "transfers_out_event": 318296
     },
     "9": {
       "name": "Hincapie",
@@ -241,8 +241,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 8430,
-      "transfers_out_event": 843
+      "transfers_in_event": 10227,
+      "transfers_out_event": 1057
     },
     "10": {
       "name": "White",
@@ -256,7 +256,7 @@
       "pts": 60,
       "ppg": 6.0,
       "mins": 756,
-      "sel": 3.8,
+      "sel": 3.9,
       "xgi": 2.08,
       "xgi90": 0.25,
       "ep_next": 3.6,
@@ -268,8 +268,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 54184,
-      "transfers_out_event": 4880
+      "transfers_in_event": 68300,
+      "transfers_out_event": 6154
     },
     "11": {
       "name": "Mosquera",
@@ -295,8 +295,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 258,
-      "transfers_out_event": 1404
+      "transfers_in_event": 303,
+      "transfers_out_event": 1691
     },
     "12": {
       "name": "Saka",
@@ -322,8 +322,8 @@
       "corners": 2,
       "fks": 2,
       "cost_change_event": 0,
-      "transfers_in_event": 477,
-      "transfers_out_event": 5786
+      "transfers_in_event": 514,
+      "transfers_out_event": 6653
     },
     "13": {
       "name": "Rice",
@@ -349,8 +349,8 @@
       "corners": 1,
       "fks": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 15037,
-      "transfers_out_event": 34126
+      "transfers_in_event": 17725,
+      "transfers_out_event": 40733
     },
     "14": {
       "name": "Eze",
@@ -376,8 +376,8 @@
       "corners": null,
       "fks": 3,
       "cost_change_event": 0,
-      "transfers_in_event": 996,
-      "transfers_out_event": 8308
+      "transfers_in_event": 1165,
+      "transfers_out_event": 10052
     },
     "15": {
       "name": "\u00d8degaard",
@@ -391,7 +391,7 @@
       "pts": 77,
       "ppg": 4.8,
       "mins": 1293,
-      "sel": 20.1,
+      "sel": 20.3,
       "xgi": 7.46,
       "xgi90": 0.52,
       "ep_next": 4.4,
@@ -403,8 +403,8 @@
       "corners": 3,
       "fks": 4,
       "cost_change_event": 1,
-      "transfers_in_event": 144459,
-      "transfers_out_event": 53973
+      "transfers_in_event": 179734,
+      "transfers_out_event": 67550
     },
     "16": {
       "name": "Madueke",
@@ -430,8 +430,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2790,
-      "transfers_out_event": 10674
+      "transfers_in_event": 3720,
+      "transfers_out_event": 13173
     },
     "17": {
       "name": "Merino",
@@ -457,8 +457,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 226,
-      "transfers_out_event": 645
+      "transfers_in_event": 264,
+      "transfers_out_event": 725
     },
     "18": {
       "name": "Martinelli",
@@ -485,7 +485,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 37
+      "transfers_out_event": 40
     },
     "19": {
       "name": "Zubimendi",
@@ -511,8 +511,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 86,
-      "transfers_out_event": 321
+      "transfers_in_event": 103,
+      "transfers_out_event": 356
     },
     "20": {
       "name": "Dowman",
@@ -538,8 +538,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 124,
-      "transfers_out_event": 181
+      "transfers_in_event": 131,
+      "transfers_out_event": 202
     },
     "22": {
       "name": "Nwaneri",
@@ -566,7 +566,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 2
+      "transfers_out_event": 3
     },
     "23": {
       "name": "F\u00e1bio Vieira",
@@ -646,8 +646,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1920,
-      "transfers_out_event": 5373
+      "transfers_in_event": 2197,
+      "transfers_out_event": 6269
     },
     "26": {
       "name": "Havertz",
@@ -661,7 +661,7 @@
       "pts": 65,
       "ppg": 4.1,
       "mins": 1147,
-      "sel": 7.2,
+      "sel": 7.5,
       "xgi": 5.68,
       "xgi90": 0.45,
       "ep_next": 5.0,
@@ -673,8 +673,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 1,
-      "transfers_in_event": 106636,
-      "transfers_out_event": 17679
+      "transfers_in_event": 131209,
+      "transfers_out_event": 22238
     },
     "27": {
       "name": "G.Jesus",
@@ -701,7 +701,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 49
+      "transfers_out_event": 57
     },
     "31": {
       "name": "Konsa",
@@ -715,7 +715,7 @@
       "pts": 63,
       "ppg": 4.8,
       "mins": 1091,
-      "sel": 16.3,
+      "sel": 16.0,
       "xgi": 0.72,
       "xgi90": 0.06,
       "ep_next": 1.0,
@@ -727,8 +727,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 23468,
-      "transfers_out_event": 106404
+      "transfers_in_event": 29773,
+      "transfers_out_event": 129748
     },
     "452": {
       "name": "Bruno G.",
@@ -754,8 +754,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2077,
-      "transfers_out_event": 5822
+      "transfers_in_event": 2460,
+      "transfers_out_event": 6693
     },
     "557": {
       "name": "Tzolis",
@@ -769,7 +769,7 @@
       "pts": 40,
       "ppg": 3.3,
       "mins": 772,
-      "sel": 3.6,
+      "sel": 3.7,
       "xgi": 2.84,
       "xgi90": 0.33,
       "ep_next": 3.4,
@@ -781,8 +781,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 22051,
-      "transfers_out_event": 4161
+      "transfers_in_event": 28501,
+      "transfers_out_event": 5167
     },
     "29": {
       "name": "M.Bizot",
@@ -808,8 +808,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 124,
-      "transfers_out_event": 219
+      "transfers_in_event": 149,
+      "transfers_out_event": 252
     },
     "30": {
       "name": "Digne",
@@ -836,7 +836,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 27
+      "transfers_out_event": 31
     },
     "32": {
       "name": "Cash",
@@ -862,8 +862,8 @@
       "corners": 5,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 3929,
-      "transfers_out_event": 5631
+      "transfers_in_event": 5149,
+      "transfers_out_event": 7033
     },
     "33": {
       "name": "Mings",
@@ -889,8 +889,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 485,
-      "transfers_out_event": 664
+      "transfers_in_event": 578,
+      "transfers_out_event": 792
     },
     "34": {
       "name": "Pau",
@@ -916,8 +916,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2593,
-      "transfers_out_event": 1385
+      "transfers_in_event": 3430,
+      "transfers_out_event": 1742
     },
     "35": {
       "name": "Bogarde",
@@ -943,8 +943,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 52,
-      "transfers_out_event": 104
+      "transfers_in_event": 65,
+      "transfers_out_event": 119
     },
     "36": {
       "name": "Maatsen",
@@ -970,8 +970,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 6086,
-      "transfers_out_event": 1408
+      "transfers_in_event": 8461,
+      "transfers_out_event": 1850
     },
     "37": {
       "name": "Lindel\u00f6f",
@@ -997,8 +997,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 49,
-      "transfers_out_event": 7653
+      "transfers_in_event": 52,
+      "transfers_out_event": 9067
     },
     "38": {
       "name": "A.Garc\u00eda",
@@ -1012,7 +1012,7 @@
       "pts": 0,
       "ppg": 0.0,
       "mins": 0,
-      "sel": 0.9,
+      "sel": 0.8,
       "xgi": 0.0,
       "xgi90": 0.0,
       "ep_next": 0.0,
@@ -1025,7 +1025,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 2079
+      "transfers_out_event": 2419
     },
     "39": {
       "name": "Nedeljkovic",
@@ -1052,13 +1052,13 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 125
+      "transfers_out_event": 143
     },
     "41": {
       "name": "Buend\u00eda",
       "team": "AVL",
       "pos": "MID",
-      "cost": 5.7,
+      "cost": 5.6,
       "status": "a",
       "news": "",
       "chance": null,
@@ -1077,9 +1077,9 @@
       "pens_text": "",
       "corners": 2,
       "fks": 1,
-      "cost_change_event": 0,
-      "transfers_in_event": 919,
-      "transfers_out_event": 3681
+      "cost_change_event": -1,
+      "transfers_in_event": 1082,
+      "transfers_out_event": 4409
     },
     "44": {
       "name": "Bailey",
@@ -1106,7 +1106,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 41
+      "transfers_out_event": 48
     },
     "45": {
       "name": "McGinn",
@@ -1132,8 +1132,8 @@
       "corners": 1,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 6223,
-      "transfers_out_event": 32599
+      "transfers_in_event": 7873,
+      "transfers_out_event": 40012
     },
     "46": {
       "name": "Barkley",
@@ -1159,8 +1159,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 209,
-      "transfers_out_event": 543
+      "transfers_in_event": 262,
+      "transfers_out_event": 646
     },
     "47": {
       "name": "Kamara",
@@ -1186,8 +1186,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 780,
-      "transfers_out_event": 1802
+      "transfers_in_event": 1075,
+      "transfers_out_event": 2116
     },
     "48": {
       "name": "Onana",
@@ -1213,8 +1213,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 11,
-      "transfers_out_event": 24
+      "transfers_in_event": 17,
+      "transfers_out_event": 27
     },
     "49": {
       "name": "Iling Jr",
@@ -1267,8 +1267,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 228,
-      "transfers_out_event": 1026
+      "transfers_in_event": 276,
+      "transfers_out_event": 1215
     },
     "51": {
       "name": "George Hemmings",
@@ -1294,8 +1294,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 4635,
-      "transfers_out_event": 3179
+      "transfers_in_event": 5754,
+      "transfers_out_event": 3887
     },
     "52": {
       "name": "Alysson",
@@ -1309,7 +1309,7 @@
       "pts": 73,
       "ppg": 4.9,
       "mins": 663,
-      "sel": 4.1,
+      "sel": 4.6,
       "xgi": 2.78,
       "xgi90": 0.38,
       "ep_next": 8.4,
@@ -1321,8 +1321,8 @@
       "corners": 4,
       "fks": null,
       "cost_change_event": 1,
-      "transfers_in_event": 216444,
-      "transfers_out_event": 8706
+      "transfers_in_event": 265021,
+      "transfers_out_event": 10731
     },
     "53": {
       "name": "Manzambi",
@@ -1336,7 +1336,7 @@
       "pts": 75,
       "ppg": 5.8,
       "mins": 871,
-      "sel": 8.8,
+      "sel": 8.9,
       "xgi": 4.85,
       "xgi90": 0.5,
       "ep_next": 6.8,
@@ -1348,8 +1348,8 @@
       "corners": null,
       "fks": 2,
       "cost_change_event": 0,
-      "transfers_in_event": 96360,
-      "transfers_out_event": 33756
+      "transfers_in_event": 122154,
+      "transfers_out_event": 41436
     },
     "54": {
       "name": "Gomes",
@@ -1375,8 +1375,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 776,
-      "transfers_out_event": 3603
+      "transfers_in_event": 785,
+      "transfers_out_event": 4400
     },
     "55": {
       "name": "Watkins",
@@ -1403,7 +1403,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 833
+      "transfers_out_event": 945
     },
     "56": {
       "name": "Abraham",
@@ -1429,8 +1429,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 633,
-      "transfers_out_event": 564
+      "transfers_in_event": 717,
+      "transfers_out_event": 640
     },
     "160": {
       "name": "Garnacho",
@@ -1456,8 +1456,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 108,
-      "transfers_out_event": 495
+      "transfers_in_event": 129,
+      "transfers_out_event": 532
     },
     "166": {
       "name": "N.Jackson",
@@ -1471,7 +1471,7 @@
       "pts": 83,
       "ppg": 5.5,
       "mins": 1185,
-      "sel": 29.8,
+      "sel": 29.2,
       "xgi": 7.99,
       "xgi90": 0.61,
       "ep_next": 5.4,
@@ -1483,8 +1483,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 135315,
-      "transfers_out_event": 251051
+      "transfers_in_event": 161469,
+      "transfers_out_event": 332175
     },
     "582": {
       "name": "Madjo",
@@ -1510,8 +1510,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1001,
-      "transfers_out_event": 3032
+      "transfers_in_event": 1171,
+      "transfers_out_event": 3599
     },
     "596": {
       "name": "Ruggeri",
@@ -1537,8 +1537,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 75,
-      "transfers_out_event": 66
+      "transfers_in_event": 86,
+      "transfers_out_event": 86
     },
     "597": {
       "name": "Suzuki",
@@ -1564,8 +1564,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 13918,
-      "transfers_out_event": 11942
+      "transfers_in_event": 17484,
+      "transfers_out_event": 14527
     },
     "606": {
       "name": "Rowe",
@@ -1591,8 +1591,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 125,
-      "transfers_out_event": 222
+      "transfers_in_event": 146,
+      "transfers_out_event": 257
     },
     "607": {
       "name": "Lynch",
@@ -1619,7 +1619,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 62
+      "transfers_out_event": 67
     },
     "611": {
       "name": "Wan-Bissaka",
@@ -1645,8 +1645,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 621,
-      "transfers_out_event": 764
+      "transfers_in_event": 705,
+      "transfers_out_event": 939
     },
     "618": {
       "name": "Goretzka",
@@ -1672,8 +1672,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 28,
-      "transfers_out_event": 789
+      "transfers_in_event": 29,
+      "transfers_out_event": 893
     },
     "630": {
       "name": "Harwood-Bellis",
@@ -1687,7 +1687,7 @@
       "pts": 22,
       "ppg": 3.1,
       "mins": 562,
-      "sel": 0.0,
+      "sel": 0.1,
       "xgi": 0.52,
       "xgi90": 0.09,
       "ep_next": 3.0,
@@ -1699,8 +1699,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1320,
-      "transfers_out_event": 241
+      "transfers_in_event": 1795,
+      "transfers_out_event": 294
     },
     "631": {
       "name": "Mbaye",
@@ -1726,8 +1726,8 @@
       "corners": 3,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1043,
-      "transfers_out_event": 2087
+      "transfers_in_event": 1200,
+      "transfers_out_event": 2419
     },
     "667": {
       "name": "Wright",
@@ -1753,8 +1753,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 626,
-      "transfers_out_event": 949
+      "transfers_in_event": 791,
+      "transfers_out_event": 1196
     },
     "672": {
       "name": "Ciss\u00e9",
@@ -1780,8 +1780,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 168,
-      "transfers_out_event": 65
+      "transfers_in_event": 206,
+      "transfers_out_event": 86
     },
     "57": {
       "name": "Petrovi\u0107",
@@ -1795,7 +1795,7 @@
       "pts": 49,
       "ppg": 3.1,
       "mins": 1440,
-      "sel": 3.9,
+      "sel": 3.8,
       "xgi": 0.0,
       "xgi90": 0.0,
       "ep_next": 2.6,
@@ -1807,8 +1807,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 9006,
-      "transfers_out_event": 11870
+      "transfers_in_event": 12076,
+      "transfers_out_event": 15576
     },
     "58": {
       "name": "Forster",
@@ -1834,8 +1834,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1876,
-      "transfers_out_event": 5910
+      "transfers_in_event": 2336,
+      "transfers_out_event": 7229
     },
     "59": {
       "name": "Dennis",
@@ -1862,7 +1862,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 181
+      "transfers_out_event": 233
     },
     "60": {
       "name": "Hill",
@@ -1876,7 +1876,7 @@
       "pts": 82,
       "ppg": 5.1,
       "mins": 1440,
-      "sel": 13.2,
+      "sel": 13.1,
       "xgi": 2.33,
       "xgi90": 0.14,
       "ep_next": 5.2,
@@ -1888,8 +1888,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 1,
-      "transfers_in_event": 81991,
-      "transfers_out_event": 36745
+      "transfers_in_event": 91896,
+      "transfers_out_event": 51001
     },
     "61": {
       "name": "Truffert",
@@ -1903,7 +1903,7 @@
       "pts": 48,
       "ppg": 3.0,
       "mins": 1433,
-      "sel": 3.3,
+      "sel": 3.2,
       "xgi": 1.66,
       "xgi90": 0.11,
       "ep_next": 1.8,
@@ -1915,8 +1915,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2289,
-      "transfers_out_event": 17467
+      "transfers_in_event": 2699,
+      "transfers_out_event": 22292
     },
     "62": {
       "name": "Diakit\u00e9",
@@ -1942,8 +1942,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 284,
-      "transfers_out_event": 368
+      "transfers_in_event": 320,
+      "transfers_out_event": 424
     },
     "63": {
       "name": "Milosavljevi\u0107",
@@ -1969,8 +1969,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 113,
-      "transfers_out_event": 69
+      "transfers_in_event": 130,
+      "transfers_out_event": 83
     },
     "64": {
       "name": "Smith",
@@ -1996,8 +1996,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1485,
-      "transfers_out_event": 1460
+      "transfers_in_event": 1849,
+      "transfers_out_event": 1972
     },
     "65": {
       "name": "J.Araujo",
@@ -2023,8 +2023,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 67,
-      "transfers_out_event": 25
+      "transfers_in_event": 99,
+      "transfers_out_event": 31
     },
     "66": {
       "name": "Soler",
@@ -2050,8 +2050,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 376,
-      "transfers_out_event": 610
+      "transfers_in_event": 450,
+      "transfers_out_event": 716
     },
     "67": {
       "name": "Rayan",
@@ -2065,7 +2065,7 @@
       "pts": 43,
       "ppg": 2.7,
       "mins": 1285,
-      "sel": 1.8,
+      "sel": 1.7,
       "xgi": 4.87,
       "xgi90": 0.34,
       "ep_next": 2.0,
@@ -2077,8 +2077,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1068,
-      "transfers_out_event": 21704
+      "transfers_in_event": 1250,
+      "transfers_out_event": 26902
     },
     "68": {
       "name": "Tavernier",
@@ -2092,7 +2092,7 @@
       "pts": 84,
       "ppg": 5.2,
       "mins": 1274,
-      "sel": 33.3,
+      "sel": 31.8,
       "xgi": 7.92,
       "xgi90": 0.56,
       "ep_next": 3.6,
@@ -2104,8 +2104,8 @@
       "corners": 1,
       "fks": 1,
       "cost_change_event": -1,
-      "transfers_in_event": 22006,
-      "transfers_out_event": 457943
+      "transfers_in_event": 24992,
+      "transfers_out_event": 590401
     },
     "69": {
       "name": "Scott",
@@ -2131,8 +2131,8 @@
       "corners": 3,
       "fks": 4,
       "cost_change_event": 0,
-      "transfers_in_event": 617,
-      "transfers_out_event": 9704
+      "transfers_in_event": 825,
+      "transfers_out_event": 10726
     },
     "70": {
       "name": "Kluivert",
@@ -2146,7 +2146,7 @@
       "pts": 52,
       "ppg": 4.0,
       "mins": 859,
-      "sel": 1.3,
+      "sel": 1.2,
       "xgi": 4.97,
       "xgi90": 0.52,
       "ep_next": 2.4,
@@ -2158,8 +2158,8 @@
       "corners": 2,
       "fks": 2,
       "cost_change_event": 0,
-      "transfers_in_event": 3281,
-      "transfers_out_event": 16585
+      "transfers_in_event": 3906,
+      "transfers_out_event": 21085
     },
     "71": {
       "name": "Cook",
@@ -2185,8 +2185,8 @@
       "corners": 4,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 134,
-      "transfers_out_event": 411
+      "transfers_in_event": 150,
+      "transfers_out_event": 477
     },
     "72": {
       "name": "Gannon-Doak",
@@ -2212,8 +2212,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 131,
-      "transfers_out_event": 183
+      "transfers_in_event": 146,
+      "transfers_out_event": 203
     },
     "73": {
       "name": "Adams",
@@ -2239,8 +2239,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1016,
-      "transfers_out_event": 1013
+      "transfers_in_event": 1312,
+      "transfers_out_event": 1214
     },
     "74": {
       "name": "Brooks",
@@ -2266,8 +2266,8 @@
       "corners": 5,
       "fks": 3,
       "cost_change_event": 0,
-      "transfers_in_event": 142,
-      "transfers_out_event": 180
+      "transfers_in_event": 159,
+      "transfers_out_event": 199
     },
     "75": {
       "name": "Christie",
@@ -2293,8 +2293,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 93,
-      "transfers_out_event": 400
+      "transfers_in_event": 107,
+      "transfers_out_event": 460
     },
     "76": {
       "name": "T\u00f3th.A",
@@ -2321,7 +2321,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 6,
-      "transfers_out_event": 16
+      "transfers_out_event": 22
     },
     "77": {
       "name": "Adli",
@@ -2347,8 +2347,8 @@
       "corners": null,
       "fks": 5,
       "cost_change_event": 0,
-      "transfers_in_event": 316,
-      "transfers_out_event": 344
+      "transfers_in_event": 383,
+      "transfers_out_event": 421
     },
     "78": {
       "name": "Kroupi.Jr",
@@ -2374,8 +2374,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2160,
-      "transfers_out_event": 13969
+      "transfers_in_event": 2493,
+      "transfers_out_event": 16259
     },
     "79": {
       "name": "Evanilson",
@@ -2389,7 +2389,7 @@
       "pts": 82,
       "ppg": 5.1,
       "mins": 1314,
-      "sel": 28.1,
+      "sel": 26.5,
       "xgi": 7.53,
       "xgi90": 0.52,
       "ep_next": 3.0,
@@ -2401,8 +2401,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 25838,
-      "transfers_out_event": 563977
+      "transfers_in_event": 28695,
+      "transfers_out_event": 715810
     },
     "80": {
       "name": "Enes \u00dcnal",
@@ -2455,8 +2455,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1063,
-      "transfers_out_event": 974
+      "transfers_in_event": 1210,
+      "transfers_out_event": 1146
     },
     "566": {
       "name": "Silva",
@@ -2482,8 +2482,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 1,
-      "transfers_in_event": 53188,
-      "transfers_out_event": 15395
+      "transfers_in_event": 64119,
+      "transfers_out_event": 22713
     },
     "573": {
       "name": "Sanchez",
@@ -2510,7 +2510,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 11,
-      "transfers_out_event": 165
+      "transfers_out_event": 205
     },
     "608": {
       "name": "Jebbison",
@@ -2536,8 +2536,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 219,
-      "transfers_out_event": 246
+      "transfers_in_event": 255,
+      "transfers_out_event": 284
     },
     "615": {
       "name": "Di Gregorio",
@@ -2563,8 +2563,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 126,
-      "transfers_out_event": 193
+      "transfers_in_event": 144,
+      "transfers_out_event": 226
     },
     "82": {
       "name": "Kelleher",
@@ -2578,7 +2578,7 @@
       "pts": 63,
       "ppg": 3.9,
       "mins": 1380,
-      "sel": 5.8,
+      "sel": 5.6,
       "xgi": 0.05,
       "xgi90": 0.0,
       "ep_next": 0.0,
@@ -2590,8 +2590,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2846,
-      "transfers_out_event": 89830
+      "transfers_in_event": 3541,
+      "transfers_out_event": 105193
     },
     "83": {
       "name": "Valdimarsson",
@@ -2605,7 +2605,7 @@
       "pts": 0,
       "ppg": 0.0,
       "mins": 57,
-      "sel": 0.3,
+      "sel": 0.4,
       "xgi": 0.0,
       "xgi90": 0.0,
       "ep_next": 0.0,
@@ -2617,8 +2617,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 9166,
-      "transfers_out_event": 705
+      "transfers_in_event": 13785,
+      "transfers_out_event": 1024
     },
     "84": {
       "name": "Collins",
@@ -2644,8 +2644,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 74,
-      "transfers_out_event": 1106
+      "transfers_in_event": 80,
+      "transfers_out_event": 1292
     },
     "85": {
       "name": "Van den Berg",
@@ -2659,7 +2659,7 @@
       "pts": 39,
       "ppg": 3.9,
       "mins": 858,
-      "sel": 0.5,
+      "sel": 0.6,
       "xgi": 0.65,
       "xgi90": 0.06,
       "ep_next": 3.8,
@@ -2671,8 +2671,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 11826,
-      "transfers_out_event": 3222
+      "transfers_in_event": 14857,
+      "transfers_out_event": 4049
     },
     "86": {
       "name": "Lewis-Potter",
@@ -2686,7 +2686,7 @@
       "pts": 73,
       "ppg": 4.6,
       "mins": 1217,
-      "sel": 4.5,
+      "sel": 4.6,
       "xgi": 4.86,
       "xgi90": 0.36,
       "ep_next": 3.6,
@@ -2698,8 +2698,8 @@
       "corners": 4,
       "fks": 1,
       "cost_change_event": 1,
-      "transfers_in_event": 74952,
-      "transfers_out_event": 22272
+      "transfers_in_event": 91166,
+      "transfers_out_event": 27013
     },
     "87": {
       "name": "Ajer",
@@ -2713,7 +2713,7 @@
       "pts": 68,
       "ppg": 4.5,
       "mins": 1350,
-      "sel": 6.9,
+      "sel": 7.3,
       "xgi": 1.96,
       "xgi90": 0.13,
       "ep_next": 4.0,
@@ -2725,8 +2725,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 99665,
-      "transfers_out_event": 13805
+      "transfers_in_event": 135172,
+      "transfers_out_event": 17686
     },
     "88": {
       "name": "Kayode",
@@ -2740,7 +2740,7 @@
       "pts": 59,
       "ppg": 3.7,
       "mins": 1281,
-      "sel": 7.5,
+      "sel": 7.6,
       "xgi": 2.5,
       "xgi90": 0.17,
       "ep_next": 3.8,
@@ -2752,8 +2752,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 51983,
-      "transfers_out_event": 16368
+      "transfers_in_event": 68030,
+      "transfers_out_event": 19611
     },
     "89": {
       "name": "Henry",
@@ -2779,8 +2779,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 5,
-      "transfers_out_event": 166
+      "transfers_in_event": 6,
+      "transfers_out_event": 189
     },
     "90": {
       "name": "Hickey",
@@ -2806,8 +2806,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 10,
-      "transfers_out_event": 140
+      "transfers_in_event": 11,
+      "transfers_out_event": 164
     },
     "92": {
       "name": "Ji-soo",
@@ -2833,8 +2833,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 52,
-      "transfers_out_event": 40
+      "transfers_in_event": 64,
+      "transfers_out_event": 53
     },
     "93": {
       "name": "Schuster",
@@ -2860,14 +2860,14 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 9,
-      "transfers_out_event": 1405
+      "transfers_in_event": 11,
+      "transfers_out_event": 1656
     },
     "94": {
       "name": "Schade",
       "team": "BRE",
       "pos": "MID",
-      "cost": 5.8,
+      "cost": 5.7,
       "status": "a",
       "news": "",
       "chance": 100,
@@ -2875,7 +2875,7 @@
       "pts": 57,
       "ppg": 3.6,
       "mins": 1007,
-      "sel": 6.4,
+      "sel": 6.3,
       "xgi": 4.6,
       "xgi90": 0.41,
       "ep_next": 2.0,
@@ -2886,9 +2886,9 @@
       "pens_text": "",
       "corners": null,
       "fks": null,
-      "cost_change_event": 0,
-      "transfers_in_event": 8054,
-      "transfers_out_event": 65063
+      "cost_change_event": -1,
+      "transfers_in_event": 10357,
+      "transfers_out_event": 78492
     },
     "95": {
       "name": "O.Dango",
@@ -2902,7 +2902,7 @@
       "pts": 68,
       "ppg": 4.2,
       "mins": 893,
-      "sel": 5.1,
+      "sel": 6.0,
       "xgi": 4.1,
       "xgi90": 0.41,
       "ep_next": 7.8,
@@ -2914,8 +2914,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 1,
-      "transfers_in_event": 219096,
-      "transfers_out_event": 7702
+      "transfers_in_event": 298990,
+      "transfers_out_event": 10404
     },
     "96": {
       "name": "Damsgaard",
@@ -2941,8 +2941,8 @@
       "corners": 2,
       "fks": 3,
       "cost_change_event": 0,
-      "transfers_in_event": 2300,
-      "transfers_out_event": 1657
+      "transfers_in_event": 3116,
+      "transfers_out_event": 2083
     },
     "97": {
       "name": "Jensen",
@@ -2968,8 +2968,8 @@
       "corners": 1,
       "fks": 2,
       "cost_change_event": 0,
-      "transfers_in_event": 174,
-      "transfers_out_event": 179
+      "transfers_in_event": 227,
+      "transfers_out_event": 228
     },
     "98": {
       "name": "Janelt",
@@ -2995,8 +2995,8 @@
       "corners": 3,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 3593,
-      "transfers_out_event": 6985
+      "transfers_in_event": 4753,
+      "transfers_out_event": 8450
     },
     "99": {
       "name": "Milambo",
@@ -3022,8 +3022,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 21,
-      "transfers_out_event": 7
+      "transfers_in_event": 28,
+      "transfers_out_event": 12
     },
     "100": {
       "name": "Carvalho",
@@ -3049,8 +3049,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 76,
-      "transfers_out_event": 95
+      "transfers_in_event": 88,
+      "transfers_out_event": 112
     },
     "102": {
       "name": "Yarmoliuk",
@@ -3076,8 +3076,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 779,
-      "transfers_out_event": 978
+      "transfers_in_event": 963,
+      "transfers_out_event": 1211
     },
     "103": {
       "name": "Dasilva",
@@ -3103,8 +3103,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 53,
-      "transfers_out_event": 31
+      "transfers_in_event": 63,
+      "transfers_out_event": 37
     },
     "105": {
       "name": "Anthony",
@@ -3118,7 +3118,7 @@
       "pts": 56,
       "ppg": 3.7,
       "mins": 963,
-      "sel": 0.5,
+      "sel": 0.6,
       "xgi": 4.62,
       "xgi90": 0.43,
       "ep_next": 3.8,
@@ -3130,8 +3130,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 13289,
-      "transfers_out_event": 3687
+      "transfers_in_event": 18208,
+      "transfers_out_event": 4696
     },
     "106": {
       "name": "Thiago",
@@ -3145,7 +3145,7 @@
       "pts": 46,
       "ppg": 3.5,
       "mins": 1084,
-      "sel": 10.7,
+      "sel": 11.9,
       "xgi": 7.79,
       "xgi90": 0.65,
       "ep_next": 3.2,
@@ -3157,8 +3157,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 1,
-      "transfers_in_event": 285012,
-      "transfers_out_event": 14027
+      "transfers_in_event": 393642,
+      "transfers_out_event": 17634
     },
     "107": {
       "name": "Furo",
@@ -3184,8 +3184,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 112,
-      "transfers_out_event": 1063
+      "transfers_in_event": 134,
+      "transfers_out_event": 1257
     },
     "108": {
       "name": "Wilson",
@@ -3211,8 +3211,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 35,
-      "transfers_out_event": 843
+      "transfers_in_event": 38,
+      "transfers_out_event": 971
     },
     "565": {
       "name": "M.Sangar\u00e9",
@@ -3226,7 +3226,7 @@
       "pts": 47,
       "ppg": 2.9,
       "mins": 993,
-      "sel": 4.5,
+      "sel": 4.4,
       "xgi": 1.59,
       "xgi90": 0.14,
       "ep_next": 2.8,
@@ -3238,8 +3238,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1756,
-      "transfers_out_event": 11173
+      "transfers_in_event": 2169,
+      "transfers_out_event": 13541
     },
     "620": {
       "name": "Diouf",
@@ -3265,8 +3265,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 474,
-      "transfers_out_event": 328
+      "transfers_in_event": 572,
+      "transfers_out_event": 384
     },
     "657": {
       "name": "Nunes",
@@ -3292,8 +3292,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 158,
-      "transfers_out_event": 155
+      "transfers_in_event": 202,
+      "transfers_out_event": 177
     },
     "660": {
       "name": "Fredrick",
@@ -3319,8 +3319,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 171,
-      "transfers_out_event": 98
+      "transfers_in_event": 218,
+      "transfers_out_event": 119
     },
     "661": {
       "name": "Balcombe",
@@ -3346,8 +3346,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 468,
-      "transfers_out_event": 391
+      "transfers_in_event": 589,
+      "transfers_out_event": 488
     },
     "109": {
       "name": "Verbruggen",
@@ -3361,7 +3361,7 @@
       "pts": 90,
       "ppg": 5.6,
       "mins": 1440,
-      "sel": 28.8,
+      "sel": 28.9,
       "xgi": 0.23,
       "xgi90": 0.01,
       "ep_next": 6.2,
@@ -3373,8 +3373,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 1,
-      "transfers_in_event": 107460,
-      "transfers_out_event": 24528
+      "transfers_in_event": 131038,
+      "transfers_out_event": 31682
     },
     "111": {
       "name": "Steele",
@@ -3400,8 +3400,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 4993,
-      "transfers_out_event": 9903
+      "transfers_in_event": 6185,
+      "transfers_out_event": 12147
     },
     "113": {
       "name": "F.Kad\u0131o\u011flu",
@@ -3415,7 +3415,7 @@
       "pts": 55,
       "ppg": 4.2,
       "mins": 915,
-      "sel": 1.3,
+      "sel": 1.4,
       "xgi": 1.11,
       "xgi90": 0.11,
       "ep_next": 5.2,
@@ -3427,8 +3427,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 7706,
-      "transfers_out_event": 3490
+      "transfers_in_event": 10160,
+      "transfers_out_event": 4399
     },
     "114": {
       "name": "Boscagli",
@@ -3454,8 +3454,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 4976,
-      "transfers_out_event": 1443
+      "transfers_in_event": 6434,
+      "transfers_out_event": 1826
     },
     "115": {
       "name": "De Cuyper",
@@ -3469,7 +3469,7 @@
       "pts": 105,
       "ppg": 6.6,
       "mins": 1314,
-      "sel": 55.4,
+      "sel": 55.7,
       "xgi": 7.19,
       "xgi90": 0.5,
       "ep_next": 5.8,
@@ -3481,8 +3481,8 @@
       "corners": 2,
       "fks": 4,
       "cost_change_event": 1,
-      "transfers_in_event": 140485,
-      "transfers_out_event": 11055
+      "transfers_in_event": 170310,
+      "transfers_out_event": 13376
     },
     "116": {
       "name": "Dunk",
@@ -3508,8 +3508,8 @@
       "corners": null,
       "fks": 3,
       "cost_change_event": -1,
-      "transfers_in_event": 45,
-      "transfers_out_event": 5748
+      "transfers_in_event": 46,
+      "transfers_out_event": 6630
     },
     "117": {
       "name": "Coppola",
@@ -3535,8 +3535,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 62,
-      "transfers_out_event": 68
+      "transfers_in_event": 69,
+      "transfers_out_event": 71
     },
     "118": {
       "name": "Igor",
@@ -3563,7 +3563,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 18
+      "transfers_out_event": 22
     },
     "119": {
       "name": "Costinha",
@@ -3589,8 +3589,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 218,
-      "transfers_out_event": 490
+      "transfers_in_event": 251,
+      "transfers_out_event": 636
     },
     "120": {
       "name": "Svoboda",
@@ -3616,8 +3616,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 245,
-      "transfers_out_event": 310
+      "transfers_in_event": 290,
+      "transfers_out_event": 352
     },
     "121": {
       "name": "Mitoma",
@@ -3643,8 +3643,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 29,
-      "transfers_out_event": 57
+      "transfers_in_event": 33,
+      "transfers_out_event": 61
     },
     "122": {
       "name": "Minteh",
@@ -3670,8 +3670,8 @@
       "corners": 4,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 641,
-      "transfers_out_event": 247
+      "transfers_in_event": 759,
+      "transfers_out_event": 293
     },
     "123": {
       "name": "Hinshelwood",
@@ -3697,8 +3697,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1660,
-      "transfers_out_event": 2185
+      "transfers_in_event": 2348,
+      "transfers_out_event": 2785
     },
     "124": {
       "name": "Gro\u00df",
@@ -3724,8 +3724,8 @@
       "corners": 1,
       "fks": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 86784,
-      "transfers_out_event": 35074
+      "transfers_in_event": 106128,
+      "transfers_out_event": 44259
     },
     "125": {
       "name": "Georginio",
@@ -3751,8 +3751,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 874,
-      "transfers_out_event": 1517
+      "transfers_in_event": 1040,
+      "transfers_out_event": 1790
     },
     "126": {
       "name": "O'Riley",
@@ -3778,8 +3778,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 112,
-      "transfers_out_event": 116
+      "transfers_in_event": 136,
+      "transfers_out_event": 129
     },
     "127": {
       "name": "Gomez",
@@ -3793,7 +3793,7 @@
       "pts": 89,
       "ppg": 5.6,
       "mins": 1344,
-      "sel": 6.3,
+      "sel": 6.7,
       "xgi": 5.81,
       "xgi90": 0.38,
       "ep_next": 7.0,
@@ -3805,8 +3805,8 @@
       "corners": null,
       "fks": 6,
       "cost_change_event": 1,
-      "transfers_in_event": 156031,
-      "transfers_out_event": 8460
+      "transfers_in_event": 192020,
+      "transfers_out_event": 10886
     },
     "128": {
       "name": "Buonanotte",
@@ -3847,7 +3847,7 @@
       "pts": 57,
       "ppg": 3.8,
       "mins": 1030,
-      "sel": 1.5,
+      "sel": 1.4,
       "xgi": 3.71,
       "xgi90": 0.33,
       "ep_next": 1.6,
@@ -3859,8 +3859,8 @@
       "corners": 3,
       "fks": 2,
       "cost_change_event": -1,
-      "transfers_in_event": 1299,
-      "transfers_out_event": 20946
+      "transfers_in_event": 1603,
+      "transfers_out_event": 24477
     },
     "130": {
       "name": "Wieffer",
@@ -3886,8 +3886,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 231,
-      "transfers_out_event": 267
+      "transfers_in_event": 261,
+      "transfers_out_event": 314
     },
     "132": {
       "name": "Howell",
@@ -3914,7 +3914,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 38
+      "transfers_out_event": 45
     },
     "133": {
       "name": "Watson",
@@ -3967,8 +3967,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 157,
-      "transfers_out_event": 483
+      "transfers_in_event": 180,
+      "transfers_out_event": 583
     },
     "135": {
       "name": "Yohanna",
@@ -3995,7 +3995,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 8,
-      "transfers_out_event": 36
+      "transfers_out_event": 43
     },
     "137": {
       "name": "Tzimas",
@@ -4021,8 +4021,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 18,
-      "transfers_out_event": 14
+      "transfers_in_event": 20,
+      "transfers_out_event": 16
     },
     "138": {
       "name": "Kostoulas",
@@ -4048,8 +4048,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 16042,
-      "transfers_out_event": 44742
+      "transfers_in_event": 19873,
+      "transfers_out_event": 54748
     },
     "139": {
       "name": "Ferguson",
@@ -4075,8 +4075,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 21,
-      "transfers_out_event": 47
+      "transfers_in_event": 28,
+      "transfers_out_event": 49
     },
     "328": {
       "name": "Struijk",
@@ -4090,7 +4090,7 @@
       "pts": 26,
       "ppg": 2.9,
       "mins": 560,
-      "sel": 0.1,
+      "sel": 0.2,
       "xgi": 1.14,
       "xgi90": 0.19,
       "ep_next": 4.2,
@@ -4102,8 +4102,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1554,
-      "transfers_out_event": 413
+      "transfers_in_event": 2031,
+      "transfers_out_event": 472
     },
     "504": {
       "name": "Vuskovic",
@@ -4117,7 +4117,7 @@
       "pts": 95,
       "ppg": 5.9,
       "mins": 1380,
-      "sel": 14.9,
+      "sel": 15.0,
       "xgi": 2.03,
       "xgi90": 0.13,
       "ep_next": 5.0,
@@ -4129,8 +4129,8 @@
       "corners": null,
       "fks": 5,
       "cost_change_event": 0,
-      "transfers_in_event": 82200,
-      "transfers_out_event": 33108
+      "transfers_in_event": 97357,
+      "transfers_out_event": 40871
     },
     "594": {
       "name": "David",
@@ -4156,8 +4156,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 848,
-      "transfers_out_event": 913
+      "transfers_in_event": 993,
+      "transfers_out_event": 1053
     },
     "600": {
       "name": "Osman",
@@ -4183,8 +4183,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 66,
-      "transfers_out_event": 81
+      "transfers_in_event": 79,
+      "transfers_out_event": 93
     },
     "605": {
       "name": "Yalcouy\u00e9",
@@ -4210,8 +4210,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 596,
-      "transfers_out_event": 8921
+      "transfers_in_event": 786,
+      "transfers_out_event": 10440
     },
     "614": {
       "name": "Hadjam",
@@ -4237,8 +4237,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 67,
-      "transfers_out_event": 160
+      "transfers_in_event": 80,
+      "transfers_out_event": 187
     },
     "624": {
       "name": "Cozier-Duberry",
@@ -4291,8 +4291,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 467,
-      "transfers_out_event": 197
+      "transfers_in_event": 581,
+      "transfers_out_event": 235
     },
     "652": {
       "name": "Azeez",
@@ -4318,8 +4318,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 35,
-      "transfers_out_event": 41
+      "transfers_in_event": 38,
+      "transfers_out_event": 43
     },
     "658": {
       "name": "Ibrahim",
@@ -4345,8 +4345,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 129,
-      "transfers_out_event": 139
+      "transfers_in_event": 155,
+      "transfers_out_event": 158
     },
     "28": {
       "name": "Martinez",
@@ -4360,7 +4360,7 @@
       "pts": 33,
       "ppg": 2.8,
       "mins": 1064,
-      "sel": 3.2,
+      "sel": 3.3,
       "xgi": 0.04,
       "xgi90": 0.0,
       "ep_next": 2.4,
@@ -4372,8 +4372,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 17700,
-      "transfers_out_event": 4479
+      "transfers_in_event": 22539,
+      "transfers_out_event": 5501
     },
     "40": {
       "name": "Rogers",
@@ -4387,7 +4387,7 @@
       "pts": 76,
       "ppg": 4.8,
       "mins": 1420,
-      "sel": 42.4,
+      "sel": 42.7,
       "xgi": 6.25,
       "xgi90": 0.39,
       "ep_next": 3.8,
@@ -4399,8 +4399,8 @@
       "corners": 5,
       "fks": 4,
       "cost_change_event": 0,
-      "transfers_in_event": 134602,
-      "transfers_out_event": 84951
+      "transfers_in_event": 177751,
+      "transfers_out_event": 101654
     },
     "101": {
       "name": "Henderson",
@@ -4426,8 +4426,8 @@
       "corners": 1,
       "fks": 2,
       "cost_change_event": 0,
-      "transfers_in_event": 478,
-      "transfers_out_event": 4993
+      "transfers_in_event": 559,
+      "transfers_out_event": 5905
     },
     "136": {
       "name": "Welbeck",
@@ -4453,8 +4453,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2479,
-      "transfers_out_event": 1799
+      "transfers_in_event": 2878,
+      "transfers_out_event": 2106
     },
     "140": {
       "name": "S\u00e1nchez",
@@ -4481,7 +4481,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 388
+      "transfers_out_event": 471
     },
     "141": {
       "name": "J\u00f6rgensen",
@@ -4508,7 +4508,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 4
+      "transfers_out_event": 5
     },
     "142": {
       "name": "James",
@@ -4534,8 +4534,8 @@
       "corners": 3,
       "fks": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 52,
-      "transfers_out_event": 2937
+      "transfers_in_event": 55,
+      "transfers_out_event": 3345
     },
     "143": {
       "name": "Chalobah",
@@ -4562,7 +4562,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 24
+      "transfers_out_event": 25
     },
     "144": {
       "name": "Gusto",
@@ -4588,8 +4588,8 @@
       "corners": 6,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1112,
-      "transfers_out_event": 986
+      "transfers_in_event": 1420,
+      "transfers_out_event": 1179
     },
     "145": {
       "name": "Fofana",
@@ -4615,8 +4615,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 737,
-      "transfers_out_event": 1136
+      "transfers_in_event": 892,
+      "transfers_out_event": 1375
     },
     "146": {
       "name": "B.Badiashile",
@@ -4643,7 +4643,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 6
+      "transfers_out_event": 7
     },
     "148": {
       "name": "Hato",
@@ -4669,8 +4669,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 9,
-      "transfers_out_event": 956
+      "transfers_in_event": 10,
+      "transfers_out_event": 1107
     },
     "149": {
       "name": "Colwill",
@@ -4684,7 +4684,7 @@
       "pts": 38,
       "ppg": 2.5,
       "mins": 1230,
-      "sel": 0.9,
+      "sel": 0.8,
       "xgi": 2.06,
       "xgi90": 0.15,
       "ep_next": 0.0,
@@ -4696,8 +4696,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 6894,
-      "transfers_out_event": 10421
+      "transfers_in_event": 6936,
+      "transfers_out_event": 12820
     },
     "150": {
       "name": "M.Sarr",
@@ -4724,7 +4724,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 19
+      "transfers_out_event": 21
     },
     "151": {
       "name": "Acheampong",
@@ -4750,8 +4750,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 10500,
-      "transfers_out_event": 2057
+      "transfers_in_event": 14463,
+      "transfers_out_event": 2695
     },
     "152": {
       "name": "Palestra",
@@ -4777,8 +4777,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2514,
-      "transfers_out_event": 1489
+      "transfers_in_event": 3076,
+      "transfers_out_event": 1818
     },
     "154": {
       "name": "Palmer",
@@ -4804,8 +4804,8 @@
       "corners": null,
       "fks": 3,
       "cost_change_event": 0,
-      "transfers_in_event": 39333,
-      "transfers_out_event": 54634
+      "transfers_in_event": 49310,
+      "transfers_out_event": 67116
     },
     "156": {
       "name": "Neto",
@@ -4819,7 +4819,7 @@
       "pts": 73,
       "ppg": 4.6,
       "mins": 1206,
-      "sel": 5.6,
+      "sel": 5.8,
       "xgi": 5.14,
       "xgi90": 0.38,
       "ep_next": 6.2,
@@ -4831,8 +4831,8 @@
       "corners": 2,
       "fks": 5,
       "cost_change_event": 1,
-      "transfers_in_event": 73983,
-      "transfers_out_event": 21032
+      "transfers_in_event": 95928,
+      "transfers_out_event": 25596
     },
     "157": {
       "name": "Est\u00eav\u00e3o",
@@ -4858,8 +4858,8 @@
       "corners": 4,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 4783,
-      "transfers_out_event": 6310
+      "transfers_in_event": 5769,
+      "transfers_out_event": 7387
     },
     "158": {
       "name": "Gittens",
@@ -4886,7 +4886,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 41,
-      "transfers_out_event": 59
+      "transfers_out_event": 67
     },
     "159": {
       "name": "Caicedo",
@@ -4912,8 +4912,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 9220,
-      "transfers_out_event": 3944
+      "transfers_in_event": 11606,
+      "transfers_out_event": 4749
     },
     "161": {
       "name": "Lavia",
@@ -4939,8 +4939,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 595,
-      "transfers_out_event": 837
+      "transfers_in_event": 775,
+      "transfers_out_event": 969
     },
     "163": {
       "name": "D.Essugo",
@@ -4967,7 +4967,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 90
+      "transfers_out_event": 107
     },
     "164": {
       "name": "Quenda",
@@ -4993,8 +4993,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 34,
-      "transfers_out_event": 57
+      "transfers_in_event": 37,
+      "transfers_out_event": 65
     },
     "165": {
       "name": "Jo\u00e3o Pedro",
@@ -5008,7 +5008,7 @@
       "pts": 48,
       "ppg": 6.9,
       "mins": 549,
-      "sel": 26.2,
+      "sel": 27.6,
       "xgi": 3.39,
       "xgi90": 0.55,
       "ep_next": 0.2,
@@ -5020,8 +5020,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 398881,
-      "transfers_out_event": 25202
+      "transfers_in_event": 541086,
+      "transfers_out_event": 28608
     },
     "168": {
       "name": "Marc Guiu",
@@ -5048,7 +5048,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 100
+      "transfers_out_event": 120
     },
     "169": {
       "name": "Mheuka",
@@ -5074,8 +5074,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 686,
-      "transfers_out_event": 962
+      "transfers_in_event": 803,
+      "transfers_out_event": 1119
     },
     "170": {
       "name": "Emegha",
@@ -5089,7 +5089,7 @@
       "pts": 28,
       "ppg": 4.7,
       "mins": 255,
-      "sel": 0.6,
+      "sel": 0.5,
       "xgi": 3.14,
       "xgi90": 1.11,
       "ep_next": 0.0,
@@ -5101,8 +5101,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 654,
-      "transfers_out_event": 22408
+      "transfers_in_event": 726,
+      "transfers_out_event": 26344
     },
     "200": {
       "name": "Lacroix",
@@ -5128,8 +5128,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 3670,
-      "transfers_out_event": 3315
+      "transfers_in_event": 4502,
+      "transfers_out_event": 3891
     },
     "560": {
       "name": "Penders",
@@ -5155,8 +5155,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 227,
-      "transfers_out_event": 1240
+      "transfers_in_event": 267,
+      "transfers_out_event": 1489
     },
     "561": {
       "name": "Anselmino",
@@ -5182,8 +5182,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 12,
-      "transfers_out_event": 27
+      "transfers_in_event": 16,
+      "transfers_out_event": 33
     },
     "568": {
       "name": "Barco",
@@ -5209,8 +5209,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 59,
-      "transfers_out_event": 145
+      "transfers_in_event": 67,
+      "transfers_out_event": 168
     },
     "583": {
       "name": "Chavarria",
@@ -5236,8 +5236,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2906,
-      "transfers_out_event": 745
+      "transfers_in_event": 4108,
+      "transfers_out_event": 964
     },
     "662": {
       "name": "Nicoll-Jazuli",
@@ -5263,8 +5263,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 80,
-      "transfers_out_event": 74
+      "transfers_in_event": 93,
+      "transfers_out_event": 88
     },
     "669": {
       "name": "Sharman-Lowe",
@@ -5290,8 +5290,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 395,
-      "transfers_out_event": 325
+      "transfers_in_event": 475,
+      "transfers_out_event": 397
     },
     "670": {
       "name": "Subuloye",
@@ -5317,8 +5317,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 72,
-      "transfers_out_event": 39
+      "transfers_in_event": 81,
+      "transfers_out_event": 48
     },
     "91": {
       "name": "Pinnock",
@@ -5344,8 +5344,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 159,
-      "transfers_out_event": 627
+      "transfers_in_event": 190,
+      "transfers_out_event": 863
     },
     "104": {
       "name": "Onyeka",
@@ -5371,8 +5371,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 113,
-      "transfers_out_event": 168
+      "transfers_in_event": 134,
+      "transfers_out_event": 198
     },
     "110": {
       "name": "Rushworth",
@@ -5398,8 +5398,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 4168,
-      "transfers_out_event": 2638
+      "transfers_in_event": 5345,
+      "transfers_out_event": 3573
     },
     "171": {
       "name": "Dovin",
@@ -5426,7 +5426,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 1435
+      "transfers_out_event": 1806
     },
     "172": {
       "name": "Wilson",
@@ -5452,8 +5452,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 162,
-      "transfers_out_event": 386
+      "transfers_in_event": 190,
+      "transfers_out_event": 489
     },
     "173": {
       "name": "Thomas",
@@ -5479,8 +5479,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 6914,
-      "transfers_out_event": 16232
+      "transfers_in_event": 8910,
+      "transfers_out_event": 22130
     },
     "174": {
       "name": "Kitching",
@@ -5507,7 +5507,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 260
+      "transfers_out_event": 330
     },
     "175": {
       "name": "van Ewijk",
@@ -5521,7 +5521,7 @@
       "pts": 31,
       "ppg": 2.1,
       "mins": 1322,
-      "sel": 6.1,
+      "sel": 6.2,
       "xgi": 0.67,
       "xgi90": 0.04,
       "ep_next": 2.0,
@@ -5533,8 +5533,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 15451,
-      "transfers_out_event": 18483
+      "transfers_in_event": 19503,
+      "transfers_out_event": 24202
     },
     "176": {
       "name": "Dasilva",
@@ -5548,7 +5548,7 @@
       "pts": 32,
       "ppg": 2.5,
       "mins": 1093,
-      "sel": 1.1,
+      "sel": 1.0,
       "xgi": 1.32,
       "xgi90": 0.11,
       "ep_next": 0.4,
@@ -5560,8 +5560,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 459,
-      "transfers_out_event": 4354
+      "transfers_in_event": 565,
+      "transfers_out_event": 5492
     },
     "177": {
       "name": "Kesler-Hayden",
@@ -5575,7 +5575,7 @@
       "pts": 1,
       "ppg": 1.0,
       "mins": 3,
-      "sel": 0.1,
+      "sel": 0.0,
       "xgi": 0.0,
       "xgi90": 0.0,
       "ep_next": 0.0,
@@ -5587,8 +5587,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 46,
-      "transfers_out_event": 203
+      "transfers_in_event": 55,
+      "transfers_out_event": 236
     },
     "178": {
       "name": "Bidwell",
@@ -5614,8 +5614,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 97,
-      "transfers_out_event": 205
+      "transfers_in_event": 109,
+      "transfers_out_event": 248
     },
     "179": {
       "name": "Latibeaudiere",
@@ -5641,8 +5641,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 37,
-      "transfers_out_event": 132
+      "transfers_in_event": 45,
+      "transfers_out_event": 161
     },
     "180": {
       "name": "Woolfenden",
@@ -5668,8 +5668,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 40,
-      "transfers_out_event": 203
+      "transfers_in_event": 42,
+      "transfers_out_event": 264
     },
     "181": {
       "name": "Brau",
@@ -5696,7 +5696,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 23
+      "transfers_out_event": 29
     },
     "182": {
       "name": "Amenda",
@@ -5710,7 +5710,7 @@
       "pts": 6,
       "ppg": 1.2,
       "mins": 424,
-      "sel": 0.4,
+      "sel": 0.5,
       "xgi": 0.41,
       "xgi90": 0.08,
       "ep_next": 0.4,
@@ -5722,8 +5722,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1989,
-      "transfers_out_event": 595
+      "transfers_in_event": 2397,
+      "transfers_out_event": 756
     },
     "183": {
       "name": "Rudoni",
@@ -5737,7 +5737,7 @@
       "pts": 73,
       "ppg": 4.6,
       "mins": 1215,
-      "sel": 3.8,
+      "sel": 3.6,
       "xgi": 6.3,
       "xgi90": 0.47,
       "ep_next": 3.6,
@@ -5749,8 +5749,8 @@
       "corners": 1,
       "fks": 2,
       "cost_change_event": 0,
-      "transfers_in_event": 9606,
-      "transfers_out_event": 67957
+      "transfers_in_event": 10319,
+      "transfers_out_event": 91579
     },
     "184": {
       "name": "Grimes",
@@ -5776,8 +5776,8 @@
       "corners": 2,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 159,
-      "transfers_out_event": 417
+      "transfers_in_event": 194,
+      "transfers_out_event": 508
     },
     "185": {
       "name": "Sakamoto",
@@ -5803,8 +5803,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 947,
-      "transfers_out_event": 655
+      "transfers_in_event": 1160,
+      "transfers_out_event": 878
     },
     "186": {
       "name": "Mason-Clark",
@@ -5830,8 +5830,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 24,
-      "transfers_out_event": 116
+      "transfers_in_event": 27,
+      "transfers_out_event": 135
     },
     "187": {
       "name": "Eccles",
@@ -5857,8 +5857,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 13,
-      "transfers_out_event": 43
+      "transfers_in_event": 15,
+      "transfers_out_event": 62
     },
     "188": {
       "name": "Torp",
@@ -5884,8 +5884,8 @@
       "corners": 3,
       "fks": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 180,
-      "transfers_out_event": 157
+      "transfers_in_event": 212,
+      "transfers_out_event": 210
     },
     "189": {
       "name": "Shepherd",
@@ -5911,8 +5911,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 718,
-      "transfers_out_event": 702
+      "transfers_in_event": 1169,
+      "transfers_out_event": 861
     },
     "190": {
       "name": "Tchaouna",
@@ -5938,8 +5938,8 @@
       "corners": 4,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 12,
-      "transfers_out_event": 110
+      "transfers_in_event": 17,
+      "transfers_out_event": 131
     },
     "191": {
       "name": "Borges Rodrigues",
@@ -5966,7 +5966,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 87
+      "transfers_out_event": 104
     },
     "192": {
       "name": "Andrews",
@@ -5993,7 +5993,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 276
+      "transfers_out_event": 342
     },
     "193": {
       "name": "Wright",
@@ -6019,8 +6019,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 25,
-      "transfers_out_event": 65
+      "transfers_in_event": 29,
+      "transfers_out_event": 90
     },
     "194": {
       "name": "Thomas-Asante",
@@ -6046,8 +6046,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 7813,
-      "transfers_out_event": 7993
+      "transfers_in_event": 9416,
+      "transfers_out_event": 10015
     },
     "195": {
       "name": "Simms",
@@ -6073,8 +6073,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1918,
-      "transfers_out_event": 1963
+      "transfers_in_event": 2320,
+      "transfers_out_event": 2378
     },
     "196": {
       "name": "Markelo",
@@ -6128,13 +6128,13 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 30
+      "transfers_out_event": 31
     },
     "492": {
       "name": "Awoniyi",
       "team": "COV",
       "pos": "FWD",
-      "cost": 5.4,
+      "cost": 5.3,
       "status": "i",
       "news": "Ankle injury - Unknown return date",
       "chance": 0,
@@ -6153,9 +6153,9 @@
       "pens_text": "",
       "corners": null,
       "fks": null,
-      "cost_change_event": 0,
-      "transfers_in_event": 28,
-      "transfers_out_event": 602
+      "cost_change_event": -1,
+      "transfers_in_event": 30,
+      "transfers_out_event": 712
     },
     "575": {
       "name": "Yirenkyi",
@@ -6181,8 +6181,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 131,
-      "transfers_out_event": 231
+      "transfers_in_event": 152,
+      "transfers_out_event": 279
     },
     "584": {
       "name": "Hamer",
@@ -6208,8 +6208,8 @@
       "corners": 5,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 98,
-      "transfers_out_event": 92
+      "transfers_in_event": 114,
+      "transfers_out_event": 113
     },
     "599": {
       "name": "Cherif",
@@ -6235,8 +6235,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 449,
-      "transfers_out_event": 1436
+      "transfers_in_event": 545,
+      "transfers_out_event": 1744
     },
     "623": {
       "name": "Bentley",
@@ -6262,8 +6262,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 982,
-      "transfers_out_event": 1455
+      "transfers_in_event": 1346,
+      "transfers_out_event": 1913
     },
     "655": {
       "name": "Gboho",
@@ -6289,8 +6289,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 39,
-      "transfers_out_event": 151
+      "transfers_in_event": 48,
+      "transfers_out_event": 191
     },
     "656": {
       "name": "Mfuni",
@@ -6316,8 +6316,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1268,
-      "transfers_out_event": 811
+      "transfers_in_event": 1573,
+      "transfers_out_event": 995
     },
     "42": {
       "name": "Guessand",
@@ -6343,8 +6343,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 42,
-      "transfers_out_event": 65
+      "transfers_in_event": 45,
+      "transfers_out_event": 76
     },
     "153": {
       "name": "Disasi",
@@ -6370,8 +6370,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 414,
-      "transfers_out_event": 368
+      "transfers_in_event": 487,
+      "transfers_out_event": 458
     },
     "198": {
       "name": "Henderson",
@@ -6397,8 +6397,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 964,
-      "transfers_out_event": 1996
+      "transfers_in_event": 1095,
+      "transfers_out_event": 2429
     },
     "199": {
       "name": "Benitez",
@@ -6424,8 +6424,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 112,
-      "transfers_out_event": 361
+      "transfers_in_event": 133,
+      "transfers_out_event": 415
     },
     "202": {
       "name": "Richards",
@@ -6451,8 +6451,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 414,
-      "transfers_out_event": 1457
+      "transfers_in_event": 498,
+      "transfers_out_event": 1815
     },
     "203": {
       "name": "Canvot",
@@ -6478,8 +6478,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 64,
-      "transfers_out_event": 592
+      "transfers_in_event": 78,
+      "transfers_out_event": 678
     },
     "204": {
       "name": "Mitchell",
@@ -6493,7 +6493,7 @@
       "pts": 36,
       "ppg": 2.8,
       "mins": 1098,
-      "sel": 2.6,
+      "sel": 2.5,
       "xgi": 1.87,
       "xgi90": 0.15,
       "ep_next": 0.2,
@@ -6505,8 +6505,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 49,
-      "transfers_out_event": 24045
+      "transfers_in_event": 63,
+      "transfers_out_event": 28708
     },
     "205": {
       "name": "Sosa",
@@ -6559,8 +6559,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 13,
-      "transfers_out_event": 23
+      "transfers_in_event": 14,
+      "transfers_out_event": 28
     },
     "207": {
       "name": "Mingueza",
@@ -6586,8 +6586,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 214,
-      "transfers_out_event": 128
+      "transfers_in_event": 268,
+      "transfers_out_event": 174
     },
     "208": {
       "name": "Sarr",
@@ -6613,8 +6613,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 31,
-      "transfers_out_event": 545
+      "transfers_in_event": 32,
+      "transfers_out_event": 634
     },
     "210": {
       "name": "Wharton",
@@ -6640,8 +6640,8 @@
       "corners": 2,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 378,
-      "transfers_out_event": 1594
+      "transfers_in_event": 432,
+      "transfers_out_event": 1855
     },
     "211": {
       "name": "Yeremy",
@@ -6667,8 +6667,8 @@
       "corners": 1,
       "fks": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 3388,
-      "transfers_out_event": 5842
+      "transfers_in_event": 3877,
+      "transfers_out_event": 7669
     },
     "212": {
       "name": "Hughes",
@@ -6694,8 +6694,8 @@
       "corners": 5,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 5903,
-      "transfers_out_event": 18378
+      "transfers_in_event": 7274,
+      "transfers_out_event": 22824
     },
     "213": {
       "name": "Lerma",
@@ -6721,8 +6721,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 154,
-      "transfers_out_event": 235
+      "transfers_in_event": 199,
+      "transfers_out_event": 288
     },
     "214": {
       "name": "Kamada",
@@ -6748,8 +6748,8 @@
       "corners": 3,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 249,
-      "transfers_out_event": 2904
+      "transfers_in_event": 310,
+      "transfers_out_event": 3490
     },
     "215": {
       "name": "Devenny",
@@ -6803,7 +6803,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 9
+      "transfers_out_event": 12
     },
     "217": {
       "name": "M.Fran\u00e7a",
@@ -6856,8 +6856,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 8,
-      "transfers_out_event": 176
+      "transfers_in_event": 10,
+      "transfers_out_event": 201
     },
     "219": {
       "name": "J.Rak-Sakyi",
@@ -6884,7 +6884,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 1
+      "transfers_out_event": 2
     },
     "220": {
       "name": "Cardines",
@@ -6937,8 +6937,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 53,
-      "transfers_out_event": 165
+      "transfers_in_event": 67,
+      "transfers_out_event": 196
     },
     "222": {
       "name": "Strand Larsen",
@@ -6964,8 +6964,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 651,
-      "transfers_out_event": 2770
+      "transfers_in_event": 672,
+      "transfers_out_event": 3477
     },
     "223": {
       "name": "Mateta",
@@ -6979,7 +6979,7 @@
       "pts": 38,
       "ppg": 4.8,
       "mins": 489,
-      "sel": 2.8,
+      "sel": 2.5,
       "xgi": 4.98,
       "xgi90": 0.92,
       "ep_next": 0.0,
@@ -6991,8 +6991,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 10511,
-      "transfers_out_event": 101652
+      "transfers_in_event": 10579,
+      "transfers_out_event": 136668
     },
     "224": {
       "name": "Nketiah",
@@ -7018,8 +7018,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 379,
-      "transfers_out_event": 850
+      "transfers_in_event": 463,
+      "transfers_out_event": 1010
     },
     "225": {
       "name": "Uche",
@@ -7072,8 +7072,8 @@
       "corners": 4,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 39,
-      "transfers_out_event": 159
+      "transfers_in_event": 47,
+      "transfers_out_event": 193
     },
     "555": {
       "name": "Matthews",
@@ -7099,8 +7099,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 288,
-      "transfers_out_event": 1809
+      "transfers_in_event": 356,
+      "transfers_out_event": 2190
     },
     "577": {
       "name": "Tomiyasu",
@@ -7126,8 +7126,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 61,
-      "transfers_out_event": 146
+      "transfers_in_event": 73,
+      "transfers_out_event": 184
     },
     "588": {
       "name": "Khalaili",
@@ -7153,8 +7153,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 131,
-      "transfers_out_event": 680
+      "transfers_in_event": 152,
+      "transfers_out_event": 856
     },
     "595": {
       "name": "Gozo",
@@ -7180,8 +7180,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 17,
-      "transfers_out_event": 28
+      "transfers_in_event": 19,
+      "transfers_out_event": 30
     },
     "633": {
       "name": "Ahanor",
@@ -7207,8 +7207,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 19,
-      "transfers_out_event": 119
+      "transfers_in_event": 21,
+      "transfers_out_event": 132
     },
     "643": {
       "name": "Chilwell",
@@ -7234,8 +7234,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 93,
-      "transfers_out_event": 866
+      "transfers_in_event": 96,
+      "transfers_out_event": 1061
     },
     "644": {
       "name": "Timber",
@@ -7261,8 +7261,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 7,
-      "transfers_out_event": 342
+      "transfers_in_event": 8,
+      "transfers_out_event": 384
     },
     "647": {
       "name": "Osorio",
@@ -7288,8 +7288,8 @@
       "corners": 6,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 6801,
-      "transfers_out_event": 734
+      "transfers_in_event": 7719,
+      "transfers_out_event": 917
     },
     "686": {
       "name": "Benetton",
@@ -7315,8 +7315,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 117,
-      "transfers_out_event": 10
+      "transfers_in_event": 157,
+      "transfers_out_event": 12
     },
     "21": {
       "name": "N\u00f8rgaard",
@@ -7342,8 +7342,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 13,
-      "transfers_out_event": 133
+      "transfers_in_event": 16,
+      "transfers_out_event": 147
     },
     "209": {
       "name": "Johnson",
@@ -7369,8 +7369,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 87,
-      "transfers_out_event": 216
+      "transfers_in_event": 111,
+      "transfers_out_event": 259
     },
     "226": {
       "name": "Pickford",
@@ -7396,8 +7396,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 11319,
-      "transfers_out_event": 18690
+      "transfers_in_event": 15488,
+      "transfers_out_event": 22020
     },
     "227": {
       "name": "Travers",
@@ -7423,8 +7423,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 302,
-      "transfers_out_event": 167
+      "transfers_in_event": 362,
+      "transfers_out_event": 202
     },
     "228": {
       "name": "King",
@@ -7450,8 +7450,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 52,
-      "transfers_out_event": 78
+      "transfers_in_event": 57,
+      "transfers_out_event": 88
     },
     "229": {
       "name": "Tarkowski",
@@ -7465,7 +7465,7 @@
       "pts": 58,
       "ppg": 4.5,
       "mins": 1119,
-      "sel": 11.1,
+      "sel": 11.2,
       "xgi": 0.39,
       "xgi90": 0.03,
       "ep_next": 1.2,
@@ -7477,8 +7477,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 21965,
-      "transfers_out_event": 24754
+      "transfers_in_event": 29052,
+      "transfers_out_event": 29088
     },
     "230": {
       "name": "Branthwaite",
@@ -7492,7 +7492,7 @@
       "pts": 64,
       "ppg": 4.3,
       "mins": 1339,
-      "sel": 2.5,
+      "sel": 2.6,
       "xgi": 1.45,
       "xgi90": 0.1,
       "ep_next": 3.8,
@@ -7504,8 +7504,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 15170,
-      "transfers_out_event": 6284
+      "transfers_in_event": 21540,
+      "transfers_out_event": 7464
     },
     "231": {
       "name": "Keane",
@@ -7531,8 +7531,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 389,
-      "transfers_out_event": 1110
+      "transfers_in_event": 480,
+      "transfers_out_event": 1304
     },
     "232": {
       "name": "O'Brien",
@@ -7558,8 +7558,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 642,
-      "transfers_out_event": 958
+      "transfers_in_event": 864,
+      "transfers_out_event": 1196
     },
     "233": {
       "name": "Mykolenko",
@@ -7573,7 +7573,7 @@
       "pts": 50,
       "ppg": 3.3,
       "mins": 1326,
-      "sel": 2.1,
+      "sel": 2.2,
       "xgi": 1.12,
       "xgi90": 0.08,
       "ep_next": 1.4,
@@ -7585,8 +7585,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 5292,
-      "transfers_out_event": 8869
+      "transfers_in_event": 7767,
+      "transfers_out_event": 11016
     },
     "234": {
       "name": "Patterson",
@@ -7640,7 +7640,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 89
+      "transfers_out_event": 111
     },
     "236": {
       "name": "Dewsbury-Hall",
@@ -7666,8 +7666,8 @@
       "corners": 2,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 17648,
-      "transfers_out_event": 46880
+      "transfers_in_event": 24400,
+      "transfers_out_event": 55991
     },
     "238": {
       "name": "Grealish",
@@ -7693,8 +7693,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 639,
-      "transfers_out_event": 1221
+      "transfers_in_event": 901,
+      "transfers_out_event": 1413
     },
     "239": {
       "name": "Garner",
@@ -7720,8 +7720,8 @@
       "corners": 1,
       "fks": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 287,
-      "transfers_out_event": 2468
+      "transfers_in_event": 297,
+      "transfers_out_event": 2872
     },
     "242": {
       "name": "George",
@@ -7747,8 +7747,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 696,
-      "transfers_out_event": 1245
+      "transfers_in_event": 915,
+      "transfers_out_event": 1504
     },
     "243": {
       "name": "Alcaraz",
@@ -7774,8 +7774,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 129,
-      "transfers_out_event": 138
+      "transfers_in_event": 159,
+      "transfers_out_event": 166
     },
     "244": {
       "name": "Armstrong",
@@ -7801,8 +7801,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 650,
-      "transfers_out_event": 691
+      "transfers_in_event": 882,
+      "transfers_out_event": 820
     },
     "245": {
       "name": "Dibling",
@@ -7828,8 +7828,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 363,
-      "transfers_out_event": 175
+      "transfers_in_event": 493,
+      "transfers_out_event": 216
     },
     "246": {
       "name": "R\u00f6hl",
@@ -7855,8 +7855,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 172,
-      "transfers_out_event": 99
+      "transfers_in_event": 243,
+      "transfers_out_event": 126
     },
     "247": {
       "name": "Hackney",
@@ -7882,8 +7882,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 116,
-      "transfers_out_event": 282
+      "transfers_in_event": 153,
+      "transfers_out_event": 323
     },
     "248": {
       "name": "Beto",
@@ -7910,7 +7910,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 342
+      "transfers_out_event": 405
     },
     "249": {
       "name": "Barry",
@@ -7924,7 +7924,7 @@
       "pts": 76,
       "ppg": 4.8,
       "mins": 1332,
-      "sel": 11.5,
+      "sel": 11.7,
       "xgi": 9.86,
       "xgi90": 0.66,
       "ep_next": 3.8,
@@ -7936,8 +7936,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 85050,
-      "transfers_out_event": 78358
+      "transfers_in_event": 112380,
+      "transfers_out_event": 93670
     },
     "649": {
       "name": "Maitland-Niles",
@@ -7963,8 +7963,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 180,
-      "transfers_out_event": 2799
+      "transfers_in_event": 213,
+      "transfers_out_event": 3287
     },
     "654": {
       "name": "Graham",
@@ -7990,8 +7990,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 167,
-      "transfers_out_event": 218
+      "transfers_in_event": 203,
+      "transfers_out_event": 246
     },
     "676": {
       "name": "G. Pickford",
@@ -8017,8 +8017,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2356,
-      "transfers_out_event": 520
+      "transfers_in_event": 2761,
+      "transfers_out_event": 616
     },
     "250": {
       "name": "Leno",
@@ -8044,8 +8044,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 4418,
-      "transfers_out_event": 7689
+      "transfers_in_event": 5765,
+      "transfers_out_event": 10133
     },
     "251": {
       "name": "Lecomte",
@@ -8071,8 +8071,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 135,
-      "transfers_out_event": 2320
+      "transfers_in_event": 171,
+      "transfers_out_event": 2943
     },
     "252": {
       "name": "McNally",
@@ -8099,7 +8099,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 185
+      "transfers_out_event": 241
     },
     "253": {
       "name": "Andersen",
@@ -8125,8 +8125,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 356,
-      "transfers_out_event": 351
+      "transfers_in_event": 433,
+      "transfers_out_event": 428
     },
     "254": {
       "name": "Robinson",
@@ -8140,7 +8140,7 @@
       "pts": 40,
       "ppg": 2.7,
       "mins": 1157,
-      "sel": 1.0,
+      "sel": 0.9,
       "xgi": 1.4,
       "xgi90": 0.11,
       "ep_next": 0.0,
@@ -8152,8 +8152,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 76,
-      "transfers_out_event": 13680
+      "transfers_in_event": 100,
+      "transfers_out_event": 16611
     },
     "255": {
       "name": "J.Cuenca",
@@ -8179,8 +8179,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 51,
-      "transfers_out_event": 73
+      "transfers_in_event": 60,
+      "transfers_out_event": 90
     },
     "256": {
       "name": "Tete",
@@ -8206,8 +8206,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 480,
-      "transfers_out_event": 543
+      "transfers_in_event": 601,
+      "transfers_out_event": 721
     },
     "257": {
       "name": "Bassey",
@@ -8233,8 +8233,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2149,
-      "transfers_out_event": 2909
+      "transfers_in_event": 2720,
+      "transfers_out_event": 3627
     },
     "258": {
       "name": "Castagne",
@@ -8260,8 +8260,8 @@
       "corners": 4,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 690,
-      "transfers_out_event": 4123
+      "transfers_in_event": 1045,
+      "transfers_out_event": 5195
     },
     "261": {
       "name": "Iwobi",
@@ -8287,8 +8287,8 @@
       "corners": 1,
       "fks": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 1734,
-      "transfers_out_event": 6611
+      "transfers_in_event": 2414,
+      "transfers_out_event": 8183
     },
     "262": {
       "name": "Smith Rowe",
@@ -8314,8 +8314,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 34,
-      "transfers_out_event": 199
+      "transfers_in_event": 49,
+      "transfers_out_event": 225
     },
     "263": {
       "name": "Kevin",
@@ -8341,8 +8341,8 @@
       "corners": 5,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 108,
-      "transfers_out_event": 168
+      "transfers_in_event": 127,
+      "transfers_out_event": 225
     },
     "264": {
       "name": "Bobb",
@@ -8368,8 +8368,8 @@
       "corners": 2,
       "fks": 2,
       "cost_change_event": 0,
-      "transfers_in_event": 29,
-      "transfers_out_event": 1548
+      "transfers_in_event": 38,
+      "transfers_out_event": 1768
     },
     "265": {
       "name": "Berge",
@@ -8395,8 +8395,8 @@
       "corners": null,
       "fks": 3,
       "cost_change_event": 0,
-      "transfers_in_event": 532,
-      "transfers_out_event": 1027
+      "transfers_in_event": 710,
+      "transfers_out_event": 1243
     },
     "266": {
       "name": "Cairney",
@@ -8422,8 +8422,8 @@
       "corners": 3,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 61,
-      "transfers_out_event": 29
+      "transfers_in_event": 79,
+      "transfers_out_event": 39
     },
     "268": {
       "name": "King",
@@ -8437,7 +8437,7 @@
       "pts": 50,
       "ppg": 3.6,
       "mins": 1063,
-      "sel": 1.1,
+      "sel": 1.0,
       "xgi": 3.77,
       "xgi90": 0.32,
       "ep_next": 0.0,
@@ -8449,8 +8449,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 63,
-      "transfers_out_event": 14652
+      "transfers_in_event": 79,
+      "transfers_out_event": 17920
     },
     "269": {
       "name": "Sessegnon",
@@ -8476,8 +8476,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 21,
-      "transfers_out_event": 705
+      "transfers_in_event": 27,
+      "transfers_out_event": 878
     },
     "270": {
       "name": "Reed",
@@ -8503,8 +8503,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 3347,
-      "transfers_out_event": 3257
+      "transfers_in_event": 3787,
+      "transfers_out_event": 3915
     },
     "271": {
       "name": "Muniz",
@@ -8530,8 +8530,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 6752,
-      "transfers_out_event": 14199
+      "transfers_in_event": 8113,
+      "transfers_out_event": 17731
     },
     "272": {
       "name": "Kusi-Asare",
@@ -8545,7 +8545,7 @@
       "pts": 0,
       "ppg": 0.0,
       "mins": 0,
-      "sel": 3.6,
+      "sel": 3.7,
       "xgi": 0.0,
       "xgi90": 0.0,
       "ep_next": 0.0,
@@ -8557,8 +8557,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 14543,
-      "transfers_out_event": 12842
+      "transfers_in_event": 17512,
+      "transfers_out_event": 15759
     },
     "569": {
       "name": "Gonzalo",
@@ -8572,7 +8572,7 @@
       "pts": 29,
       "ppg": 1.9,
       "mins": 993,
-      "sel": 2.1,
+      "sel": 2.0,
       "xgi": 5.59,
       "xgi90": 0.51,
       "ep_next": 0.8,
@@ -8584,8 +8584,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 779,
-      "transfers_out_event": 6324
+      "transfers_in_event": 959,
+      "transfers_out_event": 7920
     },
     "570": {
       "name": "Palacios",
@@ -8611,8 +8611,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 104,
-      "transfers_out_event": 275
+      "transfers_in_event": 134,
+      "transfers_out_event": 338
     },
     "580": {
       "name": "Charles",
@@ -8638,8 +8638,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 52,
-      "transfers_out_event": 1228
+      "transfers_in_event": 59,
+      "transfers_out_event": 1600
     },
     "610": {
       "name": "De Fougerolles",
@@ -8666,7 +8666,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 58
+      "transfers_out_event": 65
     },
     "626": {
       "name": "Zepa",
@@ -8692,8 +8692,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 92,
-      "transfers_out_event": 816
+      "transfers_in_event": 108,
+      "transfers_out_event": 940
     },
     "635": {
       "name": "Larsson",
@@ -8719,8 +8719,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 21,
-      "transfers_out_event": 26
+      "transfers_in_event": 40,
+      "transfers_out_event": 31
     },
     "636": {
       "name": "\u00c1ngel",
@@ -8746,8 +8746,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 10,
-      "transfers_out_event": 14
+      "transfers_in_event": 12,
+      "transfers_out_event": 17
     },
     "650": {
       "name": "Affengruber",
@@ -8773,8 +8773,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 739,
-      "transfers_out_event": 2561
+      "transfers_in_event": 1030,
+      "transfers_out_event": 3469
     },
     "674": {
       "name": "Kaiser",
@@ -8800,8 +8800,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 149,
-      "transfers_out_event": 100
+      "transfers_in_event": 187,
+      "transfers_out_event": 124
     },
     "680": {
       "name": "Casey",
@@ -8827,8 +8827,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 179,
-      "transfers_out_event": 44
+      "transfers_in_event": 213,
+      "transfers_out_event": 58
     },
     "240": {
       "name": "Iroegbunam",
@@ -8855,7 +8855,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 3,
-      "transfers_out_event": 179
+      "transfers_out_event": 208
     },
     "273": {
       "name": "Phillips",
@@ -8881,8 +8881,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 451,
-      "transfers_out_event": 2071
+      "transfers_in_event": 557,
+      "transfers_out_event": 2657
     },
     "274": {
       "name": "Butland",
@@ -8908,8 +8908,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 117,
-      "transfers_out_event": 141
+      "transfers_in_event": 127,
+      "transfers_out_event": 167
     },
     "275": {
       "name": "Cartwright",
@@ -8936,7 +8936,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 11
+      "transfers_out_event": 12
     },
     "276": {
       "name": "Lo-Tutala",
@@ -8963,7 +8963,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 44
+      "transfers_out_event": 57
     },
     "277": {
       "name": "Egan",
@@ -8989,8 +8989,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 9511,
-      "transfers_out_event": 17372
+      "transfers_in_event": 12232,
+      "transfers_out_event": 21638
     },
     "278": {
       "name": "Hughes",
@@ -9016,8 +9016,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 286,
-      "transfers_out_event": 344
+      "transfers_in_event": 330,
+      "transfers_out_event": 400
     },
     "279": {
       "name": "Ajayi",
@@ -9043,8 +9043,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 34037,
-      "transfers_out_event": 31270
+      "transfers_in_event": 41809,
+      "transfers_out_event": 38937
     },
     "280": {
       "name": "Coyle",
@@ -9070,8 +9070,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1029,
-      "transfers_out_event": 2391
+      "transfers_in_event": 1042,
+      "transfers_out_event": 3409
     },
     "281": {
       "name": "Drameh",
@@ -9098,7 +9098,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 20
+      "transfers_out_event": 27
     },
     "282": {
       "name": "Giles",
@@ -9124,8 +9124,8 @@
       "corners": 4,
       "fks": 3,
       "cost_change_event": 0,
-      "transfers_in_event": 199,
-      "transfers_out_event": 14945
+      "transfers_in_event": 283,
+      "transfers_out_event": 17556
     },
     "283": {
       "name": "Jacob",
@@ -9152,7 +9152,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 5
+      "transfers_out_event": 9
     },
     "284": {
       "name": "McCarthy",
@@ -9178,8 +9178,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 251,
-      "transfers_out_event": 233
+      "transfers_in_event": 311,
+      "transfers_out_event": 284
     },
     "285": {
       "name": "McNair",
@@ -9205,8 +9205,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 200,
-      "transfers_out_event": 261
+      "transfers_in_event": 230,
+      "transfers_out_event": 306
     },
     "286": {
       "name": "Belloumi",
@@ -9220,7 +9220,7 @@
       "pts": 70,
       "ppg": 4.7,
       "mins": 1071,
-      "sel": 6.4,
+      "sel": 6.3,
       "xgi": 4.84,
       "xgi90": 0.41,
       "ep_next": 3.0,
@@ -9232,8 +9232,8 @@
       "corners": 1,
       "fks": 1,
       "cost_change_event": -1,
-      "transfers_in_event": 9054,
-      "transfers_out_event": 69910
+      "transfers_in_event": 11422,
+      "transfers_out_event": 85048
     },
     "287": {
       "name": "Millar",
@@ -9260,7 +9260,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 19
+      "transfers_out_event": 20
     },
     "288": {
       "name": "Dowell",
@@ -9286,8 +9286,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 345,
-      "transfers_out_event": 804
+      "transfers_in_event": 860,
+      "transfers_out_event": 978
     },
     "289": {
       "name": "Crooks",
@@ -9313,8 +9313,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 4099,
-      "transfers_out_event": 2077
+      "transfers_in_event": 5190,
+      "transfers_out_event": 2565
     },
     "290": {
       "name": "Slater",
@@ -9340,8 +9340,8 @@
       "corners": 2,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 12221,
-      "transfers_out_event": 19832
+      "transfers_in_event": 15559,
+      "transfers_out_event": 24776
     },
     "291": {
       "name": "Matazo",
@@ -9367,8 +9367,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 21,
-      "transfers_out_event": 30
+      "transfers_in_event": 24,
+      "transfers_out_event": 36
     },
     "292": {
       "name": "\u00d6m\u00fcr",
@@ -9394,8 +9394,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 36,
-      "transfers_out_event": 45
+      "transfers_in_event": 43,
+      "transfers_out_event": 54
     },
     "293": {
       "name": "Kamara",
@@ -9448,8 +9448,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 173,
-      "transfers_out_event": 227
+      "transfers_in_event": 194,
+      "transfers_out_event": 252
     },
     "295": {
       "name": "McBurnie",
@@ -9463,7 +9463,7 @@
       "pts": 73,
       "ppg": 5.2,
       "mins": 1204,
-      "sel": 2.3,
+      "sel": 2.2,
       "xgi": 5.63,
       "xgi90": 0.42,
       "ep_next": 0.0,
@@ -9475,8 +9475,8 @@
       "corners": null,
       "fks": 2,
       "cost_change_event": -1,
-      "transfers_in_event": 1657,
-      "transfers_out_event": 64696
+      "transfers_in_event": 1797,
+      "transfers_out_event": 74098
     },
     "296": {
       "name": "Akintola",
@@ -9503,7 +9503,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 16
+      "transfers_out_event": 19
     },
     "297": {
       "name": "Gyabi",
@@ -9529,8 +9529,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 21,
-      "transfers_out_event": 26
+      "transfers_in_event": 22,
+      "transfers_out_event": 34
     },
     "298": {
       "name": "Destan",
@@ -9557,7 +9557,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 199
+      "transfers_out_event": 223
     },
     "299": {
       "name": "Burstow",
@@ -9584,7 +9584,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 31
+      "transfers_out_event": 38
     },
     "340": {
       "name": "Gelhardt",
@@ -9610,8 +9610,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 27,
-      "transfers_out_event": 57
+      "transfers_in_event": 31,
+      "transfers_out_event": 70
     },
     "556": {
       "name": "Targett",
@@ -9637,8 +9637,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1728,
-      "transfers_out_event": 2551
+      "transfers_in_event": 2044,
+      "transfers_out_event": 3020
     },
     "563": {
       "name": "Morita",
@@ -9665,7 +9665,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 3,
-      "transfers_out_event": 25
+      "transfers_out_event": 33
     },
     "572": {
       "name": "Tzolakis",
@@ -9691,8 +9691,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 51816,
-      "transfers_out_event": 24322
+      "transfers_in_event": 61513,
+      "transfers_out_event": 30083
     },
     "574": {
       "name": "Hjert\u00f8-Dahl",
@@ -9718,8 +9718,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 54,
-      "transfers_out_event": 103
+      "transfers_in_event": 65,
+      "transfers_out_event": 117
     },
     "576": {
       "name": "Stroud",
@@ -9745,8 +9745,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 6,
-      "transfers_out_event": 224
+      "transfers_in_event": 8,
+      "transfers_out_event": 255
     },
     "585": {
       "name": "Herrington",
@@ -9772,8 +9772,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 362,
-      "transfers_out_event": 805
+      "transfers_in_event": 425,
+      "transfers_out_event": 992
     },
     "586": {
       "name": "Mendy",
@@ -9799,8 +9799,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 14328,
-      "transfers_out_event": 7971
+      "transfers_in_event": 17539,
+      "transfers_out_event": 10012
     },
     "589": {
       "name": "Gourna-Douath",
@@ -9826,8 +9826,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 207,
-      "transfers_out_event": 181
+      "transfers_in_event": 247,
+      "transfers_out_event": 239
     },
     "617": {
       "name": "Cho",
@@ -9853,8 +9853,8 @@
       "corners": 5,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 40,
-      "transfers_out_event": 87
+      "transfers_in_event": 42,
+      "transfers_out_event": 106
     },
     "632": {
       "name": "Ansah",
@@ -9880,8 +9880,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2212,
-      "transfers_out_event": 446
+      "transfers_in_event": 2660,
+      "transfers_out_event": 582
     },
     "637": {
       "name": "Vaz",
@@ -9907,8 +9907,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 429,
-      "transfers_out_event": 419
+      "transfers_in_event": 495,
+      "transfers_out_event": 550
     },
     "638": {
       "name": "Norton-Cuffy",
@@ -9934,8 +9934,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 745,
-      "transfers_out_event": 1122
+      "transfers_in_event": 878,
+      "transfers_out_event": 1316
     },
     "642": {
       "name": "Thomas",
@@ -9961,8 +9961,8 @@
       "corners": 3,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 336,
-      "transfers_out_event": 616
+      "transfers_in_event": 406,
+      "transfers_out_event": 782
     },
     "645": {
       "name": "Mouzakitis",
@@ -9988,8 +9988,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 20,
-      "transfers_out_event": 39
+      "transfers_in_event": 27,
+      "transfers_out_event": 44
     },
     "259": {
       "name": "Diop",
@@ -10015,8 +10015,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 9955,
-      "transfers_out_event": 25175
+      "transfers_in_event": 12487,
+      "transfers_out_event": 33100
     },
     "267": {
       "name": "Luki\u0107",
@@ -10042,8 +10042,8 @@
       "corners": 5,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 65,
-      "transfers_out_event": 144
+      "transfers_in_event": 91,
+      "transfers_out_event": 180
     },
     "300": {
       "name": "Walton",
@@ -10069,8 +10069,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1377,
-      "transfers_out_event": 1206
+      "transfers_in_event": 1903,
+      "transfers_out_event": 1523
     },
     "301": {
       "name": "Palmer",
@@ -10096,8 +10096,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 658,
-      "transfers_out_event": 6365
+      "transfers_in_event": 813,
+      "transfers_out_event": 8338
     },
     "302": {
       "name": "Button",
@@ -10123,8 +10123,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 253,
-      "transfers_out_event": 795
+      "transfers_in_event": 352,
+      "transfers_out_event": 1026
     },
     "303": {
       "name": "Kipr\u00e9",
@@ -10150,8 +10150,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1781,
-      "transfers_out_event": 1665
+      "transfers_in_event": 2121,
+      "transfers_out_event": 2046
     },
     "304": {
       "name": "O'Shea",
@@ -10177,8 +10177,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2182,
-      "transfers_out_event": 7045
+      "transfers_in_event": 2826,
+      "transfers_out_event": 9182
     },
     "305": {
       "name": "Davis",
@@ -10192,7 +10192,7 @@
       "pts": 42,
       "ppg": 2.6,
       "mins": 1361,
-      "sel": 4.9,
+      "sel": 4.8,
       "xgi": 2.84,
       "xgi90": 0.19,
       "ep_next": 2.6,
@@ -10204,8 +10204,8 @@
       "corners": 1,
       "fks": 2,
       "cost_change_event": 0,
-      "transfers_in_event": 1320,
-      "transfers_out_event": 30115
+      "transfers_in_event": 2147,
+      "transfers_out_event": 35540
     },
     "306": {
       "name": "Greaves",
@@ -10231,8 +10231,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 4501,
-      "transfers_out_event": 3551
+      "transfers_in_event": 5077,
+      "transfers_out_event": 4640
     },
     "307": {
       "name": "Johnson",
@@ -10259,7 +10259,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 77
+      "transfers_out_event": 90
     },
     "308": {
       "name": "Furlong",
@@ -10285,8 +10285,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 52,
-      "transfers_out_event": 1501
+      "transfers_in_event": 71,
+      "transfers_out_event": 1788
     },
     "309": {
       "name": "N\u00fa\u00f1ez",
@@ -10312,8 +10312,8 @@
       "corners": null,
       "fks": 4,
       "cost_change_event": 0,
-      "transfers_in_event": 76,
-      "transfers_out_event": 155
+      "transfers_in_event": 91,
+      "transfers_out_event": 185
     },
     "310": {
       "name": "Matusiwa",
@@ -10339,8 +10339,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 22,
-      "transfers_out_event": 11
+      "transfers_in_event": 28,
+      "transfers_out_event": 15
     },
     "311": {
       "name": "Burns",
@@ -10393,8 +10393,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 161,
-      "transfers_out_event": 159
+      "transfers_in_event": 199,
+      "transfers_out_event": 196
     },
     "313": {
       "name": "Clarke",
@@ -10420,8 +10420,8 @@
       "corners": 3,
       "fks": 3,
       "cost_change_event": 0,
-      "transfers_in_event": 135,
-      "transfers_out_event": 366
+      "transfers_in_event": 186,
+      "transfers_out_event": 445
     },
     "314": {
       "name": "Ogbene",
@@ -10474,8 +10474,8 @@
       "corners": 2,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 128,
-      "transfers_out_event": 234
+      "transfers_in_event": 200,
+      "transfers_out_event": 289
     },
     "316": {
       "name": "Emersonn",
@@ -10489,7 +10489,7 @@
       "pts": 45,
       "ppg": 3.0,
       "mins": 930,
-      "sel": 2.2,
+      "sel": 2.1,
       "xgi": 3.73,
       "xgi90": 0.37,
       "ep_next": 2.0,
@@ -10501,8 +10501,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1565,
-      "transfers_out_event": 8604
+      "transfers_in_event": 2092,
+      "transfers_out_event": 10130
     },
     "317": {
       "name": "Hirst",
@@ -10529,7 +10529,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 64
+      "transfers_out_event": 76
     },
     "318": {
       "name": "Philogene",
@@ -10555,8 +10555,8 @@
       "corners": 6,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 11,
-      "transfers_out_event": 85
+      "transfers_in_event": 22,
+      "transfers_out_event": 97
     },
     "319": {
       "name": "Szmodics",
@@ -10583,7 +10583,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 2
+      "transfers_out_event": 4
     },
     "320": {
       "name": "Akpom",
@@ -10609,8 +10609,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 657,
-      "transfers_out_event": 1699
+      "transfers_in_event": 785,
+      "transfers_out_event": 2011
     },
     "321": {
       "name": "Walle Egeli",
@@ -10636,8 +10636,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 3416,
-      "transfers_out_event": 7074
+      "transfers_in_event": 4161,
+      "transfers_out_event": 8592
     },
     "322": {
       "name": "Al-Hamadi",
@@ -10664,7 +10664,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 29
+      "transfers_out_event": 43
     },
     "323": {
       "name": "McAteer",
@@ -10690,8 +10690,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 5006,
-      "transfers_out_event": 3124
+      "transfers_in_event": 5888,
+      "transfers_out_event": 3778
     },
     "324": {
       "name": "Mehmeti",
@@ -10717,8 +10717,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 31,
-      "transfers_out_event": 42
+      "transfers_in_event": 41,
+      "transfers_out_event": 53
     },
     "554": {
       "name": "Van Oevelen",
@@ -10745,7 +10745,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 25
+      "transfers_out_event": 30
     },
     "562": {
       "name": "Maeda",
@@ -10771,8 +10771,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 72,
-      "transfers_out_event": 350
+      "transfers_in_event": 88,
+      "transfers_out_event": 423
     },
     "564": {
       "name": "Scherpen",
@@ -10798,8 +10798,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 537,
-      "transfers_out_event": 717
+      "transfers_in_event": 696,
+      "transfers_out_event": 903
     },
     "571": {
       "name": "Florentino",
@@ -10825,8 +10825,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 564,
-      "transfers_out_event": 381
+      "transfers_in_event": 777,
+      "transfers_out_event": 485
     },
     "591": {
       "name": "Enciso",
@@ -10852,8 +10852,8 @@
       "corners": 4,
       "fks": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 2555,
-      "transfers_out_event": 9008
+      "transfers_in_event": 3499,
+      "transfers_out_event": 11020
     },
     "592": {
       "name": "Ouattara",
@@ -10867,7 +10867,7 @@
       "pts": 35,
       "ppg": 2.2,
       "mins": 1077,
-      "sel": 1.0,
+      "sel": 0.9,
       "xgi": 0.88,
       "xgi90": 0.08,
       "ep_next": 1.2,
@@ -10879,8 +10879,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 796,
-      "transfers_out_event": 2739
+      "transfers_in_event": 1039,
+      "transfers_out_event": 3283
     },
     "602": {
       "name": "Humphreys",
@@ -10907,7 +10907,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 22
+      "transfers_out_event": 26
     },
     "619": {
       "name": "Palacios",
@@ -10933,8 +10933,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 19,
-      "transfers_out_event": 373
+      "transfers_in_event": 25,
+      "transfers_out_event": 434
     },
     "640": {
       "name": "Flemming",
@@ -10960,8 +10960,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 549,
-      "transfers_out_event": 362
+      "transfers_in_event": 759,
+      "transfers_out_event": 426
     },
     "260": {
       "name": "Wilson",
@@ -10975,7 +10975,7 @@
       "pts": 27,
       "ppg": 1.9,
       "mins": 569,
-      "sel": 1.1,
+      "sel": 1.0,
       "xgi": 2.12,
       "xgi90": 0.33,
       "ep_next": 2.2,
@@ -10987,8 +10987,8 @@
       "corners": 3,
       "fks": 2,
       "cost_change_event": 0,
-      "transfers_in_event": 1889,
-      "transfers_out_event": 2562
+      "transfers_in_event": 2494,
+      "transfers_out_event": 3366
     },
     "326": {
       "name": "Perri",
@@ -11015,7 +11015,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 248
+      "transfers_out_event": 312
     },
     "327": {
       "name": "Bijol",
@@ -11041,8 +11041,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 417,
-      "transfers_out_event": 1490
+      "transfers_in_event": 526,
+      "transfers_out_event": 1773
     },
     "329": {
       "name": "Rodon",
@@ -11068,8 +11068,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 295,
-      "transfers_out_event": 763
+      "transfers_in_event": 349,
+      "transfers_out_event": 1019
     },
     "330": {
       "name": "Bogle",
@@ -11095,8 +11095,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 45479,
-      "transfers_out_event": 18712
+      "transfers_in_event": 54555,
+      "transfers_out_event": 25295
     },
     "331": {
       "name": "Gudmundsson",
@@ -11122,8 +11122,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 3792,
-      "transfers_out_event": 1790
+      "transfers_in_event": 3859,
+      "transfers_out_event": 2464
     },
     "332": {
       "name": "Justin",
@@ -11149,8 +11149,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 15083,
-      "transfers_out_event": 7081
+      "transfers_in_event": 18800,
+      "transfers_out_event": 9132
     },
     "333": {
       "name": "Bornauw",
@@ -11191,7 +11191,7 @@
       "pts": 85,
       "ppg": 5.3,
       "mins": 1440,
-      "sel": 15.6,
+      "sel": 15.7,
       "xgi": 1.59,
       "xgi90": 0.1,
       "ep_next": 5.4,
@@ -11203,8 +11203,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 1,
-      "transfers_in_event": 155035,
-      "transfers_out_event": 20089
+      "transfers_in_event": 182158,
+      "transfers_out_event": 28003
     },
     "335": {
       "name": "Stach",
@@ -11230,8 +11230,8 @@
       "corners": 2,
       "fks": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 379,
-      "transfers_out_event": 3855
+      "transfers_in_event": 381,
+      "transfers_out_event": 4761
     },
     "336": {
       "name": "Okafor",
@@ -11257,8 +11257,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 127,
-      "transfers_out_event": 21268
+      "transfers_in_event": 174,
+      "transfers_out_event": 25530
     },
     "337": {
       "name": "Aaronson",
@@ -11284,8 +11284,8 @@
       "corners": null,
       "fks": 4,
       "cost_change_event": 0,
-      "transfers_in_event": 13,
-      "transfers_out_event": 1050
+      "transfers_in_event": 15,
+      "transfers_out_event": 1240
     },
     "338": {
       "name": "Ampadu",
@@ -11311,8 +11311,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 268,
-      "transfers_out_event": 12456
+      "transfers_in_event": 332,
+      "transfers_out_event": 15109
     },
     "339": {
       "name": "Longstaff",
@@ -11338,8 +11338,8 @@
       "corners": 1,
       "fks": 3,
       "cost_change_event": 0,
-      "transfers_in_event": 3385,
-      "transfers_out_event": 4403
+      "transfers_in_event": 4418,
+      "transfers_out_event": 5526
     },
     "341": {
       "name": "Gnonto",
@@ -11419,8 +11419,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 858,
-      "transfers_out_event": 142
+      "transfers_in_event": 1069,
+      "transfers_out_event": 175
     },
     "344": {
       "name": "Gruev",
@@ -11446,8 +11446,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 34,
-      "transfers_out_event": 30
+      "transfers_in_event": 50,
+      "transfers_out_event": 36
     },
     "345": {
       "name": "Tanaka",
@@ -11473,8 +11473,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1233,
-      "transfers_out_event": 1515
+      "transfers_in_event": 1570,
+      "transfers_out_event": 1857
     },
     "346": {
       "name": "Calvert-Lewin",
@@ -11488,7 +11488,7 @@
       "pts": 83,
       "ppg": 5.2,
       "mins": 1389,
-      "sel": 29.5,
+      "sel": 29.9,
       "xgi": 10.88,
       "xgi90": 0.71,
       "ep_next": 7.0,
@@ -11500,8 +11500,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 1,
-      "transfers_in_event": 439711,
-      "transfers_out_event": 47585
+      "transfers_in_event": 508892,
+      "transfers_out_event": 65729
     },
     "347": {
       "name": "Nmecha",
@@ -11527,8 +11527,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1001,
-      "transfers_out_event": 1209
+      "transfers_in_event": 1186,
+      "transfers_out_event": 1483
     },
     "348": {
       "name": "Piroe",
@@ -11555,7 +11555,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 43
+      "transfers_out_event": 48
     },
     "349": {
       "name": "Mateo Joseph",
@@ -11581,8 +11581,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 173,
-      "transfers_out_event": 181
+      "transfers_in_event": 207,
+      "transfers_out_event": 206
     },
     "385": {
       "name": "Trafford",
@@ -11608,8 +11608,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 62366,
-      "transfers_out_event": 20442
+      "transfers_in_event": 72534,
+      "transfers_out_event": 27160
     },
     "598": {
       "name": "Elvedi",
@@ -11635,8 +11635,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 13125,
-      "transfers_out_event": 3635
+      "transfers_in_event": 16882,
+      "transfers_out_event": 4972
     },
     "603": {
       "name": "Lienou",
@@ -11662,8 +11662,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 110,
-      "transfers_out_event": 181
+      "transfers_in_event": 140,
+      "transfers_out_event": 205
     },
     "604": {
       "name": "Cresswell",
@@ -11689,8 +11689,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 215,
-      "transfers_out_event": 348
+      "transfers_in_event": 257,
+      "transfers_out_event": 399
     },
     "625": {
       "name": "Cairns",
@@ -11716,8 +11716,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 362,
-      "transfers_out_event": 316
+      "transfers_in_event": 444,
+      "transfers_out_event": 375
     },
     "629": {
       "name": "Zetterer",
@@ -11743,8 +11743,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 233,
-      "transfers_out_event": 1222
+      "transfers_in_event": 284,
+      "transfers_out_event": 1432
     },
     "641": {
       "name": "Bard",
@@ -11770,8 +11770,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 130,
-      "transfers_out_event": 97
+      "transfers_in_event": 160,
+      "transfers_out_event": 111
     },
     "648": {
       "name": "Bahoya",
@@ -11798,7 +11798,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 45,
-      "transfers_out_event": 57
+      "transfers_out_event": 67
     },
     "350": {
       "name": "A.Becker",
@@ -11824,8 +11824,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 13738,
-      "transfers_out_event": 9692
+      "transfers_in_event": 16407,
+      "transfers_out_event": 11818
     },
     "351": {
       "name": "Mamardashvili",
@@ -11851,8 +11851,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 134,
-      "transfers_out_event": 189
+      "transfers_in_event": 142,
+      "transfers_out_event": 208
     },
     "352": {
       "name": "Woodman",
@@ -11878,8 +11878,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 352,
-      "transfers_out_event": 1415
+      "transfers_in_event": 430,
+      "transfers_out_event": 1717
     },
     "353": {
       "name": "Pecsi",
@@ -11932,8 +11932,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 61,
-      "transfers_out_event": 71
+      "transfers_in_event": 77,
+      "transfers_out_event": 104
     },
     "355": {
       "name": "Davies",
@@ -11959,8 +11959,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 148,
-      "transfers_out_event": 241
+      "transfers_in_event": 188,
+      "transfers_out_event": 295
     },
     "356": {
       "name": "Virgil",
@@ -11974,7 +11974,7 @@
       "pts": 56,
       "ppg": 4.0,
       "mins": 1260,
-      "sel": 11.7,
+      "sel": 11.5,
       "xgi": 1.27,
       "xgi90": 0.09,
       "ep_next": 0.3,
@@ -11986,8 +11986,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 497,
-      "transfers_out_event": 103047
+      "transfers_in_event": 543,
+      "transfers_out_event": 121640
     },
     "357": {
       "name": "Frimpong",
@@ -12013,8 +12013,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1285,
-      "transfers_out_event": 981
+      "transfers_in_event": 1485,
+      "transfers_out_event": 1172
     },
     "358": {
       "name": "Kerkez",
@@ -12040,8 +12040,8 @@
       "corners": 4,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2874,
-      "transfers_out_event": 3868
+      "transfers_in_event": 3726,
+      "transfers_out_event": 4731
     },
     "359": {
       "name": "Gomez",
@@ -12067,8 +12067,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 638,
-      "transfers_out_event": 231
+      "transfers_in_event": 811,
+      "transfers_out_event": 275
     },
     "360": {
       "name": "Bradley",
@@ -12094,8 +12094,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 32,
-      "transfers_out_event": 38
+      "transfers_in_event": 36,
+      "transfers_out_event": 43
     },
     "361": {
       "name": "Lucky",
@@ -12121,8 +12121,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 137,
-      "transfers_out_event": 216
+      "transfers_in_event": 150,
+      "transfers_out_event": 253
     },
     "362": {
       "name": "Jacquet",
@@ -12136,7 +12136,7 @@
       "pts": 70,
       "ppg": 4.4,
       "mins": 1402,
-      "sel": 9.1,
+      "sel": 9.5,
       "xgi": 1.47,
       "xgi90": 0.09,
       "ep_next": 4.0,
@@ -12148,8 +12148,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 1,
-      "transfers_in_event": 95226,
-      "transfers_out_event": 14022
+      "transfers_in_event": 132174,
+      "transfers_out_event": 17708
     },
     "363": {
       "name": "Leoni",
@@ -12175,8 +12175,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 81,
-      "transfers_out_event": 69
+      "transfers_in_event": 90,
+      "transfers_out_event": 84
     },
     "364": {
       "name": "Tsimikas",
@@ -12202,8 +12202,8 @@
       "corners": 6,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 137,
-      "transfers_out_event": 149
+      "transfers_in_event": 162,
+      "transfers_out_event": 176
     },
     "365": {
       "name": "Ramsay",
@@ -12230,7 +12230,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 79
+      "transfers_out_event": 97
     },
     "366": {
       "name": "Wirtz",
@@ -12244,7 +12244,7 @@
       "pts": 88,
       "ppg": 5.5,
       "mins": 1321,
-      "sel": 37.3,
+      "sel": 37.2,
       "xgi": 7.39,
       "xgi90": 0.5,
       "ep_next": 5.6,
@@ -12256,8 +12256,8 @@
       "corners": 3,
       "fks": 2,
       "cost_change_event": 0,
-      "transfers_in_event": 119419,
-      "transfers_out_event": 65464
+      "transfers_in_event": 144218,
+      "transfers_out_event": 85166
     },
     "367": {
       "name": "Gakpo",
@@ -12271,7 +12271,7 @@
       "pts": 58,
       "ppg": 5.8,
       "mins": 778,
-      "sel": 5.6,
+      "sel": 5.9,
       "xgi": 4.5,
       "xgi90": 0.52,
       "ep_next": 3.6,
@@ -12283,8 +12283,8 @@
       "corners": 5,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 94714,
-      "transfers_out_event": 4901
+      "transfers_in_event": 114043,
+      "transfers_out_event": 6155
     },
     "368": {
       "name": "Szoboszlai",
@@ -12298,7 +12298,7 @@
       "pts": 57,
       "ppg": 4.1,
       "mins": 1098,
-      "sel": 16.4,
+      "sel": 16.2,
       "xgi": 5.51,
       "xgi90": 0.45,
       "ep_next": 3.8,
@@ -12310,8 +12310,8 @@
       "corners": 1,
       "fks": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 11322,
-      "transfers_out_event": 93500
+      "transfers_in_event": 13307,
+      "transfers_out_event": 112813
     },
     "369": {
       "name": "Ngumoha",
@@ -12337,8 +12337,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1872,
-      "transfers_out_event": 8329
+      "transfers_in_event": 2101,
+      "transfers_out_event": 9709
     },
     "370": {
       "name": "Chiesa",
@@ -12364,8 +12364,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 48,
-      "transfers_out_event": 65
+      "transfers_in_event": 53,
+      "transfers_out_event": 76
     },
     "371": {
       "name": "Gravenberch",
@@ -12391,8 +12391,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 23,
-      "transfers_out_event": 1003
+      "transfers_in_event": 27,
+      "transfers_out_event": 1118
     },
     "372": {
       "name": "Mac Allister",
@@ -12418,8 +12418,8 @@
       "corners": 2,
       "fks": 3,
       "cost_change_event": 0,
-      "transfers_in_event": 2501,
-      "transfers_out_event": 2570
+      "transfers_in_event": 2943,
+      "transfers_out_event": 3054
     },
     "373": {
       "name": "C.Jones",
@@ -12472,8 +12472,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 14,
-      "transfers_out_event": 133
+      "transfers_in_event": 16,
+      "transfers_out_event": 149
     },
     "375": {
       "name": "Nyoni",
@@ -12499,8 +12499,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2542,
-      "transfers_out_event": 623
+      "transfers_in_event": 2913,
+      "transfers_out_event": 755
     },
     "376": {
       "name": "Bajcetic",
@@ -12553,8 +12553,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2061,
-      "transfers_out_event": 2940
+      "transfers_in_event": 2304,
+      "transfers_out_event": 3481
     },
     "378": {
       "name": "McConnell",
@@ -12580,8 +12580,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 242,
-      "transfers_out_event": 384
+      "transfers_in_event": 289,
+      "transfers_out_event": 466
     },
     "379": {
       "name": "Isak",
@@ -12595,7 +12595,7 @@
       "pts": 76,
       "ppg": 5.1,
       "mins": 1229,
-      "sel": 22.2,
+      "sel": 21.6,
       "xgi": 8.81,
       "xgi90": 0.65,
       "ep_next": 2.0,
@@ -12607,8 +12607,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 17821,
-      "transfers_out_event": 299512
+      "transfers_in_event": 21675,
+      "transfers_out_event": 363834
     },
     "380": {
       "name": "Ekitik\u00e9",
@@ -12634,8 +12634,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 149,
-      "transfers_out_event": 174
+      "transfers_in_event": 157,
+      "transfers_out_event": 189
     },
     "381": {
       "name": "Koumas",
@@ -12661,8 +12661,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 52,
-      "transfers_out_event": 158
+      "transfers_in_event": 64,
+      "transfers_out_event": 188
     },
     "382": {
       "name": "Danns",
@@ -12688,8 +12688,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 461,
-      "transfers_out_event": 624
+      "transfers_in_event": 537,
+      "transfers_out_event": 728
     },
     "383": {
       "name": "Elliott",
@@ -12716,7 +12716,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 17
+      "transfers_out_event": 18
     },
     "579": {
       "name": "Araujo",
@@ -12730,7 +12730,7 @@
       "pts": 64,
       "ppg": 4.0,
       "mins": 1109,
-      "sel": 4.7,
+      "sel": 4.5,
       "xgi": 1.76,
       "xgi90": 0.15,
       "ep_next": 0.0,
@@ -12742,8 +12742,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2645,
-      "transfers_out_event": 91239
+      "transfers_in_event": 2716,
+      "transfers_out_event": 106209
     },
     "627": {
       "name": "Barcola",
@@ -12769,8 +12769,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 5675,
-      "transfers_out_event": 13138
+      "transfers_in_event": 6571,
+      "transfers_out_event": 15640
     },
     "678": {
       "name": "Chambers",
@@ -12796,8 +12796,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 78,
-      "transfers_out_event": 20
+      "transfers_in_event": 93,
+      "transfers_out_event": 26
     },
     "682": {
       "name": "Ndiaye",
@@ -12823,8 +12823,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 278,
-      "transfers_out_event": 71
+      "transfers_in_event": 318,
+      "transfers_out_event": 81
     },
     "155": {
       "name": "Enzo",
@@ -12850,8 +12850,8 @@
       "corners": 3,
       "fks": 3,
       "cost_change_event": 0,
-      "transfers_in_event": 16289,
-      "transfers_out_event": 17256
+      "transfers_in_event": 18348,
+      "transfers_out_event": 21757
     },
     "237": {
       "name": "Ndiaye",
@@ -12877,8 +12877,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 5615,
-      "transfers_out_event": 22292
+      "transfers_in_event": 6799,
+      "transfers_out_event": 27802
     },
     "384": {
       "name": "Donnarumma",
@@ -12892,7 +12892,7 @@
       "pts": 49,
       "ppg": 3.1,
       "mins": 1440,
-      "sel": 6.2,
+      "sel": 6.1,
       "xgi": 0.0,
       "xgi90": 0.0,
       "ep_next": 2.8,
@@ -12904,8 +12904,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 2861,
-      "transfers_out_event": 21422
+      "transfers_in_event": 3345,
+      "transfers_out_event": 26146
     },
     "386": {
       "name": "Bettinelli",
@@ -12931,8 +12931,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 24,
-      "transfers_out_event": 44
+      "transfers_in_event": 27,
+      "transfers_out_event": 52
     },
     "387": {
       "name": "O'Reilly",
@@ -12958,14 +12958,14 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 4341,
-      "transfers_out_event": 18183
+      "transfers_in_event": 4859,
+      "transfers_out_event": 21276
     },
     "388": {
       "name": "Gu\u00e9hi",
       "team": "MCI",
       "pos": "DEF",
-      "cost": 5.9,
+      "cost": 5.8,
       "status": "a",
       "news": "",
       "chance": 100,
@@ -12973,7 +12973,7 @@
       "pts": 55,
       "ppg": 3.7,
       "mins": 1260,
-      "sel": 11.2,
+      "sel": 11.1,
       "xgi": 1.88,
       "xgi90": 0.14,
       "ep_next": 3.2,
@@ -12984,9 +12984,9 @@
       "pens_text": "",
       "corners": null,
       "fks": null,
-      "cost_change_event": 0,
-      "transfers_in_event": 5351,
-      "transfers_out_event": 34376
+      "cost_change_event": -1,
+      "transfers_in_event": 6055,
+      "transfers_out_event": 41972
     },
     "389": {
       "name": "Matheus N.",
@@ -13012,8 +13012,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 421,
-      "transfers_out_event": 2575
+      "transfers_in_event": 491,
+      "transfers_out_event": 3127
     },
     "390": {
       "name": "R\u00faben",
@@ -13039,8 +13039,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 1412,
-      "transfers_out_event": 3256
+      "transfers_in_event": 1615,
+      "transfers_out_event": 4087
     },
     "391": {
       "name": "Gvardiol",
@@ -13054,7 +13054,7 @@
       "pts": 66,
       "ppg": 4.1,
       "mins": 1096,
-      "sel": 17.4,
+      "sel": 17.3,
       "xgi": 3.14,
       "xgi90": 0.26,
       "ep_next": 4.2,
@@ -13066,8 +13066,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 30970,
-      "transfers_out_event": 33818
+      "transfers_in_event": 35917,
+      "transfers_out_event": 45385
     },
     "392": {
       "name": "A\u00eft-Nouri",
@@ -13093,8 +13093,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 185,
-      "transfers_out_event": 445
+      "transfers_in_event": 210,
+      "transfers_out_event": 518
     },
     "393": {
       "name": "Khusanov",
@@ -13120,8 +13120,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1458,
-      "transfers_out_event": 2279
+      "transfers_in_event": 1670,
+      "transfers_out_event": 2726
     },
     "394": {
       "name": "Alleyne",
@@ -13148,7 +13148,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 1
+      "transfers_out_event": 2
     },
     "395": {
       "name": "Lewis",
@@ -13174,8 +13174,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 308,
-      "transfers_out_event": 330
+      "transfers_in_event": 355,
+      "transfers_out_event": 363
     },
     "396": {
       "name": "Vitor Reis",
@@ -13201,8 +13201,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 37,
-      "transfers_out_event": 43
+      "transfers_in_event": 40,
+      "transfers_out_event": 49
     },
     "397": {
       "name": "Semenyo",
@@ -13216,7 +13216,7 @@
       "pts": 43,
       "ppg": 3.9,
       "mins": 703,
-      "sel": 5.2,
+      "sel": 5.1,
       "xgi": 2.68,
       "xgi90": 0.34,
       "ep_next": 1.2,
@@ -13228,8 +13228,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2210,
-      "transfers_out_event": 17054
+      "transfers_in_event": 2711,
+      "transfers_out_event": 20616
     },
     "398": {
       "name": "Foden",
@@ -13255,8 +13255,8 @@
       "corners": 2,
       "fks": 2,
       "cost_change_event": -1,
-      "transfers_in_event": 264,
-      "transfers_out_event": 4215
+      "transfers_in_event": 294,
+      "transfers_out_event": 5017
     },
     "399": {
       "name": "Cherki",
@@ -13270,7 +13270,7 @@
       "pts": 60,
       "ppg": 4.6,
       "mins": 686,
-      "sel": 17.8,
+      "sel": 17.7,
       "xgi": 4.24,
       "xgi90": 0.56,
       "ep_next": 1.0,
@@ -13282,8 +13282,8 @@
       "corners": 1,
       "fks": 1,
       "cost_change_event": -1,
-      "transfers_in_event": 5665,
-      "transfers_out_event": 91043
+      "transfers_in_event": 6489,
+      "transfers_out_event": 107444
     },
     "400": {
       "name": "Doku",
@@ -13297,7 +13297,7 @@
       "pts": 44,
       "ppg": 3.7,
       "mins": 836,
-      "sel": 3.0,
+      "sel": 2.9,
       "xgi": 3.92,
       "xgi90": 0.42,
       "ep_next": 3.4,
@@ -13309,8 +13309,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 4281,
-      "transfers_out_event": 30347
+      "transfers_in_event": 5053,
+      "transfers_out_event": 37865
     },
     "402": {
       "name": "Rodrigo",
@@ -13391,7 +13391,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 7,
-      "transfers_out_event": 144
+      "transfers_out_event": 155
     },
     "407": {
       "name": "Echeverri",
@@ -13472,7 +13472,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 55
+      "transfers_out_event": 69
     },
     "410": {
       "name": "Monga",
@@ -13499,7 +13499,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 4
+      "transfers_out_event": 5
     },
     "411": {
       "name": "Haaland",
@@ -13513,7 +13513,7 @@
       "pts": 114,
       "ppg": 7.1,
       "mins": 1429,
-      "sel": 78.8,
+      "sel": 78.7,
       "xgi": 13.76,
       "xgi90": 0.87,
       "ep_next": 8.4,
@@ -13525,8 +13525,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 1,
-      "transfers_in_event": 68525,
-      "transfers_out_event": 25433
+      "transfers_in_event": 77816,
+      "transfers_out_event": 37194
     },
     "481": {
       "name": "Anderson",
@@ -13552,8 +13552,8 @@
       "corners": 4,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 7769,
-      "transfers_out_event": 9745
+      "transfers_in_event": 8838,
+      "transfers_out_event": 11829
     },
     "587": {
       "name": "Rulli",
@@ -13579,8 +13579,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 37,
-      "transfers_out_event": 57
+      "transfers_in_event": 43,
+      "transfers_out_event": 69
     },
     "616": {
       "name": "Bouaddi",
@@ -13606,8 +13606,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1472,
-      "transfers_out_event": 2703
+      "transfers_in_event": 1696,
+      "transfers_out_event": 3118
     },
     "621": {
       "name": "McAidoo",
@@ -13633,8 +13633,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 193,
-      "transfers_out_event": 341
+      "transfers_in_event": 216,
+      "transfers_out_event": 385
     },
     "622": {
       "name": "Braithwaite",
@@ -13660,8 +13660,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 328,
-      "transfers_out_event": 508
+      "transfers_in_event": 383,
+      "transfers_out_event": 573
     },
     "628": {
       "name": "Allan",
@@ -13687,8 +13687,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 47,
-      "transfers_out_event": 79
+      "transfers_in_event": 54,
+      "transfers_out_event": 92
     },
     "653": {
       "name": "Samba",
@@ -13714,8 +13714,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 79,
-      "transfers_out_event": 133
+      "transfers_in_event": 94,
+      "transfers_out_event": 148
     },
     "43": {
       "name": "Tielemans",
@@ -13741,8 +13741,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 504,
-      "transfers_out_event": 3178
+      "transfers_in_event": 621,
+      "transfers_out_event": 3647
     },
     "131": {
       "name": "Baleba",
@@ -13768,8 +13768,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 31,
-      "transfers_out_event": 426
+      "transfers_in_event": 36,
+      "transfers_out_event": 494
     },
     "162": {
       "name": "Andrey Santos",
@@ -13795,8 +13795,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 793,
-      "transfers_out_event": 1217
+      "transfers_in_event": 922,
+      "transfers_out_event": 1423
     },
     "325": {
       "name": "Darlow",
@@ -13822,8 +13822,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 34,
-      "transfers_out_event": 80
+      "transfers_in_event": 39,
+      "transfers_out_event": 90
     },
     "412": {
       "name": "Lammens",
@@ -13849,8 +13849,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 3101,
-      "transfers_out_event": 13753
+      "transfers_in_event": 4156,
+      "transfers_out_event": 16483
     },
     "413": {
       "name": "Bayindir",
@@ -13877,7 +13877,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 5
+      "transfers_out_event": 7
     },
     "414": {
       "name": "Heaton",
@@ -13903,8 +13903,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 275,
-      "transfers_out_event": 204
+      "transfers_in_event": 335,
+      "transfers_out_event": 248
     },
     "415": {
       "name": "Dorgu",
@@ -13930,8 +13930,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 335,
-      "transfers_out_event": 709
+      "transfers_in_event": 420,
+      "transfers_out_event": 817
     },
     "416": {
       "name": "De Ligt",
@@ -13957,8 +13957,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 54,
-      "transfers_out_event": 694
+      "transfers_in_event": 57,
+      "transfers_out_event": 802
     },
     "417": {
       "name": "Dalot",
@@ -13984,8 +13984,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1850,
-      "transfers_out_event": 2293
+      "transfers_in_event": 2537,
+      "transfers_out_event": 2750
     },
     "418": {
       "name": "Maguire",
@@ -14011,8 +14011,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 3497,
-      "transfers_out_event": 5837
+      "transfers_in_event": 4472,
+      "transfers_out_event": 7306
     },
     "419": {
       "name": "Martinez",
@@ -14038,8 +14038,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 28,
-      "transfers_out_event": 1626
+      "transfers_in_event": 31,
+      "transfers_out_event": 1875
     },
     "420": {
       "name": "Yoro",
@@ -14065,8 +14065,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 28,
-      "transfers_out_event": 1006
+      "transfers_in_event": 29,
+      "transfers_out_event": 1154
     },
     "421": {
       "name": "Heaven",
@@ -14092,8 +14092,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 205,
-      "transfers_out_event": 454
+      "transfers_in_event": 233,
+      "transfers_out_event": 525
     },
     "422": {
       "name": "Mazraoui",
@@ -14119,8 +14119,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 322,
-      "transfers_out_event": 529
+      "transfers_in_event": 387,
+      "transfers_out_event": 622
     },
     "423": {
       "name": "Shaw",
@@ -14146,8 +14146,8 @@
       "corners": 4,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2571,
-      "transfers_out_event": 4301
+      "transfers_in_event": 3423,
+      "transfers_out_event": 5600
     },
     "424": {
       "name": "Amass",
@@ -14173,8 +14173,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 230,
-      "transfers_out_event": 410
+      "transfers_in_event": 286,
+      "transfers_out_event": 498
     },
     "425": {
       "name": "Fredricson",
@@ -14201,7 +14201,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 6
+      "transfers_out_event": 7
     },
     "426": {
       "name": "B.Fernandes",
@@ -14215,7 +14215,7 @@
       "pts": 86,
       "ppg": 5.7,
       "mins": 1350,
-      "sel": 20.8,
+      "sel": 21.3,
       "xgi": 10.68,
       "xgi90": 0.71,
       "ep_next": 7.8,
@@ -14227,8 +14227,8 @@
       "corners": 1,
       "fks": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 98025,
-      "transfers_out_event": 27744
+      "transfers_in_event": 128660,
+      "transfers_out_event": 32381
     },
     "427": {
       "name": "Mbeumo",
@@ -14242,7 +14242,7 @@
       "pts": 62,
       "ppg": 3.9,
       "mins": 1246,
-      "sel": 11.1,
+      "sel": 11.0,
       "xgi": 9.29,
       "xgi90": 0.67,
       "ep_next": 3.0,
@@ -14254,8 +14254,8 @@
       "corners": 2,
       "fks": 2,
       "cost_change_event": -1,
-      "transfers_in_event": 9156,
-      "transfers_out_event": 59686
+      "transfers_in_event": 12427,
+      "transfers_out_event": 73718
     },
     "428": {
       "name": "Cunha",
@@ -14281,8 +14281,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 6624,
-      "transfers_out_event": 40524
+      "transfers_in_event": 9146,
+      "transfers_out_event": 47227
     },
     "429": {
       "name": "Rashford",
@@ -14308,8 +14308,8 @@
       "corners": null,
       "fks": 3,
       "cost_change_event": 0,
-      "transfers_in_event": 9798,
-      "transfers_out_event": 1125
+      "transfers_in_event": 12554,
+      "transfers_out_event": 1343
     },
     "430": {
       "name": "Mount",
@@ -14335,8 +14335,8 @@
       "corners": 3,
       "fks": 4,
       "cost_change_event": 0,
-      "transfers_in_event": 365,
-      "transfers_out_event": 605
+      "transfers_in_event": 435,
+      "transfers_out_event": 758
     },
     "431": {
       "name": "Amad",
@@ -14362,8 +14362,8 @@
       "corners": 5,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 178,
-      "transfers_out_event": 911
+      "transfers_in_event": 215,
+      "transfers_out_event": 1098
     },
     "432": {
       "name": "Mainoo",
@@ -14389,8 +14389,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 847,
-      "transfers_out_event": 1972
+      "transfers_in_event": 1004,
+      "transfers_out_event": 2245
     },
     "433": {
       "name": "Ugarte",
@@ -14416,8 +14416,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 11,
-      "transfers_out_event": 20
+      "transfers_in_event": 12,
+      "transfers_out_event": 33
     },
     "434": {
       "name": "J.Fletcher",
@@ -14443,8 +14443,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 18,
-      "transfers_out_event": 22
+      "transfers_in_event": 21,
+      "transfers_out_event": 24
     },
     "435": {
       "name": "Lacey",
@@ -14470,8 +14470,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 375,
-      "transfers_out_event": 400
+      "transfers_in_event": 437,
+      "transfers_out_event": 469
     },
     "436": {
       "name": "Collyer",
@@ -14524,8 +14524,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 114,
-      "transfers_out_event": 259
+      "transfers_in_event": 135,
+      "transfers_out_event": 307
     },
     "438": {
       "name": "Fletcher",
@@ -14551,8 +14551,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 180,
-      "transfers_out_event": 700
+      "transfers_in_event": 206,
+      "transfers_out_event": 802
     },
     "439": {
       "name": "\u0160e\u0161ko",
@@ -14578,8 +14578,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 86,
-      "transfers_out_event": 808
+      "transfers_in_event": 94,
+      "transfers_out_event": 897
     },
     "440": {
       "name": "Zirkzee",
@@ -14605,8 +14605,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 832,
-      "transfers_out_event": 1709
+      "transfers_in_event": 980,
+      "transfers_out_event": 2075
     },
     "441": {
       "name": "Obi",
@@ -14620,7 +14620,7 @@
       "pts": 0,
       "ppg": 0.0,
       "mins": 0,
-      "sel": 0.6,
+      "sel": 0.5,
       "xgi": 0.0,
       "xgi90": 0.0,
       "ep_next": 0.0,
@@ -14633,7 +14633,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 829
+      "transfers_out_event": 966
     },
     "683": {
       "name": "Armer",
@@ -14659,8 +14659,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 80,
-      "transfers_out_event": 20
+      "transfers_in_event": 95,
+      "transfers_out_event": 23
     },
     "684": {
       "name": "Munro",
@@ -14686,8 +14686,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 44,
-      "transfers_out_event": 4
+      "transfers_in_event": 62,
+      "transfers_out_event": 6
     },
     "405": {
       "name": "N.Gonzalez",
@@ -14713,8 +14713,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 184,
-      "transfers_out_event": 649
+      "transfers_in_event": 206,
+      "transfers_out_event": 737
     },
     "442": {
       "name": "Pope",
@@ -14740,8 +14740,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 297,
-      "transfers_out_event": 1300
+      "transfers_in_event": 337,
+      "transfers_out_event": 1553
     },
     "443": {
       "name": "Gillespie",
@@ -14767,8 +14767,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 22,
-      "transfers_out_event": 117
+      "transfers_in_event": 26,
+      "transfers_out_event": 133
     },
     "444": {
       "name": "Jaouen",
@@ -14794,8 +14794,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 40,
-      "transfers_out_event": 73
+      "transfers_in_event": 43,
+      "transfers_out_event": 84
     },
     "445": {
       "name": "Thiaw",
@@ -14821,8 +14821,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 5056,
-      "transfers_out_event": 13765
+      "transfers_in_event": 5585,
+      "transfers_out_event": 17213
     },
     "446": {
       "name": "Sch\u00e4r",
@@ -14848,8 +14848,8 @@
       "corners": null,
       "fks": 2,
       "cost_change_event": 0,
-      "transfers_in_event": 315,
-      "transfers_out_event": 592
+      "transfers_in_event": 366,
+      "transfers_out_event": 715
     },
     "447": {
       "name": "Botman",
@@ -14863,7 +14863,7 @@
       "pts": 29,
       "ppg": 2.9,
       "mins": 664,
-      "sel": 0.6,
+      "sel": 0.5,
       "xgi": 0.46,
       "xgi90": 0.06,
       "ep_next": 0.4,
@@ -14875,8 +14875,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 146,
-      "transfers_out_event": 3306
+      "transfers_in_event": 224,
+      "transfers_out_event": 3660
     },
     "448": {
       "name": "Burn",
@@ -14902,8 +14902,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 498,
-      "transfers_out_event": 7129
+      "transfers_in_event": 536,
+      "transfers_out_event": 8713
     },
     "449": {
       "name": "Hall",
@@ -14917,7 +14917,7 @@
       "pts": 78,
       "ppg": 4.9,
       "mins": 1439,
-      "sel": 17.7,
+      "sel": 17.6,
       "xgi": 2.28,
       "xgi90": 0.14,
       "ep_next": 6.2,
@@ -14929,8 +14929,8 @@
       "corners": 1,
       "fks": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 73293,
-      "transfers_out_event": 38980
+      "transfers_in_event": 85126,
+      "transfers_out_event": 53088
     },
     "450": {
       "name": "Livramento",
@@ -14957,7 +14957,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 19,
-      "transfers_out_event": 398
+      "transfers_out_event": 457
     },
     "451": {
       "name": "A.Murphy",
@@ -14984,7 +14984,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 53
+      "transfers_out_event": 61
     },
     "453": {
       "name": "Barnes",
@@ -15010,14 +15010,14 @@
       "corners": null,
       "fks": 3,
       "cost_change_event": 1,
-      "transfers_in_event": 294488,
-      "transfers_out_event": 59665
+      "transfers_in_event": 333219,
+      "transfers_out_event": 83063
     },
     "454": {
       "name": "Elanga",
       "team": "NEW",
       "pos": "MID",
-      "cost": 6.0,
+      "cost": 5.9,
       "status": "a",
       "news": "",
       "chance": 100,
@@ -15036,9 +15036,9 @@
       "pens_text": "",
       "corners": 2,
       "fks": null,
-      "cost_change_event": 0,
-      "transfers_in_event": 833,
-      "transfers_out_event": 5005
+      "cost_change_event": -1,
+      "transfers_in_event": 968,
+      "transfers_out_event": 6056
     },
     "456": {
       "name": "J.Ramsey",
@@ -15064,8 +15064,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 670,
-      "transfers_out_event": 386
+      "transfers_in_event": 808,
+      "transfers_out_event": 489
     },
     "457": {
       "name": "J.Murphy",
@@ -15091,8 +15091,8 @@
       "corners": 3,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 966,
-      "transfers_out_event": 1691
+      "transfers_in_event": 1161,
+      "transfers_out_event": 2278
     },
     "458": {
       "name": "Joelinton",
@@ -15118,8 +15118,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 569,
-      "transfers_out_event": 186
+      "transfers_in_event": 644,
+      "transfers_out_event": 233
     },
     "459": {
       "name": "L.Miley",
@@ -15145,8 +15145,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 179,
-      "transfers_out_event": 275
+      "transfers_in_event": 208,
+      "transfers_out_event": 336
     },
     "460": {
       "name": "Willock",
@@ -15172,8 +15172,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 263,
-      "transfers_out_event": 2563
+      "transfers_in_event": 307,
+      "transfers_out_event": 3154
     },
     "461": {
       "name": "Tour\u00e9",
@@ -15199,8 +15199,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 64,
-      "transfers_out_event": 223
+      "transfers_in_event": 74,
+      "transfers_out_event": 249
     },
     "462": {
       "name": "Steur",
@@ -15226,8 +15226,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 65,
-      "transfers_out_event": 206
+      "transfers_in_event": 80,
+      "transfers_out_event": 228
     },
     "463": {
       "name": "Woltemade",
@@ -15254,7 +15254,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 177
+      "transfers_out_event": 201
     },
     "464": {
       "name": "Wissa",
@@ -15280,8 +15280,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 133,
-      "transfers_out_event": 32159
+      "transfers_in_event": 138,
+      "transfers_out_event": 37144
     },
     "465": {
       "name": "Osula",
@@ -15307,8 +15307,8 @@
       "corners": null,
       "fks": 5,
       "cost_change_event": 0,
-      "transfers_in_event": 1133,
-      "transfers_out_event": 5155
+      "transfers_in_event": 1311,
+      "transfers_out_event": 6315
     },
     "466": {
       "name": "Neave",
@@ -15335,7 +15335,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 512
+      "transfers_out_event": 595
     },
     "559": {
       "name": "Bamba",
@@ -15361,8 +15361,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 117,
-      "transfers_out_event": 160
+      "transfers_in_event": 132,
+      "transfers_out_event": 182
     },
     "567": {
       "name": "Horn\u00ed\u010dek",
@@ -15388,8 +15388,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2198,
-      "transfers_out_event": 7250
+      "transfers_in_event": 2501,
+      "transfers_out_event": 9376
     },
     "593": {
       "name": "Dedi\u0107",
@@ -15415,8 +15415,8 @@
       "corners": null,
       "fks": 4,
       "cost_change_event": 0,
-      "transfers_in_event": 77,
-      "transfers_out_event": 5099
+      "transfers_in_event": 89,
+      "transfers_out_event": 6208
     },
     "609": {
       "name": "Shahar",
@@ -15443,7 +15443,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 182
+      "transfers_out_event": 199
     },
     "634": {
       "name": "Fernandez-Pardo",
@@ -15469,8 +15469,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 23607,
-      "transfers_out_event": 3640
+      "transfers_in_event": 27316,
+      "transfers_out_event": 4769
     },
     "659": {
       "name": "Miley",
@@ -15496,8 +15496,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 553,
-      "transfers_out_event": 612
+      "transfers_in_event": 634,
+      "transfers_out_event": 705
     },
     "663": {
       "name": "Pivas",
@@ -15523,8 +15523,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 61,
-      "transfers_out_event": 79
+      "transfers_in_event": 81,
+      "transfers_out_event": 103
     },
     "664": {
       "name": "Salia",
@@ -15550,8 +15550,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 702,
-      "transfers_out_event": 949
+      "transfers_in_event": 827,
+      "transfers_out_event": 1106
     },
     "665": {
       "name": "Mills",
@@ -15577,8 +15577,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 64,
-      "transfers_out_event": 50
+      "transfers_in_event": 75,
+      "transfers_out_event": 62
     },
     "666": {
       "name": "Thompson",
@@ -15604,8 +15604,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 50,
-      "transfers_out_event": 49
+      "transfers_in_event": 62,
+      "transfers_out_event": 59
     },
     "681": {
       "name": "Bernardinho C\u00e1",
@@ -15631,8 +15631,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 720,
-      "transfers_out_event": 194
+      "transfers_in_event": 862,
+      "transfers_out_event": 229
     },
     "167": {
       "name": "Delap",
@@ -15646,7 +15646,7 @@
       "pts": 55,
       "ppg": 3.9,
       "mins": 1060,
-      "sel": 2.1,
+      "sel": 2.3,
       "xgi": 5.77,
       "xgi90": 0.49,
       "ep_next": 4.8,
@@ -15658,8 +15658,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 52600,
-      "transfers_out_event": 7239
+      "transfers_in_event": 66161,
+      "transfers_out_event": 9133
     },
     "201": {
       "name": "Mu\u00f1oz",
@@ -15685,8 +15685,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2316,
-      "transfers_out_event": 8511
+      "transfers_in_event": 2870,
+      "transfers_out_event": 10816
     },
     "467": {
       "name": "Sels",
@@ -15712,8 +15712,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1243,
-      "transfers_out_event": 2860
+      "transfers_in_event": 1516,
+      "transfers_out_event": 3690
     },
     "468": {
       "name": "John",
@@ -15739,8 +15739,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 35,
-      "transfers_out_event": 81
+      "transfers_in_event": 46,
+      "transfers_out_event": 103
     },
     "469": {
       "name": "N.Williams",
@@ -15754,7 +15754,7 @@
       "pts": 46,
       "ppg": 2.9,
       "mins": 1308,
-      "sel": 4.2,
+      "sel": 4.1,
       "xgi": 2.47,
       "xgi90": 0.17,
       "ep_next": 2.2,
@@ -15766,8 +15766,8 @@
       "corners": 4,
       "fks": 3,
       "cost_change_event": 0,
-      "transfers_in_event": 1980,
-      "transfers_out_event": 17601
+      "transfers_in_event": 2378,
+      "transfers_out_event": 22126
     },
     "470": {
       "name": "Morato",
@@ -15820,8 +15820,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 901,
-      "transfers_out_event": 875
+      "transfers_in_event": 1027,
+      "transfers_out_event": 1085
     },
     "472": {
       "name": "Murillo",
@@ -15847,8 +15847,8 @@
       "corners": null,
       "fks": 2,
       "cost_change_event": 0,
-      "transfers_in_event": 2194,
-      "transfers_out_event": 9105
+      "transfers_in_event": 2661,
+      "transfers_out_event": 10525
     },
     "473": {
       "name": "Aina",
@@ -15874,8 +15874,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 948,
-      "transfers_out_event": 3322
+      "transfers_in_event": 1189,
+      "transfers_out_event": 4142
     },
     "474": {
       "name": "Jair Cunha",
@@ -15901,8 +15901,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 904,
-      "transfers_out_event": 1395
+      "transfers_in_event": 1091,
+      "transfers_out_event": 2014
     },
     "475": {
       "name": "Savona",
@@ -15928,8 +15928,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 23,
-      "transfers_out_event": 16
+      "transfers_in_event": 27,
+      "transfers_out_event": 19
     },
     "476": {
       "name": "O.Richards",
@@ -15955,8 +15955,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 229,
-      "transfers_out_event": 496
+      "transfers_in_event": 278,
+      "transfers_out_event": 612
     },
     "477": {
       "name": "Abbott",
@@ -15983,7 +15983,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 161
+      "transfers_out_event": 198
     },
     "478": {
       "name": "Netz",
@@ -16009,8 +16009,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 57,
-      "transfers_out_event": 27
+      "transfers_in_event": 66,
+      "transfers_out_event": 35
     },
     "479": {
       "name": "Bindon",
@@ -16037,7 +16037,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 124
+      "transfers_out_event": 148
     },
     "480": {
       "name": "Gibbs-White",
@@ -16051,7 +16051,7 @@
       "pts": 69,
       "ppg": 4.6,
       "mins": 1350,
-      "sel": 14.7,
+      "sel": 14.3,
       "xgi": 8.79,
       "xgi90": 0.58,
       "ep_next": 5.6,
@@ -16063,8 +16063,8 @@
       "corners": 2,
       "fks": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 21370,
-      "transfers_out_event": 135781
+      "transfers_in_event": 27925,
+      "transfers_out_event": 172465
     },
     "482": {
       "name": "Hudson-Odoi",
@@ -16090,8 +16090,8 @@
       "corners": null,
       "fks": 4,
       "cost_change_event": 0,
-      "transfers_in_event": 167,
-      "transfers_out_event": 254
+      "transfers_in_event": 194,
+      "transfers_out_event": 292
     },
     "483": {
       "name": "Ndoye",
@@ -16105,7 +16105,7 @@
       "pts": 52,
       "ppg": 3.5,
       "mins": 880,
-      "sel": 0.4,
+      "sel": 0.5,
       "xgi": 5.64,
       "xgi90": 0.58,
       "ep_next": 4.4,
@@ -16117,8 +16117,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 6703,
-      "transfers_out_event": 1346
+      "transfers_in_event": 8563,
+      "transfers_out_event": 1715
     },
     "484": {
       "name": "Hutchinson",
@@ -16145,7 +16145,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 25
+      "transfers_out_event": 28
     },
     "485": {
       "name": "Bakwa",
@@ -16198,8 +16198,8 @@
       "corners": 1,
       "fks": 5,
       "cost_change_event": 0,
-      "transfers_in_event": 26,
-      "transfers_out_event": 335
+      "transfers_in_event": 27,
+      "transfers_out_event": 378
     },
     "487": {
       "name": "Dominguez",
@@ -16226,7 +16226,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 6,
-      "transfers_out_event": 79
+      "transfers_out_event": 91
     },
     "488": {
       "name": "I.Sangar\u00e9",
@@ -16252,8 +16252,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1046,
-      "transfers_out_event": 592
+      "transfers_in_event": 1305,
+      "transfers_out_event": 777
     },
     "489": {
       "name": "Yates",
@@ -16279,8 +16279,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 3071,
-      "transfers_out_event": 3796
+      "transfers_in_event": 3739,
+      "transfers_out_event": 4426
     },
     "490": {
       "name": "Wood",
@@ -16306,8 +16306,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 37,
-      "transfers_out_event": 2733
+      "transfers_in_event": 43,
+      "transfers_out_event": 3090
     },
     "491": {
       "name": "Igor Jesus",
@@ -16333,8 +16333,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2651,
-      "transfers_out_event": 2302
+      "transfers_in_event": 3105,
+      "transfers_out_event": 2776
     },
     "493": {
       "name": "Kalimuendo",
@@ -16360,8 +16360,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 61,
-      "transfers_out_event": 85
+      "transfers_in_event": 66,
+      "transfers_out_event": 101
     },
     "558": {
       "name": "Schlager",
@@ -16387,8 +16387,8 @@
       "corners": 3,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1398,
-      "transfers_out_event": 901
+      "transfers_in_event": 1818,
+      "transfers_out_event": 1108
     },
     "581": {
       "name": "Diomande",
@@ -16414,8 +16414,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 625,
-      "transfers_out_event": 863
+      "transfers_in_event": 708,
+      "transfers_out_event": 1027
     },
     "590": {
       "name": "Benda",
@@ -16441,8 +16441,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 73,
-      "transfers_out_event": 100
+      "transfers_in_event": 91,
+      "transfers_out_event": 126
     },
     "679": {
       "name": "McDonnell",
@@ -16468,8 +16468,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 81,
-      "transfers_out_event": 31
+      "transfers_in_event": 91,
+      "transfers_out_event": 37
     },
     "112": {
       "name": "Van Hecke",
@@ -16483,7 +16483,7 @@
       "pts": 75,
       "ppg": 5.0,
       "mins": 1305,
-      "sel": 19.7,
+      "sel": 19.4,
       "xgi": 2.95,
       "xgi90": 0.21,
       "ep_next": 2.4,
@@ -16495,8 +16495,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 18618,
-      "transfers_out_event": 100827
+      "transfers_in_event": 23297,
+      "transfers_out_event": 129770
     },
     "147": {
       "name": "Tosin",
@@ -16522,8 +16522,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 10,
-      "transfers_out_event": 203
+      "transfers_in_event": 11,
+      "transfers_out_event": 241
     },
     "401": {
       "name": "Marmoush",
@@ -16537,7 +16537,7 @@
       "pts": 35,
       "ppg": 2.3,
       "mins": 862,
-      "sel": 1.6,
+      "sel": 1.5,
       "xgi": 1.73,
       "xgi90": 0.18,
       "ep_next": 2.0,
@@ -16549,8 +16549,8 @@
       "corners": 8,
       "fks": 4,
       "cost_change_event": 0,
-      "transfers_in_event": 1003,
-      "transfers_out_event": 8533
+      "transfers_in_event": 1174,
+      "transfers_out_event": 10132
     },
     "403": {
       "name": "S\u00e1vio",
@@ -16576,8 +16576,8 @@
       "corners": 2,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 37,
-      "transfers_out_event": 443
+      "transfers_in_event": 38,
+      "transfers_out_event": 517
     },
     "455": {
       "name": "Tonali",
@@ -16603,8 +16603,8 @@
       "corners": 9,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 1284,
-      "transfers_out_event": 6070
+      "transfers_in_event": 1448,
+      "transfers_out_event": 7190
     },
     "494": {
       "name": "Vicario",
@@ -16631,7 +16631,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 129
+      "transfers_out_event": 148
     },
     "495": {
       "name": "Austin",
@@ -16657,8 +16657,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 506,
-      "transfers_out_event": 1546
+      "transfers_in_event": 625,
+      "transfers_out_event": 1880
     },
     "496": {
       "name": "Kinsky",
@@ -16672,7 +16672,7 @@
       "pts": 61,
       "ppg": 3.8,
       "mins": 1440,
-      "sel": 16.4,
+      "sel": 16.2,
       "xgi": 0.0,
       "xgi90": 0.0,
       "ep_next": 2.8,
@@ -16684,8 +16684,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 19237,
-      "transfers_out_event": 39388
+      "transfers_in_event": 25122,
+      "transfers_out_event": 52072
     },
     "497": {
       "name": "Dubravka",
@@ -16699,7 +16699,7 @@
       "pts": 0,
       "ppg": 0.0,
       "mins": 0,
-      "sel": 13.0,
+      "sel": 13.1,
       "xgi": 0.0,
       "xgi90": 0.0,
       "ep_next": 0.0,
@@ -16711,8 +16711,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 26510,
-      "transfers_out_event": 30497
+      "transfers_in_event": 34271,
+      "transfers_out_event": 39736
     },
     "498": {
       "name": "Senesi",
@@ -16738,8 +16738,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 746,
-      "transfers_out_event": 5412
+      "transfers_in_event": 854,
+      "transfers_out_event": 6312
     },
     "499": {
       "name": "Pedro Porro",
@@ -16765,8 +16765,8 @@
       "corners": 1,
       "fks": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 5704,
-      "transfers_out_event": 13048
+      "transfers_in_event": 7065,
+      "transfers_out_event": 16000
     },
     "500": {
       "name": "Romero",
@@ -16793,7 +16793,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 29
+      "transfers_out_event": 30
     },
     "502": {
       "name": "Robertson",
@@ -16819,8 +16819,8 @@
       "corners": 7,
       "fks": 7,
       "cost_change_event": 0,
-      "transfers_in_event": 12034,
-      "transfers_out_event": 10785
+      "transfers_in_event": 14690,
+      "transfers_out_event": 13768
     },
     "503": {
       "name": "Van de Ven",
@@ -16846,8 +16846,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 6021,
-      "transfers_out_event": 9195
+      "transfers_in_event": 7170,
+      "transfers_out_event": 11160
     },
     "505": {
       "name": "Spence",
@@ -16874,7 +16874,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 99
+      "transfers_out_event": 110
     },
     "506": {
       "name": "Udogie",
@@ -16900,8 +16900,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 260,
-      "transfers_out_event": 476
+      "transfers_in_event": 271,
+      "transfers_out_event": 581
     },
     "507": {
       "name": "Phillips",
@@ -16954,8 +16954,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 1382,
-      "transfers_out_event": 2108
+      "transfers_in_event": 2404,
+      "transfers_out_event": 2570
     },
     "509": {
       "name": "Byfield",
@@ -16981,8 +16981,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 79,
-      "transfers_out_event": 118
+      "transfers_in_event": 99,
+      "transfers_out_event": 138
     },
     "510": {
       "name": "Rowswell",
@@ -17008,8 +17008,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 262,
-      "transfers_out_event": 176
+      "transfers_in_event": 331,
+      "transfers_out_event": 232
     },
     "511": {
       "name": "Souza",
@@ -17036,7 +17036,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 180
+      "transfers_out_event": 215
     },
     "512": {
       "name": "Kudus",
@@ -17062,8 +17062,8 @@
       "corners": 6,
       "fks": 6,
       "cost_change_event": -1,
-      "transfers_in_event": 3390,
-      "transfers_out_event": 15888
+      "transfers_in_event": 4227,
+      "transfers_out_event": 20317
     },
     "513": {
       "name": "Xavi",
@@ -17089,8 +17089,8 @@
       "corners": null,
       "fks": 2,
       "cost_change_event": 0,
-      "transfers_in_event": 40,
-      "transfers_out_event": 35
+      "transfers_in_event": 41,
+      "transfers_out_event": 37
     },
     "514": {
       "name": "Tel",
@@ -17116,8 +17116,8 @@
       "corners": 3,
       "fks": 3,
       "cost_change_event": 0,
-      "transfers_in_event": 416,
-      "transfers_out_event": 573
+      "transfers_in_event": 493,
+      "transfers_out_event": 682
     },
     "515": {
       "name": "Maddison",
@@ -17131,7 +17131,7 @@
       "pts": 45,
       "ppg": 4.1,
       "mins": 565,
-      "sel": 1.4,
+      "sel": 1.5,
       "xgi": 3.05,
       "xgi90": 0.49,
       "ep_next": 5.8,
@@ -17143,8 +17143,8 @@
       "corners": 5,
       "fks": 5,
       "cost_change_event": 0,
-      "transfers_in_event": 16296,
-      "transfers_out_event": 6093
+      "transfers_in_event": 19467,
+      "transfers_out_event": 7469
     },
     "516": {
       "name": "Bentancur",
@@ -17170,8 +17170,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 58,
-      "transfers_out_event": 181
+      "transfers_in_event": 68,
+      "transfers_out_event": 201
     },
     "517": {
       "name": "Odobert",
@@ -17197,7 +17197,7 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 21,
+      "transfers_in_event": 22,
       "transfers_out_event": 8
     },
     "518": {
@@ -17225,7 +17225,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 44
+      "transfers_out_event": 55
     },
     "519": {
       "name": "Gallagher",
@@ -17239,7 +17239,7 @@
       "pts": 20,
       "ppg": 1.8,
       "mins": 470,
-      "sel": 0.2,
+      "sel": 0.1,
       "xgi": 1.76,
       "xgi90": 0.33,
       "ep_next": 0.4,
@@ -17251,8 +17251,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 98,
-      "transfers_out_event": 387
+      "transfers_in_event": 108,
+      "transfers_out_event": 443
     },
     "520": {
       "name": "Bergvall",
@@ -17278,8 +17278,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 50,
-      "transfers_out_event": 122
+      "transfers_in_event": 62,
+      "transfers_out_event": 144
     },
     "521": {
       "name": "Kulusevski",
@@ -17305,8 +17305,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 133,
-      "transfers_out_event": 327
+      "transfers_in_event": 169,
+      "transfers_out_event": 383
     },
     "522": {
       "name": "Gray",
@@ -17332,8 +17332,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 248,
-      "transfers_out_event": 834
+      "transfers_in_event": 307,
+      "transfers_out_event": 968
     },
     "523": {
       "name": "Moore",
@@ -17360,7 +17360,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 35
+      "transfers_out_event": 42
     },
     "524": {
       "name": "Olusesi",
@@ -17386,8 +17386,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 233,
-      "transfers_out_event": 1556
+      "transfers_in_event": 283,
+      "transfers_out_event": 1832
     },
     "525": {
       "name": "Fernandes",
@@ -17413,8 +17413,8 @@
       "corners": 4,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 292,
-      "transfers_out_event": 1864
+      "transfers_in_event": 338,
+      "transfers_out_event": 2190
     },
     "526": {
       "name": "Solanke",
@@ -17440,8 +17440,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 4053,
-      "transfers_out_event": 6316
+      "transfers_in_event": 5053,
+      "transfers_out_event": 7830
     },
     "527": {
       "name": "Richarlison",
@@ -17468,7 +17468,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 224
+      "transfers_out_event": 258
     },
     "528": {
       "name": "Scarlett",
@@ -17482,7 +17482,7 @@
       "pts": 0,
       "ppg": 0.0,
       "mins": 0,
-      "sel": 0.7,
+      "sel": 0.6,
       "xgi": 0.0,
       "xgi90": 0.0,
       "ep_next": 0.0,
@@ -17495,7 +17495,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 1175
+      "transfers_out_event": 1381
     },
     "578": {
       "name": "Mudryk",
@@ -17521,7 +17521,7 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 10,
+      "transfers_in_event": 11,
       "transfers_out_event": 38
     },
     "601": {
@@ -17548,8 +17548,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1766,
-      "transfers_out_event": 9219
+      "transfers_in_event": 2485,
+      "transfers_out_event": 10076
     },
     "671": {
       "name": "Gunter",
@@ -17575,8 +17575,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 101,
-      "transfers_out_event": 124
+      "transfers_in_event": 131,
+      "transfers_out_event": 147
     },
     "501": {
       "name": "Danso",
@@ -17602,8 +17602,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1921,
-      "transfers_out_event": 329
+      "transfers_in_event": 2395,
+      "transfers_out_event": 427
     },
     "529": {
       "name": "Roefs",
@@ -17629,8 +17629,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 3925,
-      "transfers_out_event": 7094
+      "transfers_in_event": 5350,
+      "transfers_out_event": 8885
     },
     "530": {
       "name": "Patterson",
@@ -17657,7 +17657,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 165
+      "transfers_out_event": 186
     },
     "531": {
       "name": "Ellborg",
@@ -17683,8 +17683,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 99,
-      "transfers_out_event": 145
+      "transfers_in_event": 141,
+      "transfers_out_event": 178
     },
     "532": {
       "name": "Ballard",
@@ -17710,8 +17710,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 34,
-      "transfers_out_event": 1349
+      "transfers_in_event": 44,
+      "transfers_out_event": 1668
     },
     "533": {
       "name": "Mukiele",
@@ -17737,8 +17737,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 6349,
-      "transfers_out_event": 3543
+      "transfers_in_event": 7988,
+      "transfers_out_event": 4526
     },
     "534": {
       "name": "Hume",
@@ -17752,7 +17752,7 @@
       "pts": 62,
       "ppg": 4.1,
       "mins": 1180,
-      "sel": 2.8,
+      "sel": 3.1,
       "xgi": 3.61,
       "xgi90": 0.27,
       "ep_next": 6.0,
@@ -17764,8 +17764,8 @@
       "corners": 3,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 57503,
-      "transfers_out_event": 4926
+      "transfers_in_event": 82138,
+      "transfers_out_event": 6760
     },
     "535": {
       "name": "Alderete",
@@ -17791,8 +17791,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 18,
-      "transfers_out_event": 300
+      "transfers_in_event": 25,
+      "transfers_out_event": 382
     },
     "536": {
       "name": "Reinildo",
@@ -17818,8 +17818,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 445,
-      "transfers_out_event": 598
+      "transfers_in_event": 538,
+      "transfers_out_event": 764
     },
     "537": {
       "name": "Seelt",
@@ -17873,7 +17873,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 38
+      "transfers_out_event": 50
     },
     "539": {
       "name": "O'Nien",
@@ -17887,7 +17887,7 @@
       "pts": 49,
       "ppg": 4.5,
       "mins": 907,
-      "sel": 3.0,
+      "sel": 3.1,
       "xgi": 1.64,
       "xgi90": 0.16,
       "ep_next": 4.6,
@@ -17899,8 +17899,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 11801,
-      "transfers_out_event": 7540
+      "transfers_in_event": 14619,
+      "transfers_out_event": 9500
     },
     "540": {
       "name": "Masuaku",
@@ -17927,7 +17927,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 163
+      "transfers_out_event": 182
     },
     "541": {
       "name": "Meunier",
@@ -17953,8 +17953,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 148,
-      "transfers_out_event": 237
+      "transfers_in_event": 191,
+      "transfers_out_event": 303
     },
     "542": {
       "name": "E.Le F\u00e9e",
@@ -17980,8 +17980,8 @@
       "corners": 1,
       "fks": 3,
       "cost_change_event": 0,
-      "transfers_in_event": 137,
-      "transfers_out_event": 8555
+      "transfers_in_event": 164,
+      "transfers_out_event": 10386
     },
     "543": {
       "name": "Diarra",
@@ -18007,8 +18007,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 298,
-      "transfers_out_event": 60
+      "transfers_in_event": 416,
+      "transfers_out_event": 76
     },
     "544": {
       "name": "Xhaka",
@@ -18034,8 +18034,8 @@
       "corners": 2,
       "fks": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 13,
-      "transfers_out_event": 4392
+      "transfers_in_event": 20,
+      "transfers_out_event": 5027
     },
     "545": {
       "name": "Sadiki",
@@ -18061,8 +18061,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": -1,
-      "transfers_in_event": 1223,
-      "transfers_out_event": 865
+      "transfers_in_event": 1657,
+      "transfers_out_event": 1017
     },
     "546": {
       "name": "Adingra",
@@ -18089,7 +18089,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 17
+      "transfers_out_event": 20
     },
     "547": {
       "name": "Mundle",
@@ -18115,8 +18115,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 4,
-      "transfers_out_event": 7
+      "transfers_in_event": 5,
+      "transfers_out_event": 10
     },
     "548": {
       "name": "Rigg",
@@ -18142,8 +18142,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 23,
-      "transfers_out_event": 225
+      "transfers_in_event": 26,
+      "transfers_out_event": 256
     },
     "549": {
       "name": "Talbi",
@@ -18170,7 +18170,7 @@
       "fks": null,
       "cost_change_event": 0,
       "transfers_in_event": 7,
-      "transfers_out_event": 412
+      "transfers_out_event": 477
     },
     "550": {
       "name": "Jocelin.T",
@@ -18196,8 +18196,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 26,
-      "transfers_out_event": 11
+      "transfers_in_event": 31,
+      "transfers_out_event": 16
     },
     "551": {
       "name": "N.Angulo",
@@ -18223,8 +18223,8 @@
       "corners": null,
       "fks": 2,
       "cost_change_event": 0,
-      "transfers_in_event": 502,
-      "transfers_out_event": 273
+      "transfers_in_event": 718,
+      "transfers_out_event": 341
     },
     "552": {
       "name": "Brobbey",
@@ -18250,8 +18250,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 1424,
-      "transfers_out_event": 11882
+      "transfers_in_event": 1448,
+      "transfers_out_event": 14269
     },
     "553": {
       "name": "Isidor",
@@ -18277,8 +18277,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 495,
-      "transfers_out_event": 3783
+      "transfers_in_event": 673,
+      "transfers_out_event": 4451
     },
     "612": {
       "name": "Methalie",
@@ -18304,8 +18304,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 42,
-      "transfers_out_event": 41
+      "transfers_in_event": 61,
+      "transfers_out_event": 51
     },
     "613": {
       "name": "Ahoka",
@@ -18331,8 +18331,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 4992,
-      "transfers_out_event": 1562
+      "transfers_in_event": 6671,
+      "transfers_out_event": 1932
     },
     "646": {
       "name": "Fofana",
@@ -18358,8 +18358,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 77,
-      "transfers_out_event": 104
+      "transfers_in_event": 88,
+      "transfers_out_event": 120
     },
     "651": {
       "name": "J.Angulo",
@@ -18385,8 +18385,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 2761,
-      "transfers_out_event": 2169
+      "transfers_in_event": 3386,
+      "transfers_out_event": 2561
     },
     "668": {
       "name": "Tutierov",
@@ -18412,8 +18412,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 169,
-      "transfers_out_event": 29
+      "transfers_in_event": 232,
+      "transfers_out_event": 43
     },
     "673": {
       "name": "Browne",
@@ -18439,8 +18439,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 44,
-      "transfers_out_event": 90
+      "transfers_in_event": 54,
+      "transfers_out_event": 100
     },
     "675": {
       "name": "Proctor",
@@ -18466,8 +18466,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 94,
-      "transfers_out_event": 37
+      "transfers_in_event": 114,
+      "transfers_out_event": 43
     },
     "677": {
       "name": "Jones",
@@ -18493,8 +18493,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 211,
-      "transfers_out_event": 47
+      "transfers_in_event": 267,
+      "transfers_out_event": 60
     },
     "685": {
       "name": "Whittaker",
@@ -18520,8 +18520,8 @@
       "corners": null,
       "fks": null,
       "cost_change_event": 0,
-      "transfers_in_event": 132,
-      "transfers_out_event": 12
+      "transfers_in_event": 171,
+      "transfers_out_event": 17
     }
   }
 }

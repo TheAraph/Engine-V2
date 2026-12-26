@@ -23,7 +23,7 @@
           "pos": "MID",
           "cost": 5.2,
           "league_own": 0.0,
-          "global_own": 1.5
+          "global_own": 1.4
         },
         {
           "name": "Rice",
@@ -37,21 +37,21 @@
           "pos": "FWD",
           "cost": 5.7,
           "league_own": 3.6,
-          "global_own": 11.5
+          "global_own": 11.7
         },
         {
           "name": "Davis",
           "pos": "DEF",
           "cost": 3.9,
           "league_own": 10.7,
-          "global_own": 4.9
+          "global_own": 4.8
         },
         {
           "name": "Van Hecke",
           "pos": "DEF",
           "cost": 5.2,
           "league_own": 17.9,
-          "global_own": 19.7
+          "global_own": 19.4
         },
         {
           "name": "Palmer",
@@ -65,7 +65,7 @@
           "pos": "GKP",
           "cost": 4.5,
           "league_own": 28.6,
-          "global_own": 16.4
+          "global_own": 16.2
         }
       ],
       "exposure": [
@@ -74,21 +74,21 @@
           "pos": "MID",
           "cost": 8.1,
           "league_own": 78.6,
-          "global_own": 37.3
+          "global_own": 37.2
         },
         {
           "name": "Tavernier",
           "pos": "MID",
           "cost": 6.8,
           "league_own": 60.7,
-          "global_own": 33.3
+          "global_own": 31.8
         },
         {
           "name": "N.Jackson",
           "pos": "FWD",
           "cost": 7.0,
           "league_own": 60.7,
-          "global_own": 29.8
+          "global_own": 29.2
         }
       ],
       "captains": [
@@ -133,7 +133,7 @@
           "pos": "MID",
           "cost": 5.2,
           "league_own": 0.0,
-          "global_own": 1.5
+          "global_own": 1.4
         },
         {
           "name": "Rice",
@@ -147,14 +147,14 @@
           "pos": "FWD",
           "cost": 5.7,
           "league_own": 0.0,
-          "global_own": 11.5
+          "global_own": 11.7
         },
         {
           "name": "Davis",
           "pos": "DEF",
           "cost": 3.9,
           "league_own": 12.5,
-          "global_own": 4.9
+          "global_own": 4.8
         },
         {
           "name": "Palmer",
@@ -170,35 +170,35 @@
           "pos": "MID",
           "cost": 8.1,
           "league_own": 75.0,
-          "global_own": 37.3
+          "global_own": 37.2
         },
         {
           "name": "N.Jackson",
           "pos": "FWD",
           "cost": 7.0,
           "league_own": 75.0,
-          "global_own": 29.8
+          "global_own": 29.2
         },
         {
           "name": "Calvert-Lewin",
           "pos": "FWD",
           "cost": 6.5,
           "league_own": 62.5,
-          "global_own": 29.5
+          "global_own": 29.9
         },
         {
           "name": "Gibbs-White",
           "pos": "MID",
           "cost": 8.0,
           "league_own": 50.0,
-          "global_own": 14.7
+          "global_own": 14.3
         },
         {
           "name": "Muharemovi\u0107",
           "pos": "DEF",
           "cost": 5.5,
           "league_own": 50.0,
-          "global_own": 15.6
+          "global_own": 15.7
         }
       ],
       "captains": [
