@@ -7,7 +7,7 @@
     {
       "league": "Classics League",
       "id": 37785,
-      "my_rank": 23,
+      "my_rank": 22,
       "rivals_sampled": 28,
       "gw": 16,
       "edges": [
@@ -30,14 +30,14 @@
           "pos": "MID",
           "cost": 7.4,
           "league_own": 3.6,
-          "global_own": 11.5
+          "global_own": 11.4
         },
         {
           "name": "Barry",
           "pos": "FWD",
           "cost": 5.7,
           "league_own": 3.6,
-          "global_own": 11.3
+          "global_own": 10.7
         },
         {
           "name": "Davis",
@@ -51,14 +51,14 @@
           "pos": "DEF",
           "cost": 5.1,
           "league_own": 17.9,
-          "global_own": 19.4
+          "global_own": 19.3
         },
         {
           "name": "Palmer",
           "pos": "MID",
           "cost": 9.5,
           "league_own": 17.9,
-          "global_own": 16.6
+          "global_own": 16.8
         },
         {
           "name": "Kinsky",
@@ -74,14 +74,14 @@
           "pos": "MID",
           "cost": 8.1,
           "league_own": 78.6,
-          "global_own": 37.1
+          "global_own": 36.4
         },
         {
           "name": "Tavernier",
           "pos": "MID",
           "cost": 6.7,
           "league_own": 60.7,
-          "global_own": 30.8
+          "global_own": 30.1
         },
         {
           "name": "N.Jackson",
@@ -117,7 +117,7 @@
     {
       "league": "Kazinata",
       "id": 978874,
-      "my_rank": 8,
+      "my_rank": 7,
       "rivals_sampled": 8,
       "gw": 16,
       "edges": [
@@ -140,14 +140,14 @@
           "pos": "MID",
           "cost": 7.4,
           "league_own": 0.0,
-          "global_own": 11.5
+          "global_own": 11.4
         },
         {
           "name": "Barry",
           "pos": "FWD",
           "cost": 5.7,
           "league_own": 0.0,
-          "global_own": 11.3
+          "global_own": 10.7
         },
         {
           "name": "Davis",
@@ -161,7 +161,7 @@
           "pos": "MID",
           "cost": 9.5,
           "league_own": 12.5,
-          "global_own": 16.6
+          "global_own": 16.8
         }
       ],
       "exposure": [
@@ -170,7 +170,7 @@
           "pos": "MID",
           "cost": 8.1,
           "league_own": 75.0,
-          "global_own": 37.1
+          "global_own": 36.4
         },
         {
           "name": "N.Jackson",
@@ -184,21 +184,21 @@
           "pos": "FWD",
           "cost": 6.5,
           "league_own": 62.5,
-          "global_own": 30.8
+          "global_own": 30.3
         },
         {
           "name": "Muharemovi\u0107",
           "pos": "DEF",
           "cost": 5.5,
           "league_own": 50.0,
-          "global_own": 16.1
+          "global_own": 16.2
         },
         {
           "name": "Gibbs-White",
           "pos": "MID",
-          "cost": 8.0,
+          "cost": 7.9,
           "league_own": 50.0,
-          "global_own": 14.1
+          "global_own": 13.6
         }
       ],
       "captains": [
