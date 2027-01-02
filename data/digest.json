@@ -1,64 +1,321 @@
 {
-  "generated_at": "2027-01-01T15:14:08.638519+00:00",
-  "next_gw": 19,
-  "deadline": "2027-01-01T18:30:00Z",
+  "generated_at": "2027-01-02T07:20:40.015322+00:00",
+  "next_gw": 20,
+  "deadline": "2027-01-05T18:00:00Z",
   "is_first_run": false,
   "totals": {
     "players": 695,
-    "flagged": 212,
-    "managers": 11521667
+    "flagged": 218,
+    "managers": 11527029
   },
   "changes": {
-    "new_injuries": [],
-    "worsened": [
+    "new_injuries": [
       {
-        "name": "Virgil",
+        "name": "Branthwaite",
+        "team": "EVE",
+        "pos": "DEF",
+        "cost": 5.5,
+        "sel": 2.2,
+        "news": "Knee injury - 75% chance of playing",
+        "chance": 75
+      },
+      {
+        "name": "Mykolenko",
+        "team": "EVE",
+        "pos": "DEF",
+        "cost": 4.4,
+        "sel": 1.8,
+        "news": "Suspended until 16 Jan",
+        "chance": 0
+      },
+      {
+        "name": "Kerkez",
         "team": "LIV",
         "pos": "DEF",
-        "cost": 6.3,
-        "sel": 10.3,
-        "news": "Knee injury - 25% chance of playing",
-        "chance": 25,
-        "from": 50,
-        "to": 25
-      }
-    ],
-    "recovered": [
+        "cost": 5.2,
+        "sel": 1.6,
+        "news": "Illness - 75% chance of playing",
+        "chance": 75
+      },
       {
-        "name": "Coyle",
-        "team": "HUL",
-        "pos": "DEF",
-        "cost": 4.0,
-        "sel": 0.5,
-        "news": "",
-        "chance": 100
+        "name": "Armstrong",
+        "team": "EVE",
+        "pos": "MID",
+        "cost": 5.0,
+        "sel": 0.2,
+        "news": "Suspended until 16 Jan",
+        "chance": 0
+      },
+      {
+        "name": "Hackney",
+        "team": "EVE",
+        "pos": "MID",
+        "cost": 5.2,
+        "sel": 0.1,
+        "news": "Achilles injury - 75% chance of playing",
+        "chance": 75
+      },
+      {
+        "name": "Adli",
+        "team": "BOU",
+        "pos": "MID",
+        "cost": 4.8,
+        "sel": 0.0,
+        "news": "Illness - 75% chance of playing",
+        "chance": 75
       }
     ],
-    "price_rises": [],
-    "price_falls": [],
-    "form_risers": [],
-    "ownership_surges": [
+    "worsened": [
+      {
+        "name": "Luki\u0107",
+        "team": "IPS",
+        "pos": "MID",
+        "cost": 4.9,
+        "sel": 0.1,
+        "news": "Hamstring injury - 50% chance of playing",
+        "chance": 50,
+        "from": 75,
+        "to": 50
+      },
+      {
+        "name": "Tzimas",
+        "team": "BHA",
+        "pos": "FWD",
+        "cost": 5.4,
+        "sel": 0.0,
+        "news": "Lack of match fitness - Expected back 5 Jan",
+        "chance": 0,
+        "from": 50,
+        "to": 0
+      },
+      {
+        "name": "Diarra",
+        "team": "SUN",
+        "pos": "MID",
+        "cost": 5.3,
+        "sel": 0.0,
+        "news": "Unspecified injury - Unknown return date",
+        "chance": 0,
+        "from": 50,
+        "to": 0
+      }
+    ],
+    "recovered": [],
+    "price_rises": [
       {
         "name": "Jo\u00e3o Pedro",
         "team": "CHE",
         "pos": "FWD",
-        "cost": 7.8,
-        "sel": 40.4,
+        "cost": 7.9,
+        "sel": 41.4,
         "news": "",
         "chance": 100,
-        "sel_from": 39.2,
-        "sel_to": 40.4
+        "from": 7.8,
+        "to": 7.9
       },
       {
         "name": "Wirtz",
         "team": "LIV",
         "pos": "MID",
-        "cost": 8.1,
-        "sel": 39.1,
+        "cost": 8.2,
+        "sel": 39.2,
         "news": "",
         "chance": 100,
-        "sel_from": 37.9,
-        "sel_to": 39.1
+        "from": 8.1,
+        "to": 8.2
+      },
+      {
+        "name": "Delap",
+        "team": "NFO",
+        "pos": "FWD",
+        "cost": 5.4,
+        "sel": 2.9,
+        "news": "",
+        "chance": 100,
+        "from": 5.3,
+        "to": 5.4
+      }
+    ],
+    "price_falls": [
+      {
+        "name": "Tavernier",
+        "team": "BOU",
+        "pos": "MID",
+        "cost": 6.5,
+        "sel": 21.6,
+        "news": "",
+        "chance": null,
+        "from": 6.6,
+        "to": 6.5
+      },
+      {
+        "name": "Evanilson",
+        "team": "BOU",
+        "pos": "FWD",
+        "cost": 6.4,
+        "sel": 15.8,
+        "news": "",
+        "chance": null,
+        "from": 6.5,
+        "to": 6.4
+      },
+      {
+        "name": "Hill",
+        "team": "BOU",
+        "pos": "DEF",
+        "cost": 5.9,
+        "sel": 10.4,
+        "news": "Head injury - 75% chance of playing",
+        "chance": 75,
+        "from": 6.0,
+        "to": 5.9
+      },
+      {
+        "name": "Belloumi",
+        "team": "HUL",
+        "pos": "MID",
+        "cost": 4.9,
+        "sel": 5.7,
+        "news": "",
+        "chance": 100,
+        "from": 5.0,
+        "to": 4.9
+      },
+      {
+        "name": "Dewsbury-Hall",
+        "team": "EVE",
+        "pos": "MID",
+        "cost": 6.5,
+        "sel": 4.9,
+        "news": "",
+        "chance": null,
+        "from": 6.6,
+        "to": 6.5
+      },
+      {
+        "name": "Ndiaye",
+        "team": "MCI",
+        "pos": "MID",
+        "cost": 5.5,
+        "sel": 3.7,
+        "news": "",
+        "chance": null,
+        "from": 5.6,
+        "to": 5.5
+      },
+      {
+        "name": "Mu\u00f1oz",
+        "team": "NFO",
+        "pos": "DEF",
+        "cost": 5.1,
+        "sel": 3.2,
+        "news": "Knee injury - 75% chance of playing",
+        "chance": 75,
+        "from": 5.2,
+        "to": 5.1
+      },
+      {
+        "name": "Ayari",
+        "team": "BHA",
+        "pos": "MID",
+        "cost": 5.1,
+        "sel": 1.3,
+        "news": "",
+        "chance": 100,
+        "from": 5.2,
+        "to": 5.1
+      },
+      {
+        "name": "Grimes",
+        "team": "COV",
+        "pos": "MID",
+        "cost": 4.6,
+        "sel": 0.1,
+        "news": "",
+        "chance": null,
+        "from": 4.7,
+        "to": 4.6
+      },
+      {
+        "name": "J.Cuenca",
+        "team": "FUL",
+        "pos": "DEF",
+        "cost": 4.3,
+        "sel": 0.0,
+        "news": "",
+        "chance": null,
+        "from": 4.4,
+        "to": 4.3
+      },
+      {
+        "name": "Samba",
+        "team": "MCI",
+        "pos": "MID",
+        "cost": 4.3,
+        "sel": 0.0,
+        "news": "",
+        "chance": null,
+        "from": 4.4,
+        "to": 4.3
+      },
+      {
+        "name": "Fofana",
+        "team": "SUN",
+        "pos": "MID",
+        "cost": 5.2,
+        "sel": 0.0,
+        "news": "",
+        "chance": null,
+        "from": 5.3,
+        "to": 5.2
+      }
+    ],
+    "form_risers": [
+      {
+        "name": "Calvert-Lewin",
+        "team": "LEE",
+        "pos": "FWD",
+        "cost": 6.6,
+        "sel": 33.5,
+        "news": "",
+        "chance": 100,
+        "form_from": 6.0,
+        "form_to": 7.7
+      },
+      {
+        "name": "Longstaff",
+        "team": "LEE",
+        "pos": "MID",
+        "cost": 4.8,
+        "sel": 0.4,
+        "news": "",
+        "chance": null,
+        "form_from": 3.5,
+        "form_to": 5.0
+      }
+    ],
+    "ownership_surges": [
+      {
+        "name": "Jo\u00e3o Pedro",
+        "team": "CHE",
+        "pos": "FWD",
+        "cost": 7.9,
+        "sel": 41.4,
+        "news": "",
+        "chance": 100,
+        "sel_from": 40.4,
+        "sel_to": 41.4
+      },
+      {
+        "name": "Barnes",
+        "team": "NEW",
+        "pos": "MID",
+        "cost": 6.8,
+        "sel": 31.4,
+        "news": "",
+        "chance": null,
+        "sel_from": 30.4,
+        "sel_to": 31.4
       }
     ]
   },
@@ -68,7 +325,7 @@
       "team": "TOT",
       "pos": "GKP",
       "cost": 3.8,
-      "sel": 12.1,
+      "sel": 11.9,
       "news": "Knee injury - Expected back 3 Jan",
       "chance": 0,
       "status": "injured"
@@ -77,8 +334,8 @@
       "name": "Hill",
       "team": "BOU",
       "pos": "DEF",
-      "cost": 6.0,
-      "sel": 10.5,
+      "cost": 5.9,
+      "sel": 10.4,
       "news": "Head injury - 75% chance of playing",
       "chance": 75,
       "status": "doubtful"
@@ -88,7 +345,7 @@
       "team": "LIV",
       "pos": "DEF",
       "cost": 6.3,
-      "sel": 10.3,
+      "sel": 10.2,
       "news": "Knee injury - 25% chance of playing",
       "chance": 25,
       "status": "doubtful"
@@ -109,16 +366,16 @@
       "pos": "MID",
       "cost": 9.4,
       "sel": 4.4,
-      "news": "Thigh injury - Expected back 2 Jan",
-      "chance": 0,
-      "status": "injured"
+      "news": "Thigh injury - 50% chance of playing",
+      "chance": 50,
+      "status": "doubtful"
     },
     {
       "name": "Cunha",
       "team": "MUN",
       "pos": "MID",
       "cost": 7.6,
-      "sel": 4.2,
+      "sel": 4.1,
       "news": "Unspecified injury - 50% chance of playing",
       "chance": 50,
       "status": "doubtful"
@@ -137,7 +394,7 @@
       "name": "Mu\u00f1oz",
       "team": "NFO",
       "pos": "DEF",
-      "cost": 5.2,
+      "cost": 5.1,
       "sel": 3.2,
       "news": "Knee injury - 75% chance of playing",
       "chance": 75,
@@ -164,6 +421,16 @@
       "status": "injured"
     },
     {
+      "name": "Branthwaite",
+      "team": "EVE",
+      "pos": "DEF",
+      "cost": 5.5,
+      "sel": 2.2,
+      "news": "Knee injury - 75% chance of playing",
+      "chance": 75,
+      "status": "doubtful"
+    },
+    {
       "name": "Watkins",
       "team": "AVL",
       "pos": "FWD",
@@ -174,11 +441,21 @@
       "status": "unavailable"
     },
     {
+      "name": "Mykolenko",
+      "team": "EVE",
+      "pos": "DEF",
+      "cost": 4.4,
+      "sel": 1.8,
+      "news": "Suspended until 16 Jan",
+      "chance": 0,
+      "status": "suspended"
+    },
+    {
       "name": "Barcola",
       "team": "LIV",
       "pos": "MID",
       "cost": 7.9,
-      "sel": 1.9,
+      "sel": 1.8,
       "news": "Leg injury - 75% chance of playing",
       "chance": 75,
       "status": "doubtful"
@@ -194,14 +471,14 @@
       "status": "injured"
     },
     {
-      "name": "Mateta",
-      "team": "CRY",
-      "pos": "FWD",
-      "cost": 6.3,
-      "sel": 1.5,
-      "news": "Hamstring injury - Unknown return date",
-      "chance": 0,
-      "status": "injured"
+      "name": "Kerkez",
+      "team": "LIV",
+      "pos": "DEF",
+      "cost": 5.2,
+      "sel": 1.6,
+      "news": "Illness - 75% chance of playing",
+      "chance": 75,
+      "status": "doubtful"
     },
     {
       "name": "Xhaka",
@@ -210,6 +487,16 @@
       "cost": 5.2,
       "sel": 1.5,
       "news": "Calf injury - Unknown return date",
+      "chance": 0,
+      "status": "injured"
+    },
+    {
+      "name": "Mateta",
+      "team": "CRY",
+      "pos": "FWD",
+      "cost": 6.3,
+      "sel": 1.4,
+      "news": "Hamstring injury - Unknown return date",
       "chance": 0,
       "status": "injured"
     },
@@ -244,22 +531,22 @@
       "status": "injured"
     },
     {
-      "name": "Targett",
-      "team": "HUL",
-      "pos": "DEF",
-      "cost": 3.8,
-      "sel": 1.0,
-      "news": "Ankle injury - Unknown return date",
-      "chance": 0,
-      "status": "injured"
-    },
-    {
       "name": "King",
       "team": "FUL",
       "pos": "MID",
       "cost": 5.0,
       "sel": 0.9,
       "news": "Ankle injury - Expected back 16 Jan",
+      "chance": 0,
+      "status": "injured"
+    },
+    {
+      "name": "Targett",
+      "team": "HUL",
+      "pos": "DEF",
+      "cost": 3.8,
+      "sel": 0.9,
+      "news": "Ankle injury - Unknown return date",
       "chance": 0,
       "status": "injured"
     },
@@ -314,16 +601,6 @@
       "status": "doubtful"
     },
     {
-      "name": "Burn",
-      "team": "NEW",
-      "pos": "DEF",
-      "cost": 4.8,
-      "sel": 0.8,
-      "news": "Suspended until 16 Jan",
-      "chance": 0,
-      "status": "suspended"
-    },
-    {
       "name": "Austin",
       "team": "TOT",
       "pos": "GKP",
@@ -352,6 +629,16 @@
       "news": "Foot injury - 50% chance of playing",
       "chance": 50,
       "status": "doubtful"
+    },
+    {
+      "name": "Burn",
+      "team": "NEW",
+      "pos": "DEF",
+      "cost": 4.8,
+      "sel": 0.7,
+      "news": "Suspended until 16 Jan",
+      "chance": 0,
+      "status": "suspended"
     },
     {
       "name": "Milenkovi\u0107",
@@ -454,16 +741,6 @@
       "status": "unavailable"
     },
     {
-      "name": "Lindel\u00f6f",
-      "team": "AVL",
-      "pos": "DEF",
-      "cost": 4.5,
-      "sel": 0.4,
-      "news": "Hamstring injury - 50% chance of playing",
-      "chance": 50,
-      "status": "doubtful"
-    },
-    {
       "name": "Hato",
       "team": "CHE",
       "pos": "DEF",
@@ -482,16 +759,6 @@
       "news": "Groin injury - Unknown return date",
       "chance": 0,
       "status": "injured"
-    },
-    {
-      "name": "Kamada",
-      "team": "CRY",
-      "pos": "MID",
-      "cost": 5.0,
-      "sel": 0.4,
-      "news": "Suspended until 6 Jan",
-      "chance": 0,
-      "status": "suspended"
     },
     {
       "name": "Beto",
@@ -549,7 +816,7 @@
       "pos": "MID",
       "cost": 5.4,
       "sel": 0.4,
-      "news": "Thigh injury - 25% chance of playing",
+      "news": "Hip injury - 25% chance of playing",
       "chance": 25,
       "status": "doubtful"
     },
@@ -574,6 +841,16 @@
       "status": "suspended"
     },
     {
+      "name": "Lindel\u00f6f",
+      "team": "AVL",
+      "pos": "DEF",
+      "cost": 4.5,
+      "sel": 0.3,
+      "news": "Hamstring injury - 50% chance of playing",
+      "chance": 50,
+      "status": "doubtful"
+    },
+    {
       "name": "Emegha",
       "team": "CHE",
       "pos": "FWD",
@@ -582,6 +859,16 @@
       "news": "Hamstring injury - Unknown return date",
       "chance": 0,
       "status": "injured"
+    },
+    {
+      "name": "Kamada",
+      "team": "CRY",
+      "pos": "MID",
+      "cost": 5.0,
+      "sel": 0.3,
+      "news": "Suspended until 6 Jan",
+      "chance": 0,
+      "status": "suspended"
     },
     {
       "name": "Aaronson",
@@ -652,6 +939,16 @@
       "news": "Calf injury - Expected back 24 Jan",
       "chance": 0,
       "status": "injured"
+    },
+    {
+      "name": "Armstrong",
+      "team": "EVE",
+      "pos": "MID",
+      "cost": 5.0,
+      "sel": 0.2,
+      "news": "Suspended until 16 Jan",
+      "chance": 0,
+      "status": "suspended"
     },
     {
       "name": "Bobb",
@@ -854,6 +1151,16 @@
       "status": "unavailable"
     },
     {
+      "name": "Hackney",
+      "team": "EVE",
+      "pos": "MID",
+      "cost": 5.2,
+      "sel": 0.1,
+      "news": "Achilles injury - 75% chance of playing",
+      "chance": 75,
+      "status": "doubtful"
+    },
+    {
       "name": "McNally",
       "team": "FUL",
       "pos": "GKP",
@@ -874,23 +1181,13 @@
       "status": "unavailable"
     },
     {
-      "name": "Stroud",
-      "team": "HUL",
-      "pos": "MID",
-      "cost": 4.8,
-      "sel": 0.1,
-      "news": "Calf injury - 50% chance of playing",
-      "chance": 50,
-      "status": "doubtful"
-    },
-    {
       "name": "Luki\u0107",
       "team": "IPS",
       "pos": "MID",
       "cost": 4.9,
       "sel": 0.1,
-      "news": "Unspecified injury - 75% chance of playing",
-      "chance": 75,
+      "news": "Hamstring injury - 50% chance of playing",
+      "chance": 50,
       "status": "doubtful"
     },
     {
@@ -1214,6 +1511,16 @@
       "status": "injured"
     },
     {
+      "name": "Adli",
+      "team": "BOU",
+      "pos": "MID",
+      "cost": 4.8,
+      "sel": 0.0,
+      "news": "Illness - 75% chance of playing",
+      "chance": 75,
+      "status": "doubtful"
+    },
+    {
       "name": "Enes \u00dcnal",
       "team": "BOU",
       "pos": "FWD",
@@ -1299,9 +1606,9 @@
       "pos": "FWD",
       "cost": 5.4,
       "sel": 0.0,
-      "news": "Lack of match fitness - 50% chance of playing",
-      "chance": 50,
-      "status": "doubtful"
+      "news": "Lack of match fitness - Expected back 5 Jan",
+      "chance": 0,
+      "status": "injured"
     },
     {
       "name": "Ferguson",
@@ -1682,6 +1989,16 @@
       "news": "Groin injury - Unknown return date",
       "chance": 0,
       "status": "injured"
+    },
+    {
+      "name": "Stroud",
+      "team": "HUL",
+      "pos": "MID",
+      "cost": 4.8,
+      "sel": 0.0,
+      "news": "Calf injury - 50% chance of playing",
+      "chance": 50,
+      "status": "doubtful"
     },
     {
       "name": "Johnson",
@@ -2129,9 +2446,9 @@
       "pos": "MID",
       "cost": 5.3,
       "sel": 0.0,
-      "news": "Unspecified injury - 50% chance of playing",
-      "chance": 50,
-      "status": "doubtful"
+      "news": "Unspecified injury - Unknown return date",
+      "chance": 0,
+      "status": "injured"
     },
     {
       "name": "Adingra",
@@ -2186,73 +2503,63 @@
   ],
   "in_form": [
     {
-      "name": "Barnes",
-      "team": "NEW",
-      "pos": "MID",
-      "cost": 6.8,
-      "form": 9.2,
-      "sel": 30.4,
-      "xgi90": 0.49,
-      "ep_next": 9.2
-    },
-    {
       "name": "B.Fernandes",
       "team": "MUN",
       "pos": "MID",
       "cost": 11.8,
-      "form": 8.2,
+      "form": 8.0,
       "sel": 21.8,
       "xgi90": 0.72,
-      "ep_next": 8.2
+      "ep_next": 8.0
     },
     {
-      "name": "Haaland",
-      "team": "MCI",
+      "name": "Calvert-Lewin",
+      "team": "LEE",
       "pos": "FWD",
-      "cost": 15.9,
-      "form": 7.8,
-      "sel": 78.6,
-      "xgi90": 0.83,
-      "ep_next": 7.8
+      "cost": 6.6,
+      "form": 7.7,
+      "sel": 33.5,
+      "xgi90": 0.72,
+      "ep_next": 7.7
+    },
+    {
+      "name": "Barnes",
+      "team": "NEW",
+      "pos": "MID",
+      "cost": 6.8,
+      "form": 6.7,
+      "sel": 31.4,
+      "xgi90": 0.49,
+      "ep_next": 6.7
     },
     {
       "name": "Caicedo",
       "team": "CHE",
       "pos": "MID",
       "cost": 5.3,
-      "form": 7.0,
-      "sel": 1.9,
-      "xgi90": 0.1,
-      "ep_next": 7.0
-    },
-    {
-      "name": "De Cuyper",
-      "team": "BHA",
-      "pos": "DEF",
-      "cost": 5.9,
       "form": 6.5,
-      "sel": 56.8,
-      "xgi90": 0.48,
+      "sel": 2.0,
+      "xgi90": 0.1,
       "ep_next": 6.5
     },
     {
-      "name": "Verbruggen",
-      "team": "BHA",
-      "pos": "GKP",
-      "cost": 5.0,
-      "form": 6.3,
-      "sel": 28.8,
-      "xgi90": 0.01,
-      "ep_next": 6.3
+      "name": "Haaland",
+      "team": "MCI",
+      "pos": "FWD",
+      "cost": 15.9,
+      "form": 6.5,
+      "sel": 78.9,
+      "xgi90": 0.83,
+      "ep_next": 6.5
     },
     {
-      "name": "Gomez",
-      "team": "BHA",
-      "pos": "MID",
-      "cost": 5.1,
+      "name": "Elvedi",
+      "team": "LEE",
+      "pos": "DEF",
+      "cost": 4.6,
       "form": 6.3,
-      "sel": 7.6,
-      "xgi90": 0.38,
+      "sel": 2.4,
+      "xgi90": 0.12,
       "ep_next": 6.3
     },
     {
@@ -2260,100 +2567,60 @@
       "team": "CHE",
       "pos": "MID",
       "cost": 8.2,
-      "form": 6.3,
-      "sel": 45.0,
+      "form": 6.0,
+      "sel": 45.5,
       "xgi90": 0.38,
-      "ep_next": 6.3
-    },
-    {
-      "name": "Wirtz",
-      "team": "LIV",
-      "pos": "MID",
-      "cost": 8.1,
-      "form": 6.3,
-      "sel": 39.1,
-      "xgi90": 0.55,
-      "ep_next": 6.3
-    },
-    {
-      "name": "Manzambi",
-      "team": "AVL",
-      "pos": "MID",
-      "cost": 6.4,
-      "form": 6.2,
-      "sel": 13.0,
-      "xgi90": 0.53,
-      "ep_next": 6.2
-    },
-    {
-      "name": "Elvedi",
-      "team": "LEE",
-      "pos": "DEF",
-      "cost": 4.6,
-      "form": 6.2,
-      "sel": 2.5,
-      "xgi90": 0.13,
-      "ep_next": 6.2
+      "ep_next": 6.0
     },
     {
       "name": "Alysson",
       "team": "AVL",
       "pos": "MID",
       "cost": 5.1,
-      "form": 6.0,
-      "sel": 4.1,
+      "form": 5.8,
+      "sel": 4.3,
       "xgi90": 0.36,
-      "ep_next": 6.0
+      "ep_next": 5.8
+    },
+    {
+      "name": "Manzambi",
+      "team": "AVL",
+      "pos": "MID",
+      "cost": 6.4,
+      "form": 5.8,
+      "sel": 13.6,
+      "xgi90": 0.53,
+      "ep_next": 5.8
+    },
+    {
+      "name": "Gomez",
+      "team": "BHA",
+      "pos": "MID",
+      "cost": 5.1,
+      "form": 5.8,
+      "sel": 7.6,
+      "xgi90": 0.38,
+      "ep_next": 5.8
     },
     {
       "name": "N.Jackson",
       "team": "AVL",
       "pos": "FWD",
       "cost": 7.0,
-      "form": 6.0,
-      "sel": 28.3,
+      "form": 5.7,
+      "sel": 28.7,
       "xgi90": 0.61,
-      "ep_next": 6.0
+      "ep_next": 5.7
     },
     {
-      "name": "Vuskovic",
+      "name": "De Cuyper",
       "team": "BHA",
       "pos": "DEF",
-      "cost": 5.7,
-      "form": 6.0,
-      "sel": 15.5,
-      "xgi90": 0.13,
-      "ep_next": 6.0
-    },
-    {
-      "name": "Calvert-Lewin",
-      "team": "LEE",
-      "pos": "FWD",
-      "cost": 6.6,
-      "form": 6.0,
-      "sel": 32.8,
-      "xgi90": 0.69,
-      "ep_next": 6.0
-    },
-    {
-      "name": "Hume",
-      "team": "SUN",
-      "pos": "DEF",
-      "cost": 4.2,
-      "form": 6.0,
-      "sel": 4.6,
-      "xgi90": 0.26,
-      "ep_next": 6.0
-    },
-    {
-      "name": "Silva",
-      "team": "BOU",
-      "pos": "DEF",
-      "cost": 5.3,
-      "form": 5.5,
-      "sel": 8.0,
-      "xgi90": 0.2,
-      "ep_next": 5.5
+      "cost": 5.9,
+      "form": 5.7,
+      "sel": 57.4,
+      "xgi90": 0.48,
+      "ep_next": 5.7
     },
     {
       "name": "Thiago",
@@ -2361,18 +2628,8 @@
       "pos": "FWD",
       "cost": 8.0,
       "form": 5.5,
-      "sel": 13.8,
+      "sel": 13.1,
       "xgi90": 0.67,
-      "ep_next": 5.5
-    },
-    {
-      "name": "F.Kad\u0131o\u011flu",
-      "team": "BHA",
-      "pos": "DEF",
-      "cost": 4.3,
-      "form": 5.5,
-      "sel": 1.5,
-      "xgi90": 0.12,
       "ep_next": 5.5
     },
     {
@@ -2391,38 +2648,28 @@
       "pos": "MID",
       "cost": 6.9,
       "form": 5.5,
-      "sel": 3.8,
+      "sel": 3.9,
       "xgi90": 0.46,
       "ep_next": 5.5
     },
     {
-      "name": "Gro\u00df",
-      "team": "BHA",
-      "pos": "MID",
-      "cost": 6.4,
+      "name": "Hume",
+      "team": "SUN",
+      "pos": "DEF",
+      "cost": 4.2,
       "form": 5.3,
-      "sel": 48.8,
-      "xgi90": 0.58,
+      "sel": 4.3,
+      "xgi90": 0.26,
       "ep_next": 5.3
     },
     {
-      "name": "Kostoulas",
+      "name": "Vuskovic",
       "team": "BHA",
-      "pos": "FWD",
-      "cost": 5.4,
-      "form": 5.3,
-      "sel": 5.9,
-      "xgi90": 0.43,
-      "ep_next": 5.3
-    },
-    {
-      "name": "\u00d8degaard",
-      "team": "ARS",
-      "pos": "MID",
-      "cost": 6.9,
+      "pos": "DEF",
+      "cost": 5.7,
       "form": 5.2,
-      "sel": 23.3,
-      "xgi90": 0.51,
+      "sel": 15.8,
+      "xgi90": 0.13,
       "ep_next": 5.2
     },
     {
@@ -2430,71 +2677,171 @@
       "team": "ARS",
       "pos": "FWD",
       "cost": 7.6,
-      "form": 5.2,
-      "sel": 9.6,
+      "form": 5.0,
+      "sel": 9.3,
       "xgi90": 0.47,
-      "ep_next": 5.2
+      "ep_next": 5.0
     },
     {
-      "name": "Szoboszlai",
-      "team": "LIV",
+      "name": "Kostoulas",
+      "team": "BHA",
+      "pos": "FWD",
+      "cost": 5.4,
+      "form": 5.0,
+      "sel": 5.9,
+      "xgi90": 0.43,
+      "ep_next": 5.0
+    },
+    {
+      "name": "Longstaff",
+      "team": "LEE",
+      "pos": "MID",
+      "cost": 4.8,
+      "form": 5.0,
+      "sel": 0.4,
+      "xgi90": 0.27,
+      "ep_next": 5.0
+    },
+    {
+      "name": "\u00d8degaard",
+      "team": "ARS",
       "pos": "MID",
       "cost": 6.9,
-      "form": 5.0,
-      "sel": 18.2,
+      "form": 4.8,
+      "sel": 22.9,
       "xgi90": 0.51,
-      "ep_next": 5.0
+      "ep_next": 4.8
     },
     {
-      "name": "O'Nien",
-      "team": "SUN",
-      "pos": "DEF",
-      "cost": 3.9,
-      "form": 5.0,
-      "sel": 3.7,
-      "xgi90": 0.14,
-      "ep_next": 5.0
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "pos": "MID",
+      "cost": 6.4,
+      "form": 4.8,
+      "sel": 49.5,
+      "xgi90": 0.58,
+      "ep_next": 4.8
+    },
+    {
+      "name": "Trafford",
+      "team": "LEE",
+      "pos": "GKP",
+      "cost": 5.3,
+      "form": 4.8,
+      "sel": 12.3,
+      "xgi90": 0.0,
+      "ep_next": 4.8
     },
     {
       "name": "Tzolis",
       "team": "ARS",
       "pos": "MID",
       "cost": 6.0,
-      "form": 4.8,
+      "form": 4.7,
       "sel": 4.5,
       "xgi90": 0.39,
-      "ep_next": 4.8
+      "ep_next": 4.7
     },
     {
-      "name": "McGinn",
-      "team": "AVL",
-      "pos": "MID",
-      "cost": 5.3,
-      "form": 4.8,
-      "sel": 3.0,
-      "xgi90": 0.46,
-      "ep_next": 4.8
-    },
-    {
-      "name": "Struijk",
+      "name": "Verbruggen",
       "team": "BHA",
+      "pos": "GKP",
+      "cost": 5.0,
+      "form": 4.7,
+      "sel": 29.6,
+      "xgi90": 0.01,
+      "ep_next": 4.7
+    },
+    {
+      "name": "Bogle",
+      "team": "LEE",
       "pos": "DEF",
-      "cost": 4.9,
-      "form": 4.8,
-      "sel": 0.2,
-      "xgi90": 0.17,
-      "ep_next": 4.8
+      "cost": 5.0,
+      "form": 4.7,
+      "sel": 13.5,
+      "xgi90": 0.27,
+      "ep_next": 4.7
+    },
+    {
+      "name": "Justin",
+      "team": "LEE",
+      "pos": "DEF",
+      "cost": 4.6,
+      "form": 4.7,
+      "sel": 4.0,
+      "xgi90": 0.21,
+      "ep_next": 4.7
+    },
+    {
+      "name": "Wirtz",
+      "team": "LIV",
+      "pos": "MID",
+      "cost": 8.2,
+      "form": 4.7,
+      "sel": 39.2,
+      "xgi90": 0.55,
+      "ep_next": 4.7
+    },
+    {
+      "name": "Szoboszlai",
+      "team": "LIV",
+      "pos": "MID",
+      "cost": 6.9,
+      "form": 4.7,
+      "sel": 17.9,
+      "xgi90": 0.51,
+      "ep_next": 4.7
+    },
+    {
+      "name": "J.Murphy",
+      "team": "NEW",
+      "pos": "MID",
+      "cost": 5.9,
+      "form": 4.7,
+      "sel": 0.3,
+      "xgi90": 0.33,
+      "ep_next": 4.7
     }
   ],
   "fixtures": {
-    "AVL": {
+    "TOT": {
       "fixtures": [
         {
-          "gw": 19,
-          "opp": "BOU",
+          "gw": 20,
+          "opp": "FUL",
           "home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 21,
+          "opp": "LEE",
+          "home": true,
           "fdr": 3
         },
+        {
+          "gw": 22,
+          "opp": "CRY",
+          "home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 23,
+          "opp": "SUN",
+          "home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 24,
+          "opp": "IPS",
+          "home": false,
+          "fdr": 2
+        }
+      ],
+      "avg_fdr": 2.2,
+      "games": 5
+    },
+    "AVL": {
+      "fixtures": [
         {
           "gw": 20,
           "opp": "EVE",
@@ -2518,55 +2865,19 @@
           "opp": "IPS",
           "home": true,
           "fdr": 2
+        },
+        {
+          "gw": 24,
+          "opp": "SUN",
+          "home": false,
+          "fdr": 3
         }
       ],
       "avg_fdr": 2.4,
       "games": 5
     },
-    "LIV": {
-      "fixtures": [
-        {
-          "gw": 19,
-          "opp": "COV",
-          "home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 20,
-          "opp": "SUN",
-          "home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 21,
-          "opp": "CRY",
-          "home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 22,
-          "opp": "MUN",
-          "home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 23,
-          "opp": "EVE",
-          "home": true,
-          "fdr": 3
-        }
-      ],
-      "avg_fdr": 2.6,
-      "games": 5
-    },
     "CHE": {
       "fixtures": [
-        {
-          "gw": 19,
-          "opp": "NEW",
-          "home": true,
-          "fdr": 3
-        },
         {
           "gw": 20,
           "opp": "CRY",
@@ -2590,42 +2901,84 @@
           "opp": "NFO",
           "home": true,
           "fdr": 2
+        },
+        {
+          "gw": 24,
+          "opp": "MUN",
+          "home": false,
+          "fdr": 3
         }
       ],
       "avg_fdr": 2.6,
       "games": 5
     },
-    "HUL": {
+    "COV": {
       "fixtures": [
         {
-          "gw": 19,
-          "opp": "SUN",
-          "home": false,
-          "fdr": 3
-        },
-        {
           "gw": 20,
-          "opp": "NFO",
-          "home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 21,
-          "opp": "ARS",
-          "home": true,
-          "fdr": 4
-        },
-        {
-          "gw": 22,
           "opp": "IPS",
           "home": false,
           "fdr": 2
         },
         {
+          "gw": 21,
+          "opp": "EVE",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 22,
+          "opp": "SUN",
+          "home": false,
+          "fdr": 3
+        },
+        {
           "gw": 23,
+          "opp": "LEE",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 24,
           "opp": "CRY",
+          "home": false,
+          "fdr": 2
+        }
+      ],
+      "avg_fdr": 2.6,
+      "games": 5
+    },
+    "IPS": {
+      "fixtures": [
+        {
+          "gw": 20,
+          "opp": "COV",
           "home": true,
           "fdr": 2
+        },
+        {
+          "gw": 21,
+          "opp": "BOU",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 22,
+          "opp": "HUL",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 23,
+          "opp": "AVL",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 24,
+          "opp": "TOT",
+          "home": true,
+          "fdr": 3
         }
       ],
       "avg_fdr": 2.8,
@@ -2634,12 +2987,6 @@
     "BOU": {
       "fixtures": [
         {
-          "gw": 19,
-          "opp": "AVL",
-          "home": true,
-          "fdr": 3
-        },
-        {
           "gw": 20,
           "opp": "BHA",
           "home": false,
@@ -2662,150 +3009,12 @@
           "opp": "FUL",
           "home": true,
           "fdr": 2
-        }
-      ],
-      "avg_fdr": 2.8,
-      "games": 5
-    },
-    "TOT": {
-      "fixtures": [
-        {
-          "gw": 19,
-          "opp": "MCI",
-          "home": false,
-          "fdr": 5
         },
         {
-          "gw": 20,
-          "opp": "FUL",
-          "home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 21,
+          "gw": 24,
           "opp": "LEE",
-          "home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 22,
-          "opp": "CRY",
-          "home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 23,
-          "opp": "SUN",
-          "home": true,
-          "fdr": 2
-        }
-      ],
-      "avg_fdr": 2.8,
-      "games": 5
-    },
-    "LEE": {
-      "fixtures": [
-        {
-          "gw": 19,
-          "opp": "EVE",
-          "home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 20,
-          "opp": "MCI",
-          "home": true,
-          "fdr": 4
-        },
-        {
-          "gw": 21,
-          "opp": "TOT",
-          "home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 22,
-          "opp": "CHE",
-          "home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 23,
-          "opp": "COV",
-          "home": false,
-          "fdr": 2
-        }
-      ],
-      "avg_fdr": 3.0,
-      "games": 5
-    },
-    "COV": {
-      "fixtures": [
-        {
-          "gw": 19,
-          "opp": "LIV",
           "home": false,
           "fdr": 4
-        },
-        {
-          "gw": 20,
-          "opp": "IPS",
-          "home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 21,
-          "opp": "EVE",
-          "home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 22,
-          "opp": "SUN",
-          "home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 23,
-          "opp": "LEE",
-          "home": true,
-          "fdr": 3
-        }
-      ],
-      "avg_fdr": 3.0,
-      "games": 5
-    },
-    "FUL": {
-      "fixtures": [
-        {
-          "gw": 19,
-          "opp": "NFO",
-          "home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 20,
-          "opp": "TOT",
-          "home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 21,
-          "opp": "NEW",
-          "home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 22,
-          "opp": "AVL",
-          "home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 23,
-          "opp": "BOU",
-          "home": false,
-          "fdr": 3
         }
       ],
       "avg_fdr": 3.0,
@@ -2814,12 +3023,6 @@
     "EVE": {
       "fixtures": [
         {
-          "gw": 19,
-          "opp": "LEE",
-          "home": false,
-          "fdr": 4
-        },
-        {
           "gw": 20,
           "opp": "AVL",
           "home": true,
@@ -2842,163 +3045,127 @@
           "opp": "LIV",
           "home": false,
           "fdr": 4
-        }
-      ],
-      "avg_fdr": 3.2,
-      "games": 5
-    },
-    "BHA": {
-      "fixtures": [
-        {
-          "gw": 19,
-          "opp": "MUN",
-          "home": true,
-          "fdr": 2
         },
         {
-          "gw": 20,
-          "opp": "BOU",
+          "gw": 24,
+          "opp": "NEW",
           "home": true,
+          "fdr": 3
+        }
+      ],
+      "avg_fdr": 3.0,
+      "games": 5
+    },
+    "HUL": {
+      "fixtures": [
+        {
+          "gw": 20,
+          "opp": "NFO",
+          "home": false,
           "fdr": 3
         },
         {
           "gw": 21,
-          "opp": "BRE",
-          "home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 22,
-          "opp": "MCI",
-          "home": true,
-          "fdr": 4
-        },
-        {
-          "gw": 23,
-          "opp": "NEW",
-          "home": false,
-          "fdr": 3
-        }
-      ],
-      "avg_fdr": 3.2,
-      "games": 5
-    },
-    "ARS": {
-      "fixtures": [
-        {
-          "gw": 19,
-          "opp": "IPS",
-          "home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 20,
-          "opp": "BRE",
-          "home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 21,
-          "opp": "HUL",
-          "home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 22,
-          "opp": "NEW",
-          "home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 23,
-          "opp": "MCI",
-          "home": false,
-          "fdr": 5
-        }
-      ],
-      "avg_fdr": 3.2,
-      "games": 5
-    },
-    "IPS": {
-      "fixtures": [
-        {
-          "gw": 19,
           "opp": "ARS",
-          "home": false,
-          "fdr": 5
-        },
-        {
-          "gw": 20,
-          "opp": "COV",
           "home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 21,
-          "opp": "BOU",
-          "home": false,
-          "fdr": 3
+          "fdr": 4
         },
         {
           "gw": 22,
-          "opp": "HUL",
-          "home": true,
-          "fdr": 3
+          "opp": "IPS",
+          "home": false,
+          "fdr": 2
         },
         {
           "gw": 23,
-          "opp": "AVL",
-          "home": false,
-          "fdr": 3
-        }
-      ],
-      "avg_fdr": 3.2,
-      "games": 5
-    },
-    "BRE": {
-      "fixtures": [
-        {
-          "gw": 19,
           "opp": "CRY",
           "home": true,
           "fdr": 2
         },
         {
-          "gw": 20,
-          "opp": "ARS",
+          "gw": 24,
+          "opp": "BHA",
           "home": false,
-          "fdr": 5
+          "fdr": 4
+        }
+      ],
+      "avg_fdr": 3.0,
+      "games": 5
+    },
+    "CRY": {
+      "fixtures": [
+        {
+          "gw": 20,
+          "opp": "CHE",
+          "home": true,
+          "fdr": 3
         },
         {
           "gw": 21,
-          "opp": "BHA",
-          "home": true,
+          "opp": "LIV",
+          "home": false,
           "fdr": 4
         },
         {
           "gw": 22,
-          "opp": "EVE",
-          "home": false,
+          "opp": "TOT",
+          "home": true,
           "fdr": 3
         },
         {
           "gw": 23,
-          "opp": "MUN",
+          "opp": "HUL",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 24,
+          "opp": "COV",
           "home": true,
           "fdr": 2
         }
       ],
-      "avg_fdr": 3.2,
+      "avg_fdr": 3.0,
+      "games": 5
+    },
+    "LEE": {
+      "fixtures": [
+        {
+          "gw": 20,
+          "opp": "MCI",
+          "home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 21,
+          "opp": "TOT",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 22,
+          "opp": "CHE",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 23,
+          "opp": "COV",
+          "home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 24,
+          "opp": "BOU",
+          "home": true,
+          "fdr": 3
+        }
+      ],
+      "avg_fdr": 3.0,
       "games": 5
     },
     "SUN": {
       "fixtures": [
-        {
-          "gw": 19,
-          "opp": "HUL",
-          "home": true,
-          "fdr": 3
-        },
         {
           "gw": 20,
           "opp": "LIV",
@@ -3022,91 +3189,91 @@
           "opp": "TOT",
           "home": false,
           "fdr": 3
+        },
+        {
+          "gw": 24,
+          "opp": "AVL",
+          "home": true,
+          "fdr": 3
         }
       ],
       "avg_fdr": 3.2,
       "games": 5
     },
-    "CRY": {
+    "LIV": {
       "fixtures": [
         {
-          "gw": 19,
-          "opp": "BRE",
-          "home": false,
-          "fdr": 4
-        },
-        {
           "gw": 20,
-          "opp": "CHE",
-          "home": true,
+          "opp": "SUN",
+          "home": false,
           "fdr": 3
         },
         {
           "gw": 21,
-          "opp": "LIV",
-          "home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 22,
-          "opp": "TOT",
-          "home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 23,
-          "opp": "HUL",
-          "home": false,
-          "fdr": 3
-        }
-      ],
-      "avg_fdr": 3.4,
-      "games": 5
-    },
-    "NFO": {
-      "fixtures": [
-        {
-          "gw": 19,
-          "opp": "FUL",
+          "opp": "CRY",
           "home": true,
           "fdr": 2
         },
         {
+          "gw": 22,
+          "opp": "MUN",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 23,
+          "opp": "EVE",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 24,
+          "opp": "ARS",
+          "home": false,
+          "fdr": 5
+        }
+      ],
+      "avg_fdr": 3.2,
+      "games": 5
+    },
+    "FUL": {
+      "fixtures": [
+        {
           "gw": 20,
-          "opp": "HUL",
+          "opp": "TOT",
           "home": true,
           "fdr": 3
         },
         {
           "gw": 21,
-          "opp": "MCI",
+          "opp": "NEW",
           "home": false,
-          "fdr": 5
+          "fdr": 3
         },
         {
           "gw": 22,
-          "opp": "BOU",
+          "opp": "AVL",
           "home": true,
           "fdr": 3
         },
         {
           "gw": 23,
-          "opp": "CHE",
+          "opp": "BOU",
           "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 24,
+          "opp": "MCI",
+          "home": true,
           "fdr": 4
         }
       ],
-      "avg_fdr": 3.4,
+      "avg_fdr": 3.2,
       "games": 5
     },
     "MCI": {
       "fixtures": [
-        {
-          "gw": 19,
-          "opp": "TOT",
-          "home": true,
-          "fdr": 3
-        },
         {
           "gw": 20,
           "opp": "LEE",
@@ -3130,6 +3297,84 @@
           "opp": "ARS",
           "home": true,
           "fdr": 4
+        },
+        {
+          "gw": 24,
+          "opp": "FUL",
+          "home": false,
+          "fdr": 2
+        }
+      ],
+      "avg_fdr": 3.2,
+      "games": 5
+    },
+    "BRE": {
+      "fixtures": [
+        {
+          "gw": 20,
+          "opp": "ARS",
+          "home": false,
+          "fdr": 5
+        },
+        {
+          "gw": 21,
+          "opp": "BHA",
+          "home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 22,
+          "opp": "EVE",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 23,
+          "opp": "MUN",
+          "home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 24,
+          "opp": "NFO",
+          "home": false,
+          "fdr": 3
+        }
+      ],
+      "avg_fdr": 3.4,
+      "games": 5
+    },
+    "BHA": {
+      "fixtures": [
+        {
+          "gw": 20,
+          "opp": "BOU",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 21,
+          "opp": "BRE",
+          "home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 22,
+          "opp": "MCI",
+          "home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 23,
+          "opp": "NEW",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 24,
+          "opp": "HUL",
+          "home": true,
+          "fdr": 3
         }
       ],
       "avg_fdr": 3.4,
@@ -3137,12 +3382,6 @@
     },
     "MUN": {
       "fixtures": [
-        {
-          "gw": 19,
-          "opp": "BHA",
-          "home": false,
-          "fdr": 4
-        },
         {
           "gw": 20,
           "opp": "NEW",
@@ -3166,19 +3405,19 @@
           "opp": "BRE",
           "home": false,
           "fdr": 4
+        },
+        {
+          "gw": 24,
+          "opp": "CHE",
+          "home": true,
+          "fdr": 3
         }
       ],
-      "avg_fdr": 3.6,
+      "avg_fdr": 3.4,
       "games": 5
     },
     "NEW": {
       "fixtures": [
-        {
-          "gw": 19,
-          "opp": "CHE",
-          "home": false,
-          "fdr": 4
-        },
         {
           "gw": 20,
           "opp": "MUN",
@@ -3202,6 +3441,84 @@
           "opp": "BHA",
           "home": true,
           "fdr": 4
+        },
+        {
+          "gw": 24,
+          "opp": "EVE",
+          "home": false,
+          "fdr": 3
+        }
+      ],
+      "avg_fdr": 3.4,
+      "games": 5
+    },
+    "ARS": {
+      "fixtures": [
+        {
+          "gw": 20,
+          "opp": "BRE",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 21,
+          "opp": "HUL",
+          "home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 22,
+          "opp": "NEW",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 23,
+          "opp": "MCI",
+          "home": false,
+          "fdr": 5
+        },
+        {
+          "gw": 24,
+          "opp": "LIV",
+          "home": true,
+          "fdr": 4
+        }
+      ],
+      "avg_fdr": 3.6,
+      "games": 5
+    },
+    "NFO": {
+      "fixtures": [
+        {
+          "gw": 20,
+          "opp": "HUL",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 21,
+          "opp": "MCI",
+          "home": false,
+          "fdr": 5
+        },
+        {
+          "gw": 22,
+          "opp": "BOU",
+          "home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 23,
+          "opp": "CHE",
+          "home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 24,
+          "opp": "BRE",
+          "home": true,
+          "fdr": 3
         }
       ],
       "avg_fdr": 3.6,
@@ -3211,10 +3528,10 @@
   "squad": {
     "name": "Qahbaleba FC",
     "manager": "Adam Ryan",
-    "overall_rank": 2600333,
-    "total_points": 1050,
-    "bank": 0.1,
-    "value": 100.6,
+    "overall_rank": 2383940,
+    "total_points": 1064,
+    "bank": 1.5,
+    "value": 101.0,
     "picks": [
       {
         "name": "Raya",
@@ -3224,9 +3541,9 @@
         "status": "a",
         "news": "",
         "chance": 100,
-        "form": 2.2,
-        "sel": 43.0,
-        "ep_next": 2.2,
+        "form": 1.8,
+        "sel": 42.5,
+        "ep_next": 1.8,
         "slot": 1,
         "captain": false,
         "vice": false,
@@ -3240,9 +3557,9 @@
         "status": "a",
         "news": "",
         "chance": null,
-        "form": 4.3,
-        "sel": 17.9,
-        "ep_next": 4.3,
+        "form": 4.5,
+        "sel": 18.1,
+        "ep_next": 4.5,
         "slot": 2,
         "captain": false,
         "vice": false,
@@ -3256,9 +3573,9 @@
         "status": "a",
         "news": "",
         "chance": null,
-        "form": 6.5,
-        "sel": 56.8,
-        "ep_next": 6.5,
+        "form": 5.7,
+        "sel": 57.4,
+        "ep_next": 5.7,
         "slot": 3,
         "captain": false,
         "vice": false,
@@ -3272,9 +3589,9 @@
         "status": "a",
         "news": "",
         "chance": null,
-        "form": 5.5,
-        "sel": 8.0,
-        "ep_next": 5.5,
+        "form": 4.0,
+        "sel": 8.5,
+        "ep_next": 4.0,
         "slot": 4,
         "captain": false,
         "vice": false,
@@ -3288,9 +3605,9 @@
         "status": "a",
         "news": "",
         "chance": 100,
-        "form": 3.2,
+        "form": 2.5,
         "sel": 12.3,
-        "ep_next": 3.2,
+        "ep_next": 2.5,
         "slot": 5,
         "captain": false,
         "vice": false,
@@ -3304,9 +3621,9 @@
         "status": "a",
         "news": "",
         "chance": null,
-        "form": 9.2,
-        "sel": 30.4,
-        "ep_next": 9.2,
+        "form": 6.7,
+        "sel": 31.4,
+        "ep_next": 6.7,
         "slot": 6,
         "captain": false,
         "vice": false,
@@ -3320,9 +3637,9 @@
         "status": "a",
         "news": "",
         "chance": null,
-        "form": 5.3,
-        "sel": 48.8,
-        "ep_next": 5.3,
+        "form": 4.8,
+        "sel": 49.5,
+        "ep_next": 4.8,
         "slot": 7,
         "captain": false,
         "vice": false,
@@ -3336,25 +3653,25 @@
         "status": "a",
         "news": "",
         "chance": null,
-        "form": 6.3,
-        "sel": 45.0,
-        "ep_next": 6.3,
+        "form": 6.0,
+        "sel": 45.5,
+        "ep_next": 6.0,
         "slot": 8,
         "captain": false,
         "vice": false,
         "starting": true
       },
       {
-        "name": "Palmer",
-        "team": "CHE",
+        "name": "Wirtz",
+        "team": "LIV",
         "pos": "MID",
-        "cost": 9.5,
+        "cost": 8.2,
         "status": "a",
         "news": "",
         "chance": 100,
-        "form": 4.0,
-        "sel": 15.8,
-        "ep_next": 4.0,
+        "form": 4.7,
+        "sel": 39.2,
+        "ep_next": 4.7,
         "slot": 9,
         "captain": false,
         "vice": true,
@@ -3368,9 +3685,9 @@
         "status": "a",
         "news": "",
         "chance": 100,
-        "form": 6.0,
-        "sel": 32.8,
-        "ep_next": 6.0,
+        "form": 7.7,
+        "sel": 33.5,
+        "ep_next": 7.7,
         "slot": 10,
         "captain": false,
         "vice": false,
@@ -3384,9 +3701,9 @@
         "status": "a",
         "news": "",
         "chance": 100,
-        "form": 7.8,
-        "sel": 78.6,
-        "ep_next": 7.8,
+        "form": 6.5,
+        "sel": 78.9,
+        "ep_next": 6.5,
         "slot": 11,
         "captain": true,
         "vice": false,
@@ -3400,9 +3717,9 @@
         "status": "a",
         "news": "",
         "chance": null,
-        "form": 3.5,
-        "sel": 15.8,
-        "ep_next": 3.5,
+        "form": 3.0,
+        "sel": 16.3,
+        "ep_next": 3.0,
         "slot": 12,
         "captain": false,
         "vice": false,
@@ -3412,13 +3729,13 @@
         "name": "Ayari",
         "team": "BHA",
         "pos": "MID",
-        "cost": 5.2,
+        "cost": 5.1,
         "status": "a",
         "news": "",
         "chance": 100,
-        "form": 2.2,
+        "form": 2.0,
         "sel": 1.3,
-        "ep_next": 2.2,
+        "ep_next": 2.0,
         "slot": 13,
         "captain": false,
         "vice": false,
@@ -3432,9 +3749,9 @@
         "status": "a",
         "news": "",
         "chance": null,
-        "form": 3.3,
-        "sel": 8.4,
-        "ep_next": 3.3,
+        "form": 2.7,
+        "sel": 8.3,
+        "ep_next": 2.7,
         "slot": 14,
         "captain": false,
         "vice": false,
@@ -3448,9 +3765,9 @@
         "status": "a",
         "news": "",
         "chance": 100,
-        "form": 1.6,
+        "form": 1.3,
         "sel": 4.6,
-        "ep_next": 1.6,
+        "ep_next": 1.3,
         "slot": 15,
         "captain": false,
         "vice": false,

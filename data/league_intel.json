@@ -7,14 +7,14 @@
     {
       "league": "Classics League",
       "id": 37785,
-      "my_rank": 21,
+      "my_rank": 19,
       "rivals_sampled": 28,
       "gw": 18,
       "edges": [
         {
           "name": "Ayari",
           "pos": "MID",
-          "cost": 5.2,
+          "cost": 5.1,
           "league_own": 0.0,
           "global_own": 1.3
         },
@@ -23,7 +23,7 @@
           "pos": "FWD",
           "cost": 5.6,
           "league_own": 0.0,
-          "global_own": 8.4
+          "global_own": 8.3
         },
         {
           "name": "Davis",
@@ -37,7 +37,7 @@
           "pos": "MID",
           "cost": 9.5,
           "league_own": 17.9,
-          "global_own": 15.8
+          "global_own": 15.6
         },
         {
           "name": "Jacquet",
@@ -51,23 +51,23 @@
           "pos": "GKP",
           "cost": 4.5,
           "league_own": 25.0,
-          "global_own": 15.8
+          "global_own": 16.3
         },
         {
           "name": "Silva",
           "pos": "DEF",
           "cost": 5.3,
           "league_own": 25.0,
-          "global_own": 8.0
+          "global_own": 8.5
         }
       ],
       "exposure": [
         {
           "name": "Wirtz",
           "pos": "MID",
-          "cost": 8.1,
+          "cost": 8.2,
           "league_own": 67.9,
-          "global_own": 39.1
+          "global_own": 39.2
         },
         {
           "name": "Calafiori",
@@ -87,11 +87,11 @@
           "share": 7.1
         },
         {
-          "name": "Gabriel",
+          "name": "Isak",
           "share": 3.6
         },
         {
-          "name": "Isak",
+          "name": "Gabriel",
           "share": 3.6
         },
         {
@@ -103,14 +103,14 @@
     {
       "league": "Kazinata",
       "id": 978874,
-      "my_rank": 7,
+      "my_rank": 6,
       "rivals_sampled": 8,
       "gw": 18,
       "edges": [
         {
           "name": "Ayari",
           "pos": "MID",
-          "cost": 5.2,
+          "cost": 5.1,
           "league_own": 0.0,
           "global_own": 1.3
         },
@@ -126,14 +126,14 @@
           "pos": "FWD",
           "cost": 5.6,
           "league_own": 12.5,
-          "global_own": 8.4
+          "global_own": 8.3
         },
         {
           "name": "Palmer",
           "pos": "MID",
           "cost": 9.5,
           "league_own": 12.5,
-          "global_own": 15.8
+          "global_own": 15.6
         },
         {
           "name": "Jacquet",
@@ -147,14 +147,14 @@
           "pos": "GKP",
           "cost": 4.5,
           "league_own": 25.0,
-          "global_own": 15.8
+          "global_own": 16.3
         },
         {
           "name": "Silva",
           "pos": "DEF",
           "cost": 5.3,
           "league_own": 25.0,
-          "global_own": 8.0
+          "global_own": 8.5
         }
       ],
       "exposure": [
@@ -163,35 +163,35 @@
           "pos": "DEF",
           "cost": 5.1,
           "league_own": 62.5,
-          "global_own": 18.3
+          "global_own": 18.9
         },
         {
           "name": "N.Jackson",
           "pos": "FWD",
           "cost": 7.0,
           "league_own": 62.5,
-          "global_own": 28.3
+          "global_own": 28.7
         },
         {
           "name": "Wirtz",
           "pos": "MID",
-          "cost": 8.1,
+          "cost": 8.2,
           "league_own": 50.0,
-          "global_own": 39.1
+          "global_own": 39.2
         },
         {
           "name": "Dubravka",
           "pos": "GKP",
           "cost": 3.8,
           "league_own": 50.0,
-          "global_own": 12.1
+          "global_own": 11.9
         },
         {
           "name": "Gabriel",
           "pos": "DEF",
           "cost": 8.4,
           "league_own": 50.0,
-          "global_own": 31.7
+          "global_own": 31.0
         }
       ],
       "captains": [
